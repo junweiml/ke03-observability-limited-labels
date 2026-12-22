@@ -56,7 +56,7 @@ KE03_DNB_2027_draft.pdf   compiled paper (14 pages: 8 content + refs + 5 appendi
   data/benchmark.csv               released benchmark (3515 records, 23 fields)
   data/benchmark.json              same records with metadata (n, truncs, reps, seed)
   data/splits/                     curve-grouped 5-fold and system-LOSO split files
-  data/external/                   486-antibody sequence set + Dryad BLI kinetics
+  data/external/                   external SPR table + 486 sequence set + Dryad BLI
   data/curves.npz                 118 real curves as concatenated arrays
   data/load_curves.py             loader for curves.npz
   experiments/                     controlled grid, estimator sweep, controls, ChEMBL census
