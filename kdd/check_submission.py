@@ -34,11 +34,26 @@ def main():
 
     # --- page budget ------------------------------------------------------
     ref_page = None
+    body_on_ref_page = False
     for i, t in enumerate(pages):
-        if re.search(r"^\s*REFERENCES\s*$", t, re.M):
+        m = re.search(r"^\s*REFERENCES\s*$", t, re.M)
+        if m:
             ref_page = i + 1
+            pre = t[:m.start()]
+            body_lines = []
+            for line in pre.splitlines():
+                s = line.strip()
+                if not s or s.isdigit():
+                    continue
+                if "KDD '27" in s or "Observability-Limited Labels for Binding Kinetics" in s:
+                    continue
+                body_lines.append(s)
+            body_on_ref_page = len(" ".join(body_lines).split()) >= 20
             break
-    content = (ref_page - 1) if ref_page else doc.page_count
+    if not ref_page:
+        content = doc.page_count
+    else:
+        content = ref_page if body_on_ref_page else ref_page - 1
     check(f"content pages <= {MAX_CONTENT_PAGES}", content <= MAX_CONTENT_PAGES,
           f"content ends on page {content}, references start page {ref_page}")
     print(f"[check] total pages {doc.page_count}, content pages {content}")

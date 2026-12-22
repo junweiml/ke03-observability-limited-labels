@@ -894,36 +894,6 @@ poorly built, but that their reported accuracy inherits a property of the
 fitting step that produced their supervision, recorded nowhere in the released
 data.
 
-\paragraph{Measurement practice in label-free biosensing.}
-Short dissociation windows are known qualitatively to degrade rate constants
-\cite{myszka1997kinetic,myszka1999improving,rich2000advances,kordylewski2025review};
-mass-transport limitation \cite{schuck1996mass} and heterogeneous surface binding
-\cite{svitel2003hetero} are the textbook confounders, and the limit-of-detection
-language of analytical chemistry \cite{currie1968limits} is the closest
-vocabulary for a value only bounded by the instrument. What is absent is a
-per-record window annotation, and therefore any audit of a dataset for the
-regime: we quantify prevalence, magnitude, the floor and the ranking consequence,
-and supply a detection protocol rather than a new measurement technique.
-
-\paragraph{Censored and selective labels.}
-Censoring is well developed for regression and survival data
-\cite{tobin1958limited,cox1972regression}, but here it is a statement about the
-design rather than the response, closer to a limit-of-detection declaration
-\cite{currie1968limits}. The evaluation problem is closer to selective labels
-\cite{lakkaraju2017selective}: the records on which labels look precise are a
-selected subset, and a pooled metric inherits the selection.
-
-\paragraph{Complementary limits.}
-Structural limits on what a single trajectory can reveal are established for
-stochastic reaction networks \cite{thommen2026limits}; ours is narrower and
-operational. The Fisher calculation of \S\ref{sec:fisher} applies the standard
-Cram\'er--Rao apparatus \cite{kay1993fundamentals} to the window as the design
-variable and checks it against a truncation ladder on a real instrument.
-Enhanced-sampling and learned approaches compute rate constants by improving the
-physics or the collective variables \cite{lee2024spib}; their validity conditions
-concern system preparation rather than observation budget. We make no priority
-claim: the contribution is the combination.
-
 \section{Limitations and Ethical Considerations}
 \label{sec:limits}
 
@@ -937,70 +907,11 @@ fitted to real recordings and is \emph{not} a set of new experiments:
 absolute-error statements are about the model class and the fitter, not the
 instrument.
 
-\paragraph{Model-class dependence.}
-All analysis uses the 1:1 Langmuir model. Heterogeneous binding, mass transport
-limitation and bivalent avidity are outside it, and the model demonstrably
-misfits the T200 recording (residual lag-1 autocorrelation 0.99). The noise
-floor we report is a floor \emph{within} this class and, as the Fisher check of
-\S\ref{sec:fisher} shows, not the Cram\'er--Rao limit; a richer model could move
-it. We do not claim otherwise, and we checked what happens when the model is
-wrong on purpose: the plateau rises and the error becomes U-shaped in $\eps$, but
-the short-window rise---the effect this paper is about---survives
-(Appendix~\ref{app:calib}); a wider battery of wrong models leaves that rise
-intact but makes the error U-shaped in $\eps$ and shifts the numerical design
-rule (Appendix~\ref{app:extra}).
-
-\paragraph{The validity gate.}
-Both gates are trained on the simulated grid, where a generating value exists;
-on Arm~R both are scored against the full-window reference fit rather than the
-truth (a proxy). In-distribution the gate is calibrated (ECE 0.020); after transfer
-the base rate doubles and calibration fails (ECE 0.219), so deployment needs
-recalibration on target-system labels \cite{guo2017calibration}: five labelled
-curves from a new system cut transfer ECE from 0.219 to 0.134, and the proxy
-labels agree with truth at $\kappa=0.78$ (Appendix~\ref{app:extra}). On
-simulated new systems the gate does not transfer zero-shot (AUROC 0.71) and
-needs about 200 local labels to reach 0.85 (E30), while a training-free $\eps$
-rule reaches 0.78 there. A gate is a filter, not a substitute for unbiased labels: it says nothing about
-whether the remaining labels are unbiased, and on the selection task dropping
-flagged labels loses the slowest candidates (precision 0.77 to 0.55 at a 10\%
-window; re-measuring them is the remedy, E31).
-
-\paragraph{The ranking analysis.}
-Nine of 118 Arm~R curves and nine of 117 Arm~S curves sit on the lower parameter
-bound at the full window and are excluded; keeping them makes the 10\%-window
-collapse worse (the selected set is then 100\% censored), so the exclusion is
-conservative. The ranking uses the point estimate only.
-
-\paragraph{Numerical reproducibility.}
-Per-record fitted values differ between machines (numpy/scipy versions
-interacting with an ill-conditioned parameterisation), while counts, schemas and
-aggregates agree; compare in aggregate, and quote single values only within one
-environment. Pinned environments are released.
-
-\paragraph{Heterogeneity across systems.}
-The aggregate curve in Table~\ref{tab:cost} is not reproduced by every system
-(Table~\ref{tab:persystem}). One of the six systems present in Arm~S is
-non-monotone at the largest windows (\texttt{pdl1\_nb}: 0.046 at
-$\eps\in[1,3)$ rising to 0.144 at $\eps\geq3$), and that last cell holds only five
-records, so we do not interpret it. The blind-to-sufficient ratio ranges from
-0.82 (\texttt{pdl1\_fab}) to 5.09 (\texttt{il3\_nb}) across the six systems in
-Arm~S, so the aggregate 3.3 is a summary of this benchmark, not a constant. The
-SPR half of the same archive---two design packages, 1,356 curves across five
-concentrations, \texttt{e23\_spr\_all\_conc.json}---gives a blind-zone share
-of 56\% $[52, 60]$ and a blind-to-sufficient log-error ratio of 8.5
-$[7.2, 10.2]$: the direction replicates on a different modality, the level is
-frame-specific (Appendix~\ref{app:extra}).
-
-\paragraph{What the simulator does not model.}
-The generation stage in \S\ref{sec:gen} reproduces point estimates, not
-censoring: 347 of 2,925 Arm~S records (11.9\%) have a profile interval that never
-closes, almost all at $\eps<0.03$. We flag bound hits as the closest analogue
-and compare only on closed intervals (\S\ref{sec:learning}); were the
-short-window behaviour driven mainly by censoring, the two would not be the same
-quantity. Excluding censored records or imputing them at the bound or the
-profile cap moves Arm~S's ratio between 2.7 and 4.3 (Arm~R 3.1--18.1), and
-restricting the gate target to error-only on uncensored records lowers its CV
-AUROC from 0.958 to 0.916 (Appendix~\ref{app:extra}).
+\paragraph{Model class and deployment.}
+All analysis uses the 1:1 model; the noise floor is within this class and not
+the Cram'er--Rao bound. Both gates are trained on simulated labels and scored
+against a proxy on Arm~R; they need local recalibration and are not a substitute
+for a longer window. Detailed limitations are in Appendix~\ref{app:extended}.
 
 \paragraph{Ethical considerations.}
 All data are public (CC-BY-4.0) and contain no human-subject records, personal
@@ -1010,37 +921,18 @@ reports both decision rules side by side.
 
 % ---------------------------------------------------------------------
 \section{Generative AI Usage}
-\label{sec:genai}
+Generative AI tools were used for prose editing, code assistance, and literature
+lookup; no data or reported numbers were generated by AI, and all cited entries
+were checked against DOI/title records. Detailed disclosure is in
+Appendix~\ref{app:extended}.
 
-% REVIEW BEFORE SUBMISSION: this statement must match the authors' actual
-% workflow. Adjust the list below to what was really done, and delete anything
-% that was not.
-Generative AI tools were used for three purposes in preparing this work:
-(i) drafting and editing prose; (ii) code assistance on the experiment and
-figure scripts; and (iii) literature lookup, with every cited entry subsequently
-checked against its DOI/title record. Generative AI was \emph{not} used to
-generate data, to produce any reported number, or to select which results to
-report: every number is emitted by a deterministic script included with the
-submission, and every claim was verified against the released artefacts. The authors take full responsibility for the content.
-
-% ---------------------------------------------------------------------
 \section{Conclusion}
-\label{sec:conclusion}
-
 A binding rate constant is only as well determined as the observation window
-allows, and the labels that train models for antibody--antigen kinetics carry
-that dependence without recording it. We release a benchmark in which the
-dependence is annotated record by record, bound the consequence within a stated
-model class, and offer an evaluation protocol that separates what a model learned
-from what the experiment permitted. The error concentrates on the slow
-antibodies a team wants to advance, and a validity gate can flag unusable labels
-before they are trusted. The practical recommendation is to
-treat the observation window as part of the label: record it, stratify on it,
-gate on it, and let the design rule decide whether a number is worth quoting.
-Two extensions follow: re-measure a panel of antibodies at the windows the design
-rule predicts, and add the same annotation for $k_{\mathrm{on}}$ and affinity.
+allows. We release a window-annotated benchmark, bound the error within a stated
+model class, and separate what a model learned from what the experiment
+permitted. The error concentrates on slow antibodies, and a validity gate can
+flag unusable labels.
 
-% ---------------------------------------------------------------------
 \bibliographystyle{ACM-Reference-Format}
 \bibliography{references}
 
@@ -1589,5 +1481,119 @@ CC-BY-4.0. Reproduce with
 \path{verify_external_tasks.py} from \path{kdd/experiments/}
 (29/29 assertions).
 \end{sloppypar}
+
+\section{Extended Related Work, Limitations, and AI Use}
+\label{app:extended}
+
+\paragraph{Measurement practice in label-free biosensing.}
+Short dissociation windows are known qualitatively to degrade rate constants
+\cite{myszka1997kinetic,myszka1999improving,rich2000advances,kordylewski2025review};
+mass-transport limitation \cite{schuck1996mass} and heterogeneous surface binding
+\cite{svitel2003hetero} are the textbook confounders, and the limit-of-detection
+language of analytical chemistry \cite{currie1968limits} is the closest
+vocabulary for a value only bounded by the instrument. What is absent is a
+per-record window annotation, and therefore any audit of a dataset for the
+regime: we quantify prevalence, magnitude, the floor and the ranking consequence,
+and supply a detection protocol rather than a new measurement technique.
+
+\paragraph{Censored and selective labels.}
+Censoring is well developed for regression and survival data
+\cite{tobin1958limited,cox1972regression}, but here it is a statement about the
+design rather than the response, closer to a limit-of-detection declaration
+\cite{currie1968limits}. The evaluation problem is closer to selective labels
+\cite{lakkaraju2017selective}: the records on which labels look precise are a
+selected subset, and a pooled metric inherits the selection.
+
+\paragraph{Complementary limits.}
+Structural limits on what a single trajectory can reveal are established for
+stochastic reaction networks \cite{thommen2026limits}; ours is narrower and
+operational. The Fisher calculation of \S\ref{sec:fisher} applies the standard
+Cram\'er--Rao apparatus \cite{kay1993fundamentals} to the window as the design
+variable and checks it against a truncation ladder on a real instrument.
+Enhanced-sampling and learned approaches compute rate constants by improving the
+physics or the collective variables \cite{lee2024spib}; their validity conditions
+concern system preparation rather than observation budget. We make no priority
+claim: the contribution is the combination.
+
+
+\paragraph{Model-class dependence.}
+All analysis uses the 1:1 Langmuir model. Heterogeneous binding, mass transport
+limitation and bivalent avidity are outside it, and the model demonstrably
+misfits the T200 recording (residual lag-1 autocorrelation 0.99). The noise
+floor we report is a floor \emph{within} this class and, as the Fisher check of
+\S\ref{sec:fisher} shows, not the Cram\'er--Rao limit; a richer model could move
+it. We do not claim otherwise, and we checked what happens when the model is
+wrong on purpose: the plateau rises and the error becomes U-shaped in $\eps$, but
+the short-window rise---the effect this paper is about---survives
+(Appendix~\ref{app:calib}); a wider battery of wrong models leaves that rise
+intact but makes the error U-shaped in $\eps$ and shifts the numerical design
+rule (Appendix~\ref{app:extra}).
+
+\paragraph{The validity gate.}
+Both gates are trained on the simulated grid, where a generating value exists;
+on Arm~R both are scored against the full-window reference fit rather than the
+truth (a proxy). In-distribution the gate is calibrated (ECE 0.020); after transfer
+the base rate doubles and calibration fails (ECE 0.219), so deployment needs
+recalibration on target-system labels \cite{guo2017calibration}: five labelled
+curves from a new system cut transfer ECE from 0.219 to 0.134, and the proxy
+labels agree with truth at $\kappa=0.78$ (Appendix~\ref{app:extra}). On
+simulated new systems the gate does not transfer zero-shot (AUROC 0.71) and
+needs about 200 local labels to reach 0.85 (E30), while a training-free $\eps$
+rule reaches 0.78 there. A gate is a filter, not a substitute for unbiased labels: it says nothing about
+whether the remaining labels are unbiased, and on the selection task dropping
+flagged labels loses the slowest candidates (precision 0.77 to 0.55 at a 10\%
+window; re-measuring them is the remedy, E31).
+
+\paragraph{The ranking analysis.}
+Nine of 118 Arm~R curves and nine of 117 Arm~S curves sit on the lower parameter
+bound at the full window and are excluded; keeping them makes the 10\%-window
+collapse worse (the selected set is then 100\% censored), so the exclusion is
+conservative. The ranking uses the point estimate only.
+
+\paragraph{Numerical reproducibility.}
+Per-record fitted values differ between machines (numpy/scipy versions
+interacting with an ill-conditioned parameterisation), while counts, schemas and
+aggregates agree; compare in aggregate, and quote single values only within one
+environment.
+
+\paragraph{Heterogeneity across systems.}
+The aggregate curve in Table~\ref{tab:cost} is not reproduced by every system
+(Table~\ref{tab:persystem}). One of the six systems present in Arm~S is
+non-monotone at the largest windows (\texttt{pdl1\_nb}: 0.046 at
+$\eps\in[1,3)$ rising to 0.144 at $\eps\geq3$), and that last cell holds only five
+records, so we do not interpret it. The blind-to-sufficient ratio ranges from
+0.82 (\texttt{pdl1\_fab}) to 5.09 (\texttt{il3\_nb}) across the six systems in
+Arm~S, so the aggregate 3.3 is a summary of this benchmark, not a constant. The
+SPR half of the same archive---two design packages, 1,356 curves across five
+concentrations, \texttt{e23\_spr\_all\_conc.json}---gives a blind-zone share
+of 56\% $[52, 60]$ and a blind-to-sufficient log-error ratio of 8.5
+$[7.2, 10.2]$: the direction replicates on a different modality, the level is
+frame-specific (Appendix~\ref{app:extra}).
+
+\paragraph{What the simulator does not model.}
+The generation stage in \S\ref{sec:gen} reproduces point estimates, not
+censoring: 347 of 2,925 Arm~S records (11.9\%) have a profile interval that never
+closes, almost all at $\eps<0.03$. We flag bound hits as the closest analogue
+and compare only on closed intervals (\S\ref{sec:learning}); were the
+short-window behaviour driven mainly by censoring, the two would not be the same
+quantity. Excluding censored records or imputing them at the bound or the
+profile cap moves Arm~S's ratio between 2.7 and 4.3 (Arm~R 3.1--18.1), and
+restricting the gate target to error-only on uncensored records lowers its CV
+AUROC from 0.958 to 0.916 (Appendix~\ref{app:extra}).
+
+
+\paragraph{Generative AI usage.}
+% REVIEW BEFORE SUBMISSION: this statement must match the authors' actual
+% workflow. Adjust the list below to what was really done, and delete anything
+% that was not.
+Generative AI tools were used for three purposes in preparing this work:
+(i) drafting and editing prose; (ii) code assistance on the experiment and
+figure scripts; and (iii) literature lookup, with every cited entry subsequently
+checked against its DOI/title record. Generative AI was \emph{not} used to
+generate data, to produce any reported number, or to select which results to
+report: every number is emitted by a deterministic script included with the
+submission.
+
+% ---------------------------------------------------------------------
 
 \end{document}
