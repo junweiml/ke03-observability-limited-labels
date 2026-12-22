@@ -60,9 +60,9 @@ E15 Fisher 闭式、E16 bootstrap 区间四个实验并写入论文；摘要/定
 
 | 文件 | 说明 |
 |---|---|
-| `KE03_DNB_2027_draft.pdf` | **13 页**：正文 8（满页）+ 参考文献 + 附录 A–F（约 4 页） |
+| `KE03_DNB_2027_draft.pdf` | **14 页**：正文 8（满页）+ 参考文献 + 附录 A–G（约 5 页） |
 | `ke03_kdd.tex` | ACM sigconf 源文件 |
-| `references.bib` | 30 条（已删未引用条目），卷/页/DOI 已经 Crossref 核对 |
+| `references.bib` | 34 条（含外部数据来源），卷/页/DOI 已经 Crossref 核对 |
 | `figures/` | 4 张图的脚本与 PDF |
 | `experiments/` | 全部实验脚本 + 结果 + 主数据集 |
 | `data/benchmark.csv` | 发布版基准（3515 条） |
@@ -83,16 +83,16 @@ run_all.cmd            # 或：python verify_numbers.py && python check_submissi
 
 | 节 | 内容 | 页 |
 |---|---|---|
-| 1 | Introduction，含 C1/C2/C3 | 1 |
+| 1 | Introduction，含 C1–C4 | 1 |
 | 2 | Problem Formulation（结构 vs 实际可辨识、有效性定义、两层主张） | 1 |
 | 3 | Benchmark and Data（表 1、图 1、校验门、抽样框） | 1.5 |
-| 4 | Learning under Limited Observability（表 2、图 2、图 3、§4.2 Fisher 检验、E10 归因、排名反转、§4.6 负结果、§4.7 有效性门、§4.8 排序影响） | 3 |
+| 4 | Baseline Evaluation and Dataset Characteristics（表 2、图 2、图 3、§4.2 Fisher 检验、E10 归因、排名反转、§4.6 负结果、§4.7 有效性门、§4.8 排序影响） | 3 |
 | 5 | Real-World Anchor and Design Rule（图 4、T200、已发表值、处方） | 1 |
 | 6 | Related Work（5 段、30 条文献） | 0.8 |
 | 7 | Limitations and Ethical Considerations（必填，含门与排序的限定） | 0.5 |
 | 8 | Generative AI Usage（必填） | 0.2 |
 | 9 | Conclusion + What we would do next | 0.4 |
-| 附录 A–F | 数据卡（表 4）、18 条已发表值清单（表 5）、偏差日志、标定与稳健性、补充后验检查（E23–E31）、复现命令 | 3.7 |
+| 附录 A–G | 数据卡、已发表值清单、偏差日志、标定与稳健性、补充检查（E23–E32）、复现命令、外部 BLI 与 Task S | 5 |
 
 ## 四、实验完成情况
 
@@ -330,5 +330,5 @@ OpenReview profile 不完整可 desk reject；每作者每轮 ≤4 篇；摘要�
   - **打包**：`KE03_KDD_delivery_20261222.zip`（323 文件，52.2 MB）= `README_FIRST.md` + handover（209）+ artifact_repo（113，无 `.git`）；MANIFEST 208/208。
    - **2026-12-22 复核已完成**：tex 与 PDF 同步重编译，13 页（正文仍 8 页）、0 Overfull、PDF 标题元数据修复；`check_submission.py` 9/10（唯一 FAIL 仍为作者块）；`CITATION.cff` 的伪仓库 URL 已移除，补全前不再指向不存在的 GitHub 地址。
    - **2026-12-22 口径复核**：新增 E32 权重审计；71.5% 明确为五档截断梯子，补全窗 59.0%；E18 改为按物理 curve 重采样，CI 修正为 [64.7, 78.0]；摘要 gate 改为 0.96 模拟 CV / 0.82 真实 trace / 0.71 zero-shot。
-   - **最终 MANIFEST**：217/217（新增 E32、D&B tasks/splits/verifier 与 D&B PDF 后重算）。
+   - **最终 MANIFEST**：233/233（新增 E32、D&B tasks/splits/verifier、Dryad BLI 与 486 抗体外部数据后重算）。
    - **仍需人工**：填作者块（姓名/单位/邮箱/ORCID）；填 `CITATION.cff` 的作者名并补真实仓库 URL；建远端仓库/带 DOI 的归档；OpenReview 与审稿人提名。公开仓库需在填完后重新提交。
