@@ -1,0 +1,122 @@
+{
+  "definitions": {
+    "rel": "|k_hat - k| / k (Arm S: k = generating value; Arm R: k = full-window reference fit)",
+    "censored": "profile interval did not close (ke03_lib.profile_ci_koff convention)",
+    "ratio": "median rel where eps<1 divided by median rel where eps>=1",
+    "impute_bound": "censored records get k_hat = 1e-9 s^-1 (the fit lower bound)",
+    "impute_cap": "censored records get rel = exp(6) - 1 (profile-CI cap, width_nat = 12)"
+  },
+  "censoring_by_eps_bin": {
+    "S": {
+      "(0,0.01]": {
+        "n": 285,
+        "censored_share": 0.9789473684210527
+      },
+      "(0.01,0.03]": {
+        "n": 40,
+        "censored_share": 0.475
+      },
+      "(0.03,0.1]": {
+        "n": 290,
+        "censored_share": 0.14482758620689656
+      },
+      "(0.1,0.3]": {
+        "n": 570,
+        "censored_share": 0.010526315789473684
+      },
+      "(0.3,1]": {
+        "n": 905,
+        "censored_share": 0.0011049723756906078
+      },
+      "(1,3]": {
+        "n": 425,
+        "censored_share": 0.0
+      },
+      "(3,10]": {
+        "n": 295,
+        "censored_share": 0.0
+      },
+      "(10,inf]": {
+        "n": 115,
+        "censored_share": 0.0
+      },
+      "overall": {
+        "n": 2925,
+        "censored_share": 0.11863247863247864
+      }
+    },
+    "R": {
+      "(0,0.01]": {
+        "n": 58,
+        "censored_share": 0.9137931034482759
+      },
+      "(0.01,0.03]": {
+        "n": 9,
+        "censored_share": 0.1111111111111111
+      },
+      "(0.03,0.1]": {
+        "n": 61,
+        "censored_share": 0.6065573770491803
+      },
+      "(0.1,0.3]": {
+        "n": 114,
+        "censored_share": 0.47368421052631576
+      },
+      "(0.3,1]": {
+        "n": 181,
+        "censored_share": 0.10497237569060773
+      },
+      "(1,3]": {
+        "n": 85,
+        "censored_share": 0.0
+      },
+      "(3,10]": {
+        "n": 59,
+        "censored_share": 0.0
+      },
+      "(10,inf]": {
+        "n": 23,
+        "censored_share": 0.0
+      },
+      "overall": {
+        "n": 590,
+        "censored_share": 0.27796610169491526
+      }
+    }
+  },
+  "ratio_sensitivity": {
+    "S": {
+      "all": 3.334205212775544,
+      "exclude_censored": 3.140782773793924,
+      "impute_bound": 2.701815024887421,
+      "impute_cap": 4.318952244893978,
+      "share_censored": 0.11863247863247864,
+      "median_rel_censored": 0.6416771615088211
+    },
+    "R": {
+      "all": 7.339096236688463,
+      "exclude_censored": 3.1006741647787317,
+      "impute_bound": 7.339096236688463,
+      "impute_cap": 18.098760183072304,
+      "share_censored": 0.27796610169491526,
+      "median_rel_censored": 0.9999987377804225
+    }
+  },
+  "gate_target_sensitivity": {
+    "standard_target_includes_censored": {
+      "auc": 0.9575861753962505,
+      "n": 2925,
+      "base_rate": 0.23863247863247863
+    },
+    "error_only_uncensored": {
+      "auc": 0.915536724247995,
+      "n": 2578,
+      "base_rate": 0.13615205585725368
+    },
+    "standard_scores_vs_error_only_on_uncensored": {
+      "auc": 0.9156556992210337,
+      "n": 2578,
+      "base_rate": 0.13615205585725368
+    }
+  }
+}

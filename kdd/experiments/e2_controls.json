@@ -1,0 +1,42 @@
+{
+  "n_points_full": 65648,
+  "t_a": 180.4,
+  "t_end": 780.04,
+  "full": {
+    "k_off": 0.00013285943871203413,
+    "rmax": 136.65212454911426,
+    "ci_width": 0.007969862315803766,
+    "censored": false
+  },
+  "pointcount": {
+    "n_full": 65648,
+    "n_thin": 23896,
+    "per_cycle": 2987,
+    "n_full_per_cycle": 8206,
+    "n_thin_per_cycle": 2987,
+    "ci_full": 0.007969862315803766,
+    "ci_thin": 0.013273244956508279,
+    "ratio_observed": 1.665429643644937,
+    "ratio_predicted_independent_noise": 1.6574794211300792,
+    "rel_deviation": 0.0047965738901525334,
+    "logvar_vs_logn_slope": -1.0094698706970842
+  },
+  "residuals": {
+    "lag1_autocorr": 0.9928540055654024,
+    "max_abs_residual_RU": 12.16840375291386,
+    "rmax": 136.65212454911426,
+    "max_residual_frac_rmax": 0.08904657569769729,
+    "tail_log_slope_per_s": {
+      "60.0s": -0.0005989012597274357,
+      "180.0s": -0.0003597379520683912,
+      "599.6s": -0.00013206874450324123
+    },
+    "tail_log_slope_per_s_highest_conc_raw": {
+      "60.0s": -0.000576061238097139,
+      "180.0s": -0.0002888326079560333,
+      "599.6s": -0.00011928274324947992
+    },
+    "highest_conc_cycle": 7,
+    "highest_conc_uM": 200.0
+  }
+}

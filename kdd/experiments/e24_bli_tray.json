@@ -1,0 +1,835 @@
+{
+ "definitions": {
+  "eps": "k_off at the full window * T_diss of the record",
+  "err": "|log(k_off_hat / k_off_full)| (reference-relative)",
+  "ratio": "median err where eps<1 divided by median err where eps>=1, censored excluded",
+  "ci": "1000-draw cluster bootstrap by trace (n=14 traces, descriptive only)"
+ },
+ "input": {
+  "file": "TitrationAnalysis-v1.0.0.zip",
+  "nested": "DukeCHSI-TitrationAnalysis-3cc7fdc/Example Files - BLI/BLI Example Tray 1.zip",
+  "n_members": 14,
+  "n_fit_ok": 14,
+  "n_errors": 0,
+  "errors": [],
+  "note": "Octet BLI example tray: 7 concentrations x 2 replicates, one system (AE.A244_gp120 / CH31); exploratory, not part of the benchmark"
+ },
+ "summary": {
+  "n_curves": 14,
+  "n_records": 70,
+  "censored_share": 0.6142857142857143,
+  "share_eps_below_1": 0.8142857142857143,
+  "share_eps_below_1_uncensored": 0.5555555555555556,
+  "median_err_blind": 2.8673057287296917,
+  "median_err_visible": 0.6149517395002859,
+  "ratio_log": 4.662651627036106,
+  "share_ci95": [
+   0.6282142857142857,
+   1.0
+  ],
+  "ratio_ci95": [
+   1.534380127394689,
+   8.763367735769108
+  ]
+ },
+ "curves": [
+  {
+   "curve": "A1Results",
+   "conc_M": 1e-06,
+   "n_points": 6000,
+   "channel": 1,
+   "k_on": 15702393.62055498,
+   "k_off": 1.0189246718144241e-09,
+   "Rmax": 1.0004176393896533e-06,
+   "eps_full": 9.164208498298931e-07,
+   "n_censored": 5,
+   "n_usable_levels": 0,
+   "amp_uncensored": NaN,
+   "usable": false,
+   "replicated": false,
+   "ladder": [
+    {
+     "frac": 1.0,
+     "T_diss": 899.4,
+     "k_off": 1.0189241350877268e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 6000
+    },
+    {
+     "frac": 0.75,
+     "T_diss": 674.55,
+     "k_off": 1.0000002387767005e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 4875
+    },
+    {
+     "frac": 0.5,
+     "T_diss": 449.7,
+     "k_off": 1.0000000862812409e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 3751
+    },
+    {
+     "frac": 0.25,
+     "T_diss": 224.85,
+     "k_off": 1.0186979983155213e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 2627
+    },
+    {
+     "frac": 0.1,
+     "T_diss": 89.94,
+     "k_off": 1.0189205664937653e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 1952
+    }
+   ]
+  },
+  {
+   "curve": "A2Results",
+   "conc_M": 1e-06,
+   "n_points": 6000,
+   "channel": 1,
+   "k_on": 175204717.65489274,
+   "k_off": 1.0092976172899865e-09,
+   "Rmax": 0.0456928991883248,
+   "eps_full": 9.081659960375299e-07,
+   "n_censored": 5,
+   "n_usable_levels": 0,
+   "amp_uncensored": NaN,
+   "usable": false,
+   "replicated": false,
+   "ladder": [
+    {
+     "frac": 1.0,
+     "T_diss": 899.8,
+     "k_off": 1.0092915805907717e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 6000
+    },
+    {
+     "frac": 0.75,
+     "T_diss": 674.8499999999999,
+     "k_off": 1.0092700827240078e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 4875
+    },
+    {
+     "frac": 0.5,
+     "T_diss": 449.9,
+     "k_off": 1.0092670959886752e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 3750
+    },
+    {
+     "frac": 0.25,
+     "T_diss": 224.95,
+     "k_off": 1.0000460861020791e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 2625
+    },
+    {
+     "frac": 0.1,
+     "T_diss": 89.98,
+     "k_off": 1.0019481781376155e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 1950
+    }
+   ]
+  },
+  {
+   "curve": "B1Results",
+   "conc_M": 6e-07,
+   "n_points": 6000,
+   "channel": 1,
+   "k_on": 98163.21774417018,
+   "k_off": 2.1694073425769185e-07,
+   "Rmax": 1.0439001005293232e-06,
+   "eps_full": 0.00019555037785988342,
+   "n_censored": 5,
+   "n_usable_levels": 0,
+   "amp_uncensored": NaN,
+   "usable": false,
+   "replicated": false,
+   "ladder": [
+    {
+     "frac": 1.0,
+     "T_diss": 901.4,
+     "k_off": 2.165704953389376e-07,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 6000
+    },
+    {
+     "frac": 0.75,
+     "T_diss": 676.05,
+     "k_off": 4.7673946902830505e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 4873
+    },
+    {
+     "frac": 0.5,
+     "T_diss": 450.7,
+     "k_off": 2.150934195226763e-07,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 3746
+    },
+    {
+     "frac": 0.25,
+     "T_diss": 225.35,
+     "k_off": 1.5021868329217808e-07,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 2619
+    },
+    {
+     "frac": 0.1,
+     "T_diss": 90.14,
+     "k_off": 1.0048214572073917e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 1943
+    }
+   ]
+  },
+  {
+   "curve": "B2Results",
+   "conc_M": 6e-07,
+   "n_points": 6000,
+   "channel": 1,
+   "k_on": 438377019.08355,
+   "k_off": 4.742152944506254e-08,
+   "Rmax": 1.2350609615962834e-06,
+   "eps_full": 4.2669892194667275e-05,
+   "n_censored": 5,
+   "n_usable_levels": 0,
+   "amp_uncensored": NaN,
+   "usable": false,
+   "replicated": false,
+   "ladder": [
+    {
+     "frac": 1.0,
+     "T_diss": 899.8,
+     "k_off": 4.7394051958459947e-08,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 6000
+    },
+    {
+     "frac": 0.75,
+     "T_diss": 674.8499999999999,
+     "k_off": 2.800537892541547e-08,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 4875
+    },
+    {
+     "frac": 0.5,
+     "T_diss": 449.9,
+     "k_off": 4.719582692343327e-08,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 3750
+    },
+    {
+     "frac": 0.25,
+     "T_diss": 224.95,
+     "k_off": 1.019472562755951e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 2625
+    },
+    {
+     "frac": 0.1,
+     "T_diss": 89.98,
+     "k_off": 1.8702462858442484e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 1950
+    }
+   ]
+  },
+  {
+   "curve": "C1Results",
+   "conc_M": 3e-07,
+   "n_points": 6000,
+   "channel": 1,
+   "k_on": 151.9965803677507,
+   "k_off": 1.562396991649245e-09,
+   "Rmax": 0.04018750986368118,
+   "eps_full": 1.4058448130859906e-06,
+   "n_censored": 5,
+   "n_usable_levels": 0,
+   "amp_uncensored": NaN,
+   "usable": false,
+   "replicated": false,
+   "ladder": [
+    {
+     "frac": 1.0,
+     "T_diss": 899.8,
+     "k_off": 1.0000317605558946e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 6000
+    },
+    {
+     "frac": 0.75,
+     "T_diss": 674.8499999999999,
+     "k_off": 1.0000009317808335e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 4875
+    },
+    {
+     "frac": 0.5,
+     "T_diss": 449.9,
+     "k_off": 1.000000000000587e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 3750
+    },
+    {
+     "frac": 0.25,
+     "T_diss": 224.95,
+     "k_off": 1.0046524906321264e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 2625
+    },
+    {
+     "frac": 0.1,
+     "T_diss": 89.98,
+     "k_off": 1.0000000055870267e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 1950
+    }
+   ]
+  },
+  {
+   "curve": "C2Results",
+   "conc_M": 3e-07,
+   "n_points": 6000,
+   "channel": 1,
+   "k_on": 705.9622335747008,
+   "k_off": 1.0612573512274025e-09,
+   "Rmax": 1.0003673752737093e-06,
+   "eps_full": 9.549193646344168e-07,
+   "n_censored": 4,
+   "n_usable_levels": 1,
+   "amp_uncensored": NaN,
+   "usable": false,
+   "replicated": false,
+   "ladder": [
+    {
+     "frac": 1.0,
+     "T_diss": 899.8,
+     "k_off": 1.0612528837891244e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 6000
+    },
+    {
+     "frac": 0.75,
+     "T_diss": 674.8499999999999,
+     "k_off": 1.0000002806541107e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 4875
+    },
+    {
+     "frac": 0.5,
+     "T_diss": 449.9,
+     "k_off": 1.000001398800768e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 3750
+    },
+    {
+     "frac": 0.25,
+     "T_diss": 224.95,
+     "k_off": 1.0000029463792009e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 2625
+    },
+    {
+     "frac": 0.1,
+     "T_diss": 89.98,
+     "k_off": 0.00019216822379018508,
+     "ci_width": 0.18325484823435545,
+     "censored": false,
+     "n_points": 1950
+    }
+   ]
+  },
+  {
+   "curve": "D1Results",
+   "conc_M": 1.5e-07,
+   "n_points": 6000,
+   "channel": 1,
+   "k_on": 0.11005470873533865,
+   "k_off": 0.0003128783940326725,
+   "Rmax": 0.012339849407687708,
+   "eps_full": 0.28202858438105094,
+   "n_censored": 3,
+   "n_usable_levels": 2,
+   "amp_uncensored": 1.2079991038764775,
+   "usable": true,
+   "replicated": false,
+   "ladder": [
+    {
+     "frac": 1.0,
+     "T_diss": 901.4,
+     "k_off": 0.0003123537775938589,
+     "ci_width": 7.015631653834134,
+     "censored": false,
+     "n_points": 6000
+    },
+    {
+     "frac": 0.75,
+     "T_diss": 676.05,
+     "k_off": 1.7787729556897883e-05,
+     "ci_width": 8.474876750959083,
+     "censored": false,
+     "n_points": 4873
+    },
+    {
+     "frac": 0.5,
+     "T_diss": 450.7,
+     "k_off": 1.1096517210387449e-05,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 3746
+    },
+    {
+     "frac": 0.25,
+     "T_diss": 225.35,
+     "k_off": 2.130503396640535e-08,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 2619
+    },
+    {
+     "frac": 0.1,
+     "T_diss": 90.14,
+     "k_off": 1.2290473279819412e-07,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 1943
+    }
+   ]
+  },
+  {
+   "curve": "D2Results",
+   "conc_M": 1.5e-07,
+   "n_points": 6000,
+   "channel": 1,
+   "k_on": 2.84064473201222,
+   "k_off": 2.108245648884158e-08,
+   "Rmax": 0.01230157657966957,
+   "eps_full": 1.789478906772873e-05,
+   "n_censored": 5,
+   "n_usable_levels": 0,
+   "amp_uncensored": NaN,
+   "usable": false,
+   "replicated": false,
+   "ladder": [
+    {
+     "frac": 1.0,
+     "T_diss": 848.8,
+     "k_off": 2.6331050250174914e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 6000
+    },
+    {
+     "frac": 0.75,
+     "T_diss": 636.5999999999999,
+     "k_off": 2.7780771190209424e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 4939
+    },
+    {
+     "frac": 0.5,
+     "T_diss": 424.4,
+     "k_off": 1.0027142199814866e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 3878
+    },
+    {
+     "frac": 0.25,
+     "T_diss": 212.2,
+     "k_off": 1.0000000183387251e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 2817
+    },
+    {
+     "frac": 0.1,
+     "T_diss": 84.88,
+     "k_off": 1.0145109607644503e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 2180
+    }
+   ]
+  },
+  {
+   "curve": "E1Results",
+   "conc_M": 7.5e-08,
+   "n_points": 6000,
+   "channel": 1,
+   "k_on": 0.012650543220837309,
+   "k_off": 2.3607043919670864e-06,
+   "Rmax": 1.9999999999999998,
+   "eps_full": 0.002124161811891984,
+   "n_censored": 0,
+   "n_usable_levels": 5,
+   "amp_uncensored": 4.268426011208146,
+   "usable": true,
+   "replicated": false,
+   "ladder": [
+    {
+     "frac": 1.0,
+     "T_diss": 899.8,
+     "k_off": 2.3607043284759467e-06,
+     "ci_width": 0.12080250820145189,
+     "censored": false,
+     "n_points": 6000
+    },
+    {
+     "frac": 0.75,
+     "T_diss": 674.8499999999999,
+     "k_off": 3.983226720450048e-06,
+     "ci_width": 0.10929215769283651,
+     "censored": false,
+     "n_points": 4875
+    },
+    {
+     "frac": 0.5,
+     "T_diss": 449.9,
+     "k_off": 9.044512673322664e-06,
+     "ci_width": 0.08356482069939553,
+     "censored": false,
+     "n_points": 3750
+    },
+    {
+     "frac": 0.25,
+     "T_diss": 224.95,
+     "k_off": 4.273798549783518e-05,
+     "ci_width": 0.3566902542952448,
+     "censored": false,
+     "n_points": 2625
+    },
+    {
+     "frac": 0.1,
+     "T_diss": 89.98,
+     "k_off": 0.0001682524505010866,
+     "ci_width": 0.32322501321323216,
+     "censored": false,
+     "n_points": 1950
+    }
+   ]
+  },
+  {
+   "curve": "E2Results",
+   "conc_M": 7.5e-08,
+   "n_points": 6000,
+   "channel": 1,
+   "k_on": 0.013522996976738042,
+   "k_off": 3.825355904824086e-06,
+   "Rmax": 1.9999999999999831,
+   "eps_full": 0.0034420552431607123,
+   "n_censored": 0,
+   "n_usable_levels": 5,
+   "amp_uncensored": 6.434609896724716,
+   "usable": true,
+   "replicated": false,
+   "ladder": [
+    {
+     "frac": 1.0,
+     "T_diss": 899.8,
+     "k_off": 3.825355906553844e-06,
+     "ci_width": 0.08638050593435764,
+     "censored": false,
+     "n_points": 6000
+    },
+    {
+     "frac": 0.75,
+     "T_diss": 674.8499999999999,
+     "k_off": 4.879321150176717e-06,
+     "ci_width": 0.11861148499883711,
+     "censored": false,
+     "n_points": 4875
+    },
+    {
+     "frac": 0.5,
+     "T_diss": 449.9,
+     "k_off": 1.4320217772688095e-05,
+     "ci_width": 0.5558248583693057,
+     "censored": false,
+     "n_points": 3750
+    },
+    {
+     "frac": 0.25,
+     "T_diss": 224.95,
+     "k_off": 0.00011554930383881369,
+     "ci_width": 0.41371512366458774,
+     "censored": false,
+     "n_points": 2625
+    },
+    {
+     "frac": 0.1,
+     "T_diss": 89.98,
+     "k_off": 0.0005869395439143066,
+     "ci_width": 0.33882490871474147,
+     "censored": false,
+     "n_points": 1950
+    }
+   ]
+  },
+  {
+   "curve": "F1Results",
+   "conc_M": 4e-08,
+   "n_points": 6000,
+   "channel": 1,
+   "k_on": 0.044145535568180544,
+   "k_off": 0.005447350898687231,
+   "Rmax": 0.012187889354367805,
+   "eps_full": 5.2000411678868295,
+   "n_censored": 1,
+   "n_usable_levels": 4,
+   "amp_uncensored": 5.57064467286198,
+   "usable": true,
+   "replicated": false,
+   "ladder": [
+    {
+     "frac": 1.0,
+     "T_diss": 954.5999999999999,
+     "k_off": 0.005447625958670275,
+     "ci_width": 0.30065691005438566,
+     "censored": false,
+     "n_points": 6000
+    },
+    {
+     "frac": 0.75,
+     "T_diss": 715.9499999999999,
+     "k_off": 0.0031808917979441065,
+     "ci_width": 0.14797890419140458,
+     "censored": false,
+     "n_points": 4806
+    },
+    {
+     "frac": 0.5,
+     "T_diss": 477.29999999999995,
+     "k_off": 0.0026103766540112767,
+     "ci_width": 0.360909644048661,
+     "censored": false,
+     "n_points": 3613
+    },
+    {
+     "frac": 0.25,
+     "T_diss": 238.64999999999998,
+     "k_off": 1.6548143706258554e-05,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 2420
+    },
+    {
+     "frac": 0.1,
+     "T_diss": 95.46,
+     "k_off": 5.472353015074296e-05,
+     "ci_width": 0.8243378943298012,
+     "censored": false,
+     "n_points": 1704
+    }
+   ]
+  },
+  {
+   "curve": "F2Results",
+   "conc_M": 4e-08,
+   "n_points": 6000,
+   "channel": 1,
+   "k_on": 790824987.1718321,
+   "k_off": 1.4336536748571069e-09,
+   "Rmax": 1.0090596163475976e-06,
+   "eps_full": 1.354229261270023e-06,
+   "n_censored": 5,
+   "n_usable_levels": 0,
+   "amp_uncensored": NaN,
+   "usable": false,
+   "replicated": false,
+   "ladder": [
+    {
+     "frac": 1.0,
+     "T_diss": 944.5999999999999,
+     "k_off": 1.3775747782642074e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 6000
+    },
+    {
+     "frac": 0.75,
+     "T_diss": 708.4499999999999,
+     "k_off": 1.000255622094473e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 4819
+    },
+    {
+     "frac": 0.5,
+     "T_diss": 472.29999999999995,
+     "k_off": 1.0008415290049013e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 3638
+    },
+    {
+     "frac": 0.25,
+     "T_diss": 236.14999999999998,
+     "k_off": 1.4336227052115388e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 2457
+    },
+    {
+     "frac": 0.1,
+     "T_diss": 94.46,
+     "k_off": 1.4336275908180375e-09,
+     "ci_width": 12.0,
+     "censored": true,
+     "n_points": 1749
+    }
+   ]
+  },
+  {
+   "curve": "G1Results",
+   "conc_M": 2e-08,
+   "n_points": 6000,
+   "channel": 1,
+   "k_on": 7.72677968410228e-05,
+   "k_off": 0.016483156749543,
+   "Rmax": 1.999999999147443,
+   "eps_full": 14.83154444323879,
+   "n_censored": 0,
+   "n_usable_levels": 5,
+   "amp_uncensored": 2.174064218587475,
+   "usable": true,
+   "replicated": false,
+   "ladder": [
+    {
+     "frac": 1.0,
+     "T_diss": 899.8,
+     "k_off": 0.016483156749543,
+     "ci_width": 0.1307488107122481,
+     "censored": false,
+     "n_points": 6000
+    },
+    {
+     "frac": 0.75,
+     "T_diss": 674.8499999999999,
+     "k_off": 0.013948150002737143,
+     "ci_width": 0.1324396850541234,
+     "censored": false,
+     "n_points": 4875
+    },
+    {
+     "frac": 0.5,
+     "T_diss": 449.9,
+     "k_off": 0.008251569273766917,
+     "ci_width": 0.1886860856320709,
+     "censored": false,
+     "n_points": 3750
+    },
+    {
+     "frac": 0.25,
+     "T_diss": 224.95,
+     "k_off": 0.003551584865917374,
+     "ci_width": 0.08678956399671733,
+     "censored": false,
+     "n_points": 2625
+    },
+    {
+     "frac": 0.1,
+     "T_diss": 89.98,
+     "k_off": 6.284483965818117e-05,
+     "ci_width": 0.09046488022431731,
+     "censored": false,
+     "n_points": 1950
+    }
+   ]
+  },
+  {
+   "curve": "G2Results",
+   "conc_M": 2e-08,
+   "n_points": 6000,
+   "channel": 1,
+   "k_on": 1.940918078341786e-05,
+   "k_off": 0.0052904884433007246,
+   "Rmax": 1.9999999320129291,
+   "eps_full": 5.213247312028534,
+   "n_censored": 0,
+   "n_usable_levels": 5,
+   "amp_uncensored": 10.417938337500457,
+   "usable": true,
+   "replicated": false,
+   "ladder": [
+    {
+     "frac": 1.0,
+     "T_diss": 985.4,
+     "k_off": 0.005290491262327537,
+     "ci_width": 0.1240701770875603,
+     "censored": false,
+     "n_points": 6000
+    },
+    {
+     "frac": 0.75,
+     "T_diss": 739.05,
+     "k_off": 0.0031569613087229255,
+     "ci_width": 0.20283708069473505,
+     "censored": false,
+     "n_points": 4768
+    },
+    {
+     "frac": 0.5,
+     "T_diss": 492.7,
+     "k_off": 0.001539424754365232,
+     "ci_width": 0.1195417724084109,
+     "censored": false,
+     "n_points": 3536
+    },
+    {
+     "frac": 0.25,
+     "T_diss": 246.35,
+     "k_off": 2.3983865360237458e-05,
+     "ci_width": 0.9371154948603362,
+     "censored": false,
+     "n_points": 2304
+    },
+    {
+     "frac": 0.1,
+     "T_diss": 98.54,
+     "k_off": 2.415804910703292e-05,
+     "ci_width": 1.2453788137063384,
+     "censored": false,
+     "n_points": 1565
+    }
+   ]
+  }
+ ]
+}

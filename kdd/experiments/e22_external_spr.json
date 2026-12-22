@@ -1,0 +1,90 @@
+{
+  "definitions": {
+    "eps": "k_off at the full window * T_diss of the record",
+    "err": "|log(k_off_hat / k_off_full)|, reference-relative (no truth exists for real curves)",
+    "ratio": "median err where eps<1 divided by median err where eps>=1, censored records excluded",
+    "ci": "2000-draw cluster bootstrap by curve (records of one curve are not independent)"
+  },
+  "inputs": {
+    "pdl1": {
+      "file": "e21_external_pdl1.json",
+      "n_curves": 165,
+      "n_errors": 14
+    },
+    "il3": {
+      "file": "e21_external_il3.json",
+      "n_curves": 100,
+      "n_errors": 31
+    }
+  },
+  "datasets": {
+    "PDL1_FAB_SPR": {
+      "n_curves": 165,
+      "n_records": 825,
+      "censored_share": 0.25575757575757574,
+      "share_eps_below_1": 0.576969696969697,
+      "share_eps_below_1_uncensored": 0.44462540716612375,
+      "median_err_blind": 0.630548788403499,
+      "median_err_visible": 0.08816204918373925,
+      "ratio_log": 7.1521566733251305,
+      "ratio_rel": 9.533341230013708,
+      "share_ci95": [
+        0.5163636363636364,
+        0.635181818181818
+      ],
+      "ratio_ci95": [
+        4.707857363198187,
+        9.955575224388024
+      ]
+    },
+    "IL3_SPR": {
+      "n_curves": 100,
+      "n_records": 500,
+      "censored_share": 0.472,
+      "share_eps_below_1": 0.55,
+      "share_eps_below_1_uncensored": 0.1856060606060606,
+      "median_err_blind": 1.5029629237682816,
+      "median_err_visible": 0.1526090487717022,
+      "ratio_log": 9.848452210829658,
+      "ratio_rel": 21.19851173568221,
+      "share_ci95": [
+        0.466,
+        0.636
+      ],
+      "ratio_ci95": [
+        5.195531016647388,
+        40.1470336398281
+      ]
+    }
+  },
+  "benchmark_armR": {
+    "n_curves": 118,
+    "n_records": 590,
+    "censored_share": 0.27796610169491526,
+    "share_eps_below_1": 0.7169491525423729,
+    "share_eps_below_1_uncensored": 0.607981220657277,
+    "median_err_blind": 0.13917726288252547,
+    "median_err_visible": 0.0425441202226925,
+    "ratio_log": 3.271363049794365,
+    "ratio_rel": 3.4358173830879926
+  },
+  "pooled": {
+    "n_curves": 265,
+    "n_records": 1325,
+    "censored_share": 0.3373584905660377,
+    "share_eps_below_1": 0.5667924528301886,
+    "share_eps_below_1_uncensored": 0.36674259681093396,
+    "median_err_blind": 0.7047357814339681,
+    "median_err_visible": 0.10906143420900163,
+    "ratio_log": 6.461823893526252,
+    "ratio_rel": 8.880537764037788,
+    "share_ci95": [
+      0.5184905660377358,
+      0.6135849056603774
+    ],
+    "ratio_ci95": [
+      4.866065372585541,
+      8.92899239963328
+    ]
+  }
+}

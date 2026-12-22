@@ -1,0 +1,48 @@
+{
+  "definition": "eps_diss = k_off_ref * T_diss_s; full-window = truncation_frac 1.0",
+  "n_total": 3515,
+  "levels": {
+    "0.10": {
+      "n": 703,
+      "share_eps_below_1": 0.914651493598862
+    },
+    "0.25": {
+      "n": 703,
+      "share_eps_below_1": 0.8122332859174964
+    },
+    "0.50": {
+      "n": 703,
+      "share_eps_below_1": 0.6500711237553343
+    },
+    "0.75": {
+      "n": 703,
+      "share_eps_below_1": 0.6073968705547653
+    },
+    "1.00": {
+      "n": 703,
+      "share_eps_below_1": 0.5903271692745377
+    }
+  },
+  "ladder_equal_weight_share_below_1": 0.7149359886201991,
+  "full_window": {
+    "n": 703,
+    "n_curves": 235,
+    "share_eps_below_1": 0.5903271692745377,
+    "share_ci95_cluster": [
+      0.49644381223328593,
+      0.6779661016949152
+    ],
+    "arm_R_share": 0.5932203389830508,
+    "arm_S_share": 0.5897435897435898,
+    "arm_S_n": 585,
+    "arm_S_ratio": 3.9735927883735522,
+    "ratio_ci95_cluster": [
+      2.45040233293621,
+      5.781131212879797
+    ]
+  },
+  "note": "The 71.5% headline is the equal-weight mean of five truncation levels; the full-window share is 59.0% across 703 full-window records.",
+  "resample_unit": "curve",
+  "n_boot": 2000,
+  "seed": 0
+}

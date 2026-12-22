@@ -1,0 +1,129 @@
+{
+  "status": "ok",
+  "input_dir": "../../04_lib/kinetics-identifiability/data/minimal_test",
+  "n_curves": 2,
+  "n_errors": 0,
+  "errors": [],
+  "by_system": {
+    "minimal_test": {
+      "n": 2,
+      "share_eps_below_1": 1.0,
+      "median_eps_full": 0.01954628092399935,
+      "median_amp_uncensored": 18.67340971430191,
+      "n_with_censored": 2,
+      "frac_replicated": 0.5
+    }
+  },
+  "curves": [
+    {
+      "system": "minimal_test",
+      "curve": "bli_sensor_A1",
+      "k_on": 212107820.20218277,
+      "k_off": 1.0011940722689668e-09,
+      "Rmax": 1.023720919734642e-06,
+      "eps_full": 9.004739485987088e-07,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 899.4,
+          "k_off": 1.0011940722529605e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 6000
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 674.55,
+          "k_off": 1.0011938563526376e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 4875
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 449.7,
+          "k_off": 1.0011938433110548e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 3751
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 224.85,
+          "k_off": 1.0011937896372516e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 2627
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 89.94,
+          "k_off": 1.1307881269415013e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1952
+        }
+      ]
+    },
+    {
+      "system": "minimal_test",
+      "curve": "t200_cycle_C200",
+      "k_on": 0.008669047092938842,
+      "k_off": 6.517449378801284e-05,
+      "Rmax": 112.68729999999991,
+      "eps_full": 0.039091661374050096,
+      "n_censored": 2,
+      "n_usable_levels": 3,
+      "amp_uncensored": 18.67340971430191,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 599.8,
+          "k_off": 6.517458361963345e-05,
+          "ci_width": 0.05332308914512396,
+          "censored": false,
+          "n_points": 8206
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 449.84999999999997,
+          "k_off": 5.480703359284367e-05,
+          "ci_width": 0.09968643914908171,
+          "censored": false,
+          "n_points": 6706
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 299.9,
+          "k_off": 1.0778261688920353e-05,
+          "ci_width": 0.9957238908391446,
+          "censored": false,
+          "n_points": 5207
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 149.95,
+          "k_off": 1.000000000067719e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 3886
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 59.98,
+          "k_off": 1.0000000008179988e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 2986
+        }
+      ]
+    }
+  ]
+}

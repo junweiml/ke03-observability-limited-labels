@@ -1,0 +1,5644 @@
+{
+  "status": "ok",
+  "input_dir": "Germinal_IL3_data_package.zip :: package/raw_data/*_1000.0.csv (131 traces, 100 fitted)",
+  "n_curves": 100,
+  "n_errors": 31,
+  "errors": [
+    {
+      "file": "il3_scfv_s137188_abmpnn_3_1_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s137188_abmpnn_3_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s181275_abmpnn_2_2_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s193126_abmpnn_4_1_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s193126_abmpnn_4_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s300023_abmpnn_3_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s300023_abmpnn_3_4_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s360879_abmpnn_4_2_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s539804_abmpnn_1_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s562781_abmpnn_4_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s616965_abmpnn_2_2_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s616965_abmpnn_2_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s625865_abmpnn_3_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s658823_abmpnn_1_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s6909_abmpnn_4_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s727690_abmpnn_1_1_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s758514_abmpnn_1_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s765601_abmpnn_1_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s781690_abmpnn_1_2_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s803159_abmpnn_4_1_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s828221_abmpnn_4_1_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s828221_abmpnn_4_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s898103_abmpnn_1_1_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s898103_abmpnn_1_2_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s898103_abmpnn_1_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s917999_abmpnn_1_2_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s917999_abmpnn_1_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s936201_abmpnn_4_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s936799_abmpnn_1_3_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s936799_abmpnn_4_2_1000.0.csv",
+      "error": "no usable response column"
+    },
+    {
+      "file": "il3_scfv_s982669_abmpnn_2_3_1000.0.csv",
+      "error": "no usable response column"
+    }
+  ],
+  "by_system": {
+    "IL3_SPR_1000nM": {
+      "n": 100,
+      "share_eps_below_1": 0.47,
+      "median_eps_full": 3.1153652156526297,
+      "median_amp_uncensored": 2.803281458229912,
+      "n_with_censored": 64,
+      "frac_replicated": 0.27
+    }
+  },
+  "curves": [
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "Human_IL-3_R_alpha___CD123_Protein_-_Pos._Ctrl_1_1000.0",
+      "k_on": 199661179.58224666,
+      "k_off": 0.006979946636311951,
+      "Rmax": 0.1967294612032525,
+      "eps_full": 2.5239487036904014,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 11.10692246678506,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 361.59999999999997,
+          "k_off": 0.006979930327501288,
+          "ci_width": 0.10972590162418783,
+          "censored": false,
+          "n_points": 2961
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 271.2,
+          "k_off": 0.0048530185510037216,
+          "ci_width": 0.32446289877407253,
+          "censored": false,
+          "n_points": 2515
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 180.79999999999998,
+          "k_off": 0.003261706153110021,
+          "ci_width": 0.16345243924297392,
+          "censored": false,
+          "n_points": 2064
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 90.39999999999999,
+          "k_off": 0.003304583634476575,
+          "ci_width": 1.218717081937939,
+          "censored": false,
+          "n_points": 1613
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 36.16,
+          "k_off": 1.000595284910111e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1342
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "Human_IL-3_R_alpha___CD123_Protein_-_Pos._Ctrl_2_1000.0",
+      "k_on": 0.4574051460678669,
+      "k_off": 0.008701467250499377,
+      "Rmax": 0.17872297427374284,
+      "eps_full": 3.0402926573244824,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 3.313601279380229,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 349.4,
+          "k_off": 0.008701464678424555,
+          "ci_width": 0.058296132599934936,
+          "censored": false,
+          "n_points": 2961
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 262.04999999999995,
+          "k_off": 0.00696695089003244,
+          "ci_width": 0.09104836476035416,
+          "censored": false,
+          "n_points": 2526
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 174.7,
+          "k_off": 0.004946673496134286,
+          "ci_width": 0.1378446170128882,
+          "censored": false,
+          "n_points": 2089
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 87.35,
+          "k_off": 0.005546407747980084,
+          "ci_width": 0.19317013956606388,
+          "censored": false,
+          "n_points": 1657
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 34.94,
+          "k_off": 1.000000038498564e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1397
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "Human_IL-3_R_alpha___CD123_Protein_-_Pos._Ctrl_3_1000.0",
+      "k_on": 812830516.1641052,
+      "k_off": 0.01630693035735283,
+      "Rmax": 0.1668853872544386,
+      "eps_full": 5.24430880292467,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 45.70901765857009,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 321.6,
+          "k_off": 0.0163059770268548,
+          "ci_width": 0.2500038316939026,
+          "censored": false,
+          "n_points": 2963
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 241.20000000000002,
+          "k_off": 0.015693704399156065,
+          "ci_width": 0.056887136306613684,
+          "censored": false,
+          "n_points": 2567
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 160.8,
+          "k_off": 0.013280589552314438,
+          "ci_width": 0.6623048766050488,
+          "censored": false,
+          "n_points": 2165
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 80.4,
+          "k_off": 0.011356325531182593,
+          "ci_width": 0.11399268265813589,
+          "censored": false,
+          "n_points": 1763
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 32.160000000000004,
+          "k_off": 0.0057839112175504664,
+          "ci_width": 2.6002551179844886,
+          "censored": false,
+          "n_points": 1521
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s129697_abmpnn_4_1_1000.0",
+      "k_on": 87544.04147442646,
+      "k_off": 1.0756060795423397e-09,
+      "Rmax": 0.3338117093015492,
+      "eps_full": 7.235602097081316e-08,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 67.26999999999998,
+          "k_off": 1.0000000027146648e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 997
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 50.452499999999986,
+          "k_off": 1.0020814528280598e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 977
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 33.63499999999999,
+          "k_off": 1.0000015813271514e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 961
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 16.817499999999995,
+          "k_off": 1.000000000609689e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 942
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 6.7269999999999985,
+          "k_off": 1.0000000082002218e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 932
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s129697_abmpnn_4_2_1000.0",
+      "k_on": 0.002868319268117339,
+      "k_off": 1.0000000000000042e-09,
+      "Rmax": 7.301799999999999,
+      "eps_full": 4.870000000000025e-08,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 48.700000000000045,
+          "k_off": 1.0000000000105807e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1001
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 36.525000000000034,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 987
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 24.350000000000023,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 973
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 12.175000000000011,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 962
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 4.8700000000000045,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 954
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s129697_abmpnn_4_3_1000.0",
+      "k_on": 9877419.548364917,
+      "k_off": 0.007602993821166995,
+      "Rmax": 2.840199999999669,
+      "eps_full": 6.554464943289855,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 6.495805240989145,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 862.09,
+          "k_off": 0.007603117811099789,
+          "ci_width": 0.13878291752189398,
+          "censored": false,
+          "n_points": 977
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 646.5675,
+          "k_off": 0.006966669312079771,
+          "ci_width": 0.17069983994588256,
+          "censored": false,
+          "n_points": 741
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 431.045,
+          "k_off": 0.006295494781733384,
+          "ci_width": 0.20682376343756914,
+          "censored": false,
+          "n_points": 504
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 215.5225,
+          "k_off": 0.011964655599953244,
+          "ci_width": 0.47022028523497283,
+          "censored": false,
+          "n_points": 272
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 86.209,
+          "k_off": 0.03444785463669992,
+          "ci_width": 0.9015068029984832,
+          "censored": false,
+          "n_points": 130
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s137188_abmpnn_3_2_1000.0",
+      "k_on": 941931965.2462765,
+      "k_off": 0.01796623968248921,
+      "Rmax": 2.6157999999999997,
+      "eps_full": 16.025346809589898,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 2.301579522945986,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 891.9699999999999,
+          "k_off": 0.01796625938356234,
+          "ci_width": 0.18620836082845926,
+          "censored": false,
+          "n_points": 1001
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 668.9775,
+          "k_off": 0.015018728985092288,
+          "ci_width": 0.18345825630240142,
+          "censored": false,
+          "n_points": 750
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 445.98499999999996,
+          "k_off": 0.011602614849379994,
+          "ci_width": 0.2262049149721861,
+          "censored": false,
+          "n_points": 501
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 222.99249999999998,
+          "k_off": 0.01755327796317616,
+          "ci_width": 0.2857340781483799,
+          "censored": false,
+          "n_points": 257
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 89.197,
+          "k_off": 0.03262763468146959,
+          "ci_width": 0.42224376602098346,
+          "censored": false,
+          "n_points": 106
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s139337_abmpnn_3_1_1000.0",
+      "k_on": 0.02326347823791883,
+      "k_off": 0.02545286069805535,
+      "Rmax": 7.526199999999999,
+      "eps_full": 16.438730081839047,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 1.689328695107973,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 645.85,
+          "k_off": 0.025452056837673674,
+          "ci_width": 0.16485877591185272,
+          "censored": false,
+          "n_points": 996
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 484.38750000000005,
+          "k_off": 0.02408770646131065,
+          "ci_width": 0.17258532345294952,
+          "censored": false,
+          "n_points": 815
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 322.925,
+          "k_off": 0.02199648310364287,
+          "ci_width": 0.19276439119130373,
+          "censored": false,
+          "n_points": 633
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 161.4625,
+          "k_off": 0.016526457532834632,
+          "ci_width": 0.2608732529915869,
+          "censored": false,
+          "n_points": 452
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 64.58500000000001,
+          "k_off": 0.014051462825089987,
+          "ci_width": 0.27850066078826785,
+          "censored": false,
+          "n_points": 343
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s139337_abmpnn_3_2_1000.0",
+      "k_on": 990501396.8647915,
+      "k_off": 1.0000007055778868e-09,
+      "Rmax": 1.1421850526247255,
+      "eps_full": 3.533002492806678e-08,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 35.33000000000004,
+          "k_off": 1.0000006901331674e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1005
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 26.49750000000003,
+          "k_off": 1.0000000000305398e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 994
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 17.66500000000002,
+          "k_off": 1.000000660164906e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 984
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 8.83250000000001,
+          "k_off": 1.0000006929933526e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 974
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 3.5330000000000044,
+          "k_off": 1.0000000034467084e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 968
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s139337_abmpnn_3_3_1000.0",
+      "k_on": 8.73061507779214,
+      "k_off": 0.060363493125742705,
+      "Rmax": 0.4697796861057183,
+      "eps_full": 37.64871066252573,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 1.984690864750982,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 623.7,
+          "k_off": 0.06039286786677732,
+          "ci_width": 0.8186425380408764,
+          "censored": false,
+          "n_points": 979
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 467.77500000000003,
+          "k_off": 0.053867837569388864,
+          "ci_width": 0.7303981322329491,
+          "censored": false,
+          "n_points": 807
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 311.85,
+          "k_off": 0.04189994728507251,
+          "ci_width": 0.623710279352963,
+          "censored": false,
+          "n_points": 636
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 155.925,
+          "k_off": 0.02177430021325502,
+          "ci_width": 0.8997912302147597,
+          "censored": false,
+          "n_points": 465
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 62.370000000000005,
+          "k_off": 0.01878835593340884,
+          "ci_width": 1.2378720936831087,
+          "censored": false,
+          "n_points": 361
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s181201_abmpnn_3_1_1000.0",
+      "k_on": 19.78665591691191,
+      "k_off": 0.024547314919212745,
+      "Rmax": 1.3308916907508435,
+      "eps_full": 16.225529688450433,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 2.303247609301001,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 660.99,
+          "k_off": 0.024548620773073612,
+          "ci_width": 0.294259614078328,
+          "censored": false,
+          "n_points": 999
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 495.7425,
+          "k_off": 0.021599758972249014,
+          "ci_width": 0.2896671968046576,
+          "censored": false,
+          "n_points": 812
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 330.495,
+          "k_off": 0.01870518243415751,
+          "ci_width": 0.336478108773008,
+          "censored": false,
+          "n_points": 626
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 165.2475,
+          "k_off": 0.008798194931005478,
+          "ci_width": 0.6671752785332501,
+          "censored": false,
+          "n_points": 441
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 66.099,
+          "k_off": 1.064572246123171e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 331
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s181201_abmpnn_3_2_1000.0",
+      "k_on": 997901441.7301638,
+      "k_off": 0.0061552408928478046,
+      "Rmax": 4.266899970917321,
+      "eps_full": 5.390144449866822,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 5.158598315348393,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 875.6999999999999,
+          "k_off": 0.006155565213852073,
+          "ci_width": 0.1322557784151286,
+          "censored": false,
+          "n_points": 970
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 656.775,
+          "k_off": 0.005425126027668751,
+          "ci_width": 0.1662319574970752,
+          "censored": false,
+          "n_points": 729
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 437.84999999999997,
+          "k_off": 0.005528808857243435,
+          "ci_width": 0.217220219084993,
+          "censored": false,
+          "n_points": 489
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 218.92499999999998,
+          "k_off": 0.01036334588402432,
+          "ci_width": 0.3391101765446365,
+          "censored": false,
+          "n_points": 258
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 87.57,
+          "k_off": 0.03149836848672631,
+          "ci_width": 0.6822544357273728,
+          "censored": false,
+          "n_points": 113
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s181201_abmpnn_3_3_1000.0",
+      "k_on": 0.007215617800416184,
+      "k_off": 0.028955186515186058,
+      "Rmax": 7.5878,
+      "eps_full": 18.32718530478701,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 1.1128390523718175,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 632.9499999999999,
+          "k_off": 0.02895863381700963,
+          "ci_width": 0.2744827268179506,
+          "censored": false,
+          "n_points": 971
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 474.7125,
+          "k_off": 0.027128379195341543,
+          "ci_width": 0.2713561824057251,
+          "censored": false,
+          "n_points": 798
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 316.47499999999997,
+          "k_off": 0.024725312671813302,
+          "ci_width": 0.2793464215938002,
+          "censored": false,
+          "n_points": 624
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 158.23749999999998,
+          "k_off": 0.021212258572200448,
+          "ci_width": 0.29169592843391,
+          "censored": false,
+          "n_points": 450
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 63.294999999999995,
+          "k_off": 0.02041252057539224,
+          "ci_width": 0.3019757568836212,
+          "censored": false,
+          "n_points": 345
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s181275_abmpnn_2_1_1000.0",
+      "k_on": 912235407.951598,
+      "k_off": 1.004315054777418e-09,
+      "Rmax": 1.0037758622454442e-06,
+      "eps_full": 8.983598164984009e-08,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 89.45000000000005,
+          "k_off": 1.004315054777418e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1005
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 67.08750000000003,
+          "k_off": 1.004315054777418e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 979
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 44.72500000000002,
+          "k_off": 1.004315054777418e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 954
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 22.36250000000001,
+          "k_off": 1.004315054777418e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 929
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 8.945000000000006,
+          "k_off": 1.004315054777418e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 914
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s181275_abmpnn_2_3_1000.0",
+      "k_on": 0.09010089531541962,
+      "k_off": 0.05467943429705111,
+      "Rmax": 13.571799999999998,
+      "eps_full": 33.40585358944041,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 1.640224346384841,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 610.94,
+          "k_off": 0.054680333538617266,
+          "ci_width": 0.23070089146494865,
+          "censored": false,
+          "n_points": 989
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 458.20500000000004,
+          "k_off": 0.0521267977473057,
+          "ci_width": 0.24187040235847235,
+          "censored": false,
+          "n_points": 819
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 305.47,
+          "k_off": 0.04890099338660228,
+          "ci_width": 0.26468157419003546,
+          "censored": false,
+          "n_points": 648
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 152.735,
+          "k_off": 0.04395456903039338,
+          "ci_width": 0.32376818358898163,
+          "censored": false,
+          "n_points": 479
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 61.09400000000001,
+          "k_off": 0.040629997014491846,
+          "ci_width": 0.37840121891349554,
+          "censored": false,
+          "n_points": 376
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s193126_abmpnn_4_2_1000.0",
+      "k_on": 0.01976117986652086,
+      "k_off": 0.018456738585083888,
+      "Rmax": 3.7729996998806157,
+      "eps_full": 12.610012936101015,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 1.459985867679181,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 683.22,
+          "k_off": 0.018456962785111723,
+          "ci_width": 0.23485409538261592,
+          "censored": false,
+          "n_points": 1005
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 512.415,
+          "k_off": 0.016503961051481053,
+          "ci_width": 0.23892113892361522,
+          "censored": false,
+          "n_points": 812
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 341.61,
+          "k_off": 0.012733881884250283,
+          "ci_width": 0.3428836602251977,
+          "censored": false,
+          "n_points": 620
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 170.805,
+          "k_off": 0.007736376177819817,
+          "ci_width": 0.30354493064805865,
+          "censored": false,
+          "n_points": 428
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 68.322,
+          "k_off": 0.0012567179493134192,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 323
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s212168_abmpnn_2_1_1000.0",
+      "k_on": 0.0029584037825700457,
+      "k_off": 4.5690963266402007e-08,
+      "Rmax": 1.999999996966268,
+      "eps_full": 9.663638730844014e-07,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 21.149999999999977,
+          "k_off": 1.0186199204555151e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 995
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 15.862499999999983,
+          "k_off": 2.423392503744286e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 988
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 10.574999999999989,
+          "k_off": 2.296337746934156e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 983
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 5.287499999999994,
+          "k_off": 2.557578731336877e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 977
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 2.114999999999998,
+          "k_off": 2.588421331884385e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 973
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s212168_abmpnn_2_2_1000.0",
+      "k_on": 1326444.7575303789,
+      "k_off": 6.479585470159096e-08,
+      "Rmax": 1.0018225337158258e-06,
+      "eps_full": 3.267654952601229e-06,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 50.42999999999995,
+          "k_off": 2.2824180717686366e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 995
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 37.82249999999996,
+          "k_off": 6.479585470159096e-08,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 980
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 25.214999999999975,
+          "k_off": 6.479585470159096e-08,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 966
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 12.607499999999987,
+          "k_off": 6.479585470159096e-08,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 955
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 5.042999999999996,
+          "k_off": 6.479585470159096e-08,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 946
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s212168_abmpnn_2_3_1000.0",
+      "k_on": 911118554.0812681,
+      "k_off": 0.0055899684657419076,
+      "Rmax": 1.9999999933152577,
+      "eps_full": 4.631344773551827,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 1.9552496056219124,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 828.51,
+          "k_off": 0.005589353579650718,
+          "ci_width": 0.20236506988294423,
+          "censored": false,
+          "n_points": 989
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 621.3824999999999,
+          "k_off": 0.0060479802260585665,
+          "ci_width": 0.23293187003582716,
+          "censored": false,
+          "n_points": 759
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 414.255,
+          "k_off": 0.006861924306280714,
+          "ci_width": 0.28811102942563593,
+          "censored": false,
+          "n_points": 527
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 207.1275,
+          "k_off": 0.0052039486425145805,
+          "ci_width": 0.39567422308027744,
+          "censored": false,
+          "n_points": 306
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 82.851,
+          "k_off": 1.002213654006662e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 167
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s245249_abmpnn_3_1_1000.0",
+      "k_on": 0.0030484671532899875,
+      "k_off": 1.585147353385958e-09,
+      "Rmax": 1.999998713328393,
+      "eps_full": 7.158525447890982e-08,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 45.15999999999997,
+          "k_off": 1.134593426495084e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1005
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 33.869999999999976,
+          "k_off": 1.0124373403672982e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 992
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 22.579999999999984,
+          "k_off": 1.0063625752478484e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 979
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 11.289999999999992,
+          "k_off": 1.0117582021288486e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 966
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 4.515999999999997,
+          "k_off": 1.0074129260613067e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 959
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s245249_abmpnn_3_2_1000.0",
+      "k_on": 999873263.086989,
+      "k_off": 1.6787690048517065e-07,
+      "Rmax": 1.0185398675303675e-06,
+      "eps_full": 6.543841580911955e-06,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 38.98000000000002,
+          "k_off": 1.6787690048517065e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1001
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 29.235000000000014,
+          "k_off": 1.678769004465719e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 989
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 19.49000000000001,
+          "k_off": 1.6787690048517065e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 978
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 9.745000000000005,
+          "k_off": 1.6787690048517065e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 967
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 3.898000000000002,
+          "k_off": 1.6787690048517065e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 962
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s245249_abmpnn_3_3_1000.0",
+      "k_on": 982830424.1144139,
+      "k_off": 0.0091750035474365,
+      "Rmax": 1.9999999999947535,
+      "eps_full": 8.168322158211767,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 5.44918591397309,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 890.28,
+          "k_off": 0.009174951351287809,
+          "ci_width": 0.15118520031683147,
+          "censored": false,
+          "n_points": 979
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 667.71,
+          "k_off": 0.0070406064184770365,
+          "ci_width": 0.16876426804810762,
+          "censored": false,
+          "n_points": 736
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 445.14,
+          "k_off": 0.007411113391951888,
+          "ci_width": 0.21738656936213374,
+          "censored": false,
+          "n_points": 491
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 222.57,
+          "k_off": 0.01177343829681144,
+          "ci_width": 0.30675735883414745,
+          "censored": false,
+          "n_points": 252
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 89.028,
+          "k_off": 0.026701131472506058,
+          "ci_width": 0.823836263967678,
+          "censored": false,
+          "n_points": 105
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s29081_abmpnn_1_1_1000.0",
+      "k_on": 0.02679771113424034,
+      "k_off": 0.018761640009545444,
+      "Rmax": 5.943299999999984,
+      "eps_full": 12.417391440317653,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 2.281989985673563,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 661.85,
+          "k_off": 0.018761831659086035,
+          "ci_width": 0.1785531952045858,
+          "censored": false,
+          "n_points": 997
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 496.38750000000005,
+          "k_off": 0.017790514948280458,
+          "ci_width": 0.19542668154463172,
+          "censored": false,
+          "n_points": 810
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 330.925,
+          "k_off": 0.015617369958658919,
+          "ci_width": 0.23263256531208754,
+          "censored": false,
+          "n_points": 625
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 165.4625,
+          "k_off": 0.010930482688107352,
+          "ci_width": 0.4074566033668816,
+          "censored": false,
+          "n_points": 439
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 66.185,
+          "k_off": 0.0004143798914983804,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 328
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s29081_abmpnn_1_2_1000.0",
+      "k_on": 914505071.5445601,
+      "k_off": 1.003921203958296e-09,
+      "Rmax": 0.8341809352279378,
+      "eps_full": 8.491165543079272e-08,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 84.58000000000004,
+          "k_off": 1.0000277393573915e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 980
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 63.43500000000003,
+          "k_off": 1.0036641180701853e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 956
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 42.29000000000002,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 933
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 21.14500000000001,
+          "k_off": 1.0000166495761903e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 910
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 8.458000000000004,
+          "k_off": 1.0000185203514215e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 896
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s29081_abmpnn_1_3_1000.0",
+      "k_on": 998221767.4322436,
+      "k_off": 1.0004173645659755e-09,
+      "Rmax": 1.7086654568056883,
+      "eps_full": 5.406355479850989e-07,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 540.4100000000001,
+          "k_off": 1.000000741153018e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 981
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 405.30750000000006,
+          "k_off": 1.000401055770694e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 832
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 270.20500000000004,
+          "k_off": 1.0000011303502847e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 683
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 135.10250000000002,
+          "k_off": 1.0000010642454584e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 535
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 54.04100000000001,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 447
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s300023_abmpnn_3_1_1000.0",
+      "k_on": 151220.96747183643,
+      "k_off": 0.0044533194604142925,
+      "Rmax": 3.4240261008460315,
+      "eps_full": 3.8029566864153894,
+      "n_censored": 2,
+      "n_usable_levels": 3,
+      "amp_uncensored": 1.185499719739099,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 853.96,
+          "k_off": 0.0044525120966683466,
+          "ci_width": 0.319361305097118,
+          "censored": false,
+          "n_points": 995
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 640.47,
+          "k_off": 0.0035700086116255835,
+          "ci_width": 0.29429271747358143,
+          "censored": false,
+          "n_points": 761
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 426.98,
+          "k_off": 0.0034778806112996355,
+          "ci_width": 0.3488839340861887,
+          "censored": false,
+          "n_points": 525
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 213.49,
+          "k_off": 2.6109045668010866e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 294
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 85.39600000000002,
+          "k_off": 1.2152268514256944e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 150
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s300023_abmpnn_3_2_1000.0",
+      "k_on": 0.003029965989514839,
+      "k_off": 7.266918658467533e-08,
+      "Rmax": 2.549799700903022,
+      "eps_full": 2.5041801697079146e-06,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 34.460000000000036,
+          "k_off": 1.0217965173245552e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 993
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 25.845000000000027,
+          "k_off": 1.4684056239502984e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 983
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 17.230000000000018,
+          "k_off": 1.1075113955843309e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 973
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 8.615000000000009,
+          "k_off": 1.4617699597983227e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 963
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 3.4460000000000037,
+          "k_off": 1.1569193347011126e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 957
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s344263_abmpnn_1_1_1000.0",
+      "k_on": 0.0023469804178819524,
+      "k_off": 1.1451567319729732e-08,
+      "Rmax": 1.9999990080812067,
+      "eps_full": 7.703469335982189e-07,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 67.26999999999998,
+          "k_off": 1.000067984958907e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1000
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 50.452499999999986,
+          "k_off": 2.730843877799428e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 980
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 33.63499999999999,
+          "k_off": 1.0038824018233215e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 961
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 16.817499999999995,
+          "k_off": 1.001469307671104e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 942
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 6.7269999999999985,
+          "k_off": 1.003499036493912e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 931
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s344263_abmpnn_1_2_1000.0",
+      "k_on": 0.027032214216860508,
+      "k_off": 2.0571751739047252e-08,
+      "Rmax": 0.5517180517175021,
+      "eps_full": 1.3746867382100935e-05,
+      "n_censored": 2,
+      "n_usable_levels": 3,
+      "amp_uncensored": 1.3243688135073888,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 668.24,
+          "k_off": 1.0000004946196116e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1005
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 501.18,
+          "k_off": 0.01804902536654899,
+          "ci_width": 0.5492713439743966,
+          "censored": false,
+          "n_points": 817
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 334.12,
+          "k_off": 0.01400293871523954,
+          "ci_width": 0.6033472516573966,
+          "censored": false,
+          "n_points": 629
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 167.06,
+          "k_off": 0.0093284450069665,
+          "ci_width": 0.45557343657128513,
+          "censored": false,
+          "n_points": 441
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 66.824,
+          "k_off": 1.0000000000590078e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 334
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s344263_abmpnn_1_3_1000.0",
+      "k_on": 0.0035694342112388734,
+      "k_off": 0.01722372505025478,
+      "Rmax": 7.230299999990021,
+      "eps_full": 10.758110903639638,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 1.4885949828502871,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 624.6099999999999,
+          "k_off": 0.017223778416040007,
+          "ci_width": 0.31052369298413396,
+          "censored": false,
+          "n_points": 976
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 468.4574999999999,
+          "k_off": 0.01639129385683902,
+          "ci_width": 0.3273377458099276,
+          "censored": false,
+          "n_points": 804
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 312.30499999999995,
+          "k_off": 0.014157450955760936,
+          "ci_width": 0.34758226317353547,
+          "censored": false,
+          "n_points": 632
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 156.15249999999997,
+          "k_off": 0.011438969094412454,
+          "ci_width": 0.23349686595611274,
+          "censored": false,
+          "n_points": 460
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 62.46099999999999,
+          "k_off": 0.01138115989682128,
+          "ci_width": 0.3117002702783793,
+          "censored": false,
+          "n_points": 356
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s360879_abmpnn_4_1_1000.0",
+      "k_on": 0.0024012795533135656,
+      "k_off": 1.000000308988407e-09,
+      "Rmax": 2.8984999999999883,
+      "eps_full": 8.142002515783617e-08,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 81.42000000000007,
+          "k_off": 1.0000002726223892e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1000
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 61.065000000000055,
+          "k_off": 1.000000000014233e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 976
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 40.710000000000036,
+          "k_off": 1.0000000000669231e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 954
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 20.355000000000018,
+          "k_off": 1.0000000001378495e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 932
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 8.142000000000008,
+          "k_off": 1.000000000000349e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 921
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s360879_abmpnn_4_3_1000.0",
+      "k_on": 87.04991242676351,
+      "k_off": 0.00571762671045679,
+      "Rmax": 1.3498212580798004,
+      "eps_full": 5.074279352996191,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 5.604639856850678,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 887.4799999999999,
+          "k_off": 0.00571802039910726,
+          "ci_width": 0.26040774257853627,
+          "censored": false,
+          "n_points": 980
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 665.6099999999999,
+          "k_off": 0.004664267053627396,
+          "ci_width": 0.36601390107534826,
+          "censored": false,
+          "n_points": 738
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 443.73999999999995,
+          "k_off": 0.00414776518010279,
+          "ci_width": 0.5814491785131395,
+          "censored": false,
+          "n_points": 493
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 221.86999999999998,
+          "k_off": 0.02025716397907231,
+          "ci_width": 1.150589917320758,
+          "censored": false,
+          "n_points": 254
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 88.74799999999999,
+          "k_off": 0.11325951300260581,
+          "ci_width": 1.4594916130881757,
+          "censored": false,
+          "n_points": 107
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s539804_abmpnn_1_1_1000.0",
+      "k_on": 1.6132808665243743e-08,
+      "k_off": 1.7613662561784952e-06,
+      "Rmax": 0.444347837242324,
+      "eps_full": 0.0015712443824865883,
+      "n_censored": 3,
+      "n_usable_levels": 2,
+      "amp_uncensored": 1.7204332175149544,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 892.06,
+          "k_off": 1.0380762341424266e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1003
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 669.045,
+          "k_off": 0.5051357001823006,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 751
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 446.03,
+          "k_off": 0.035988906920380405,
+          "ci_width": 0.2740525188855827,
+          "censored": false,
+          "n_points": 500
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 223.015,
+          "k_off": 0.023013001932927688,
+          "ci_width": 0.15929273865185678,
+          "censored": false,
+          "n_points": 257
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 89.206,
+          "k_off": 0.801150201595713,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 107
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s539804_abmpnn_1_2_1000.0",
+      "k_on": 50.23463129834372,
+      "k_off": 0.01661949025498916,
+      "Rmax": 2.7862420906508363,
+      "eps_full": 14.809295376415738,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 4.783709160630623,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 891.0799999999999,
+          "k_off": 0.016619754520536496,
+          "ci_width": 0.22053383360616863,
+          "censored": false,
+          "n_points": 999
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 668.31,
+          "k_off": 0.013693521507817717,
+          "ci_width": 0.2178478508722037,
+          "censored": false,
+          "n_points": 751
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 445.53999999999996,
+          "k_off": 0.009331105303568957,
+          "ci_width": 0.3042861756402999,
+          "censored": false,
+          "n_points": 500
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 222.76999999999998,
+          "k_off": 0.020054918424711493,
+          "ci_width": 0.3566441214643419,
+          "censored": false,
+          "n_points": 257
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 89.108,
+          "k_off": 0.01947863290630518,
+          "ci_width": 1.0421207598410547,
+          "censored": false,
+          "n_points": 107
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s547960_abmpnn_2_1_1000.0",
+      "k_on": 991580574.7986106,
+      "k_off": 1.0051522651070014e-09,
+      "Rmax": 2.2914336638894013,
+      "eps_full": 2.6596328934731295e-08,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 26.460000000000036,
+          "k_off": 1.000000136614616e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 998
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 19.845000000000027,
+          "k_off": 1.0049886515951366e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 990
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 13.230000000000018,
+          "k_off": 1.0050213302441974e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 982
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 6.615000000000009,
+          "k_off": 1.0050634772725912e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 975
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 2.646000000000004,
+          "k_off": 1.0051063718238714e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 970
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s547960_abmpnn_2_2_1000.0",
+      "k_on": 0.0752070037647442,
+      "k_off": 0.055234055100291446,
+      "Rmax": 10.867999999999999,
+      "eps_full": 34.123599240960054,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 1.5508228406263944,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 617.8,
+          "k_off": 0.05523938751314106,
+          "ci_width": 0.2333293524570763,
+          "censored": false,
+          "n_points": 1000
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 463.34999999999997,
+          "k_off": 0.053077069330953026,
+          "ci_width": 0.24405483482405543,
+          "censored": false,
+          "n_points": 825
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 308.9,
+          "k_off": 0.049869540060675926,
+          "ci_width": 0.2626252113841474,
+          "censored": false,
+          "n_points": 651
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 154.45,
+          "k_off": 0.04209435251738634,
+          "ci_width": 0.3124991827644408,
+          "censored": false,
+          "n_points": 477
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 61.78,
+          "k_off": 0.03586229685814772,
+          "ci_width": 0.36185248917900026,
+          "censored": false,
+          "n_points": 374
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s547960_abmpnn_2_3_1000.0",
+      "k_on": 367.48875337948976,
+      "k_off": 0.013323060255258935,
+      "Rmax": 3.8453486873560587,
+      "eps_full": 8.069244674200126,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 6.264752154643164,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 605.66,
+          "k_off": 0.013322928678739484,
+          "ci_width": 0.2916448770556599,
+          "censored": false,
+          "n_points": 975
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 454.245,
+          "k_off": 0.013603318346798314,
+          "ci_width": 0.35749653610400856,
+          "censored": false,
+          "n_points": 810
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 302.83,
+          "k_off": 0.01627676357068535,
+          "ci_width": 0.5011495251674205,
+          "censored": false,
+          "n_points": 640
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 151.415,
+          "k_off": 0.01808832236832625,
+          "ci_width": 0.8582531986758113,
+          "censored": false,
+          "n_points": 473
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 60.566,
+          "k_off": 0.0189302414138353,
+          "ci_width": 1.8270828719250858,
+          "censored": false,
+          "n_points": 372
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s551080_abmpnn_3_1_1000.0",
+      "k_on": 53.33173911235,
+      "k_off": 1.6587393617366034e-07,
+      "Rmax": 1.0087351439711778e-06,
+      "eps_full": 6.465766032049264e-06,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 38.979999999999905,
+          "k_off": 1.6587393617366034e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1001
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 29.23499999999993,
+          "k_off": 1.6587393617366034e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 989
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 19.489999999999952,
+          "k_off": 3.6033334215728045e-08,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 978
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 9.744999999999976,
+          "k_off": 1.6587393617366034e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 967
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 3.897999999999991,
+          "k_off": 1.6587393617366034e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 961
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s551080_abmpnn_3_2_1000.0",
+      "k_on": 8.451405748419546,
+      "k_off": 0.06670126999826767,
+      "Rmax": 0.705117105322265,
+      "eps_full": 41.60224911061953,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 1.6238210547633076,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 623.71,
+          "k_off": 0.06669571748964256,
+          "ci_width": 0.8427326050586998,
+          "censored": false,
+          "n_points": 976
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 467.7825,
+          "k_off": 0.06430293574264666,
+          "ci_width": 0.8378394548781216,
+          "censored": false,
+          "n_points": 804
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 311.855,
+          "k_off": 0.05671475196172784,
+          "ci_width": 0.840184781467542,
+          "censored": false,
+          "n_points": 633
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 155.9275,
+          "k_off": 0.04751325547897699,
+          "ci_width": 0.95002984511666,
+          "censored": false,
+          "n_points": 461
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 62.37100000000001,
+          "k_off": 0.029403821259490585,
+          "ci_width": 1.360501347342506,
+          "censored": false,
+          "n_points": 357
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s551080_abmpnn_3_3_1000.0",
+      "k_on": 926121775.1764996,
+      "k_off": 0.004028115005054008,
+      "Rmax": 2.3847999372907243,
+      "eps_full": 3.5677417411263854,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 4.975527253468642,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 885.71,
+          "k_off": 0.0040286512712145485,
+          "ci_width": 0.2660080883651972,
+          "censored": false,
+          "n_points": 974
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 664.2825,
+          "k_off": 0.004473160336559709,
+          "ci_width": 0.3173842194955796,
+          "censored": false,
+          "n_points": 730
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 442.855,
+          "k_off": 0.005421012910880735,
+          "ci_width": 0.42373230471275747,
+          "censored": false,
+          "n_points": 486
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 221.4275,
+          "k_off": 0.01180930850336641,
+          "ci_width": 0.43963552080094814,
+          "censored": false,
+          "n_points": 250
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 88.57100000000001,
+          "k_off": 0.030419638093303975,
+          "ci_width": 1.3235304933041334,
+          "censored": false,
+          "n_points": 103
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s562781_abmpnn_4_1_1000.0",
+      "k_on": 0.014424529253506388,
+      "k_off": 0.018922711068185834,
+      "Rmax": 13.7995,
+      "eps_full": 12.305628234751929,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 1.883432183841902,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 650.31,
+          "k_off": 0.018924671406153233,
+          "ci_width": 0.16111318720504642,
+          "censored": false,
+          "n_points": 999
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 487.73249999999996,
+          "k_off": 0.017670955856801163,
+          "ci_width": 0.1737137408927083,
+          "censored": false,
+          "n_points": 815
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 325.155,
+          "k_off": 0.01562679840778631,
+          "ci_width": 0.20301131205633283,
+          "censored": false,
+          "n_points": 632
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 162.5775,
+          "k_off": 0.012216255450065132,
+          "ci_width": 0.2456861042883247,
+          "censored": false,
+          "n_points": 449
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 65.03099999999999,
+          "k_off": 0.007157033052624124,
+          "ci_width": 0.30344576202332973,
+          "censored": false,
+          "n_points": 339
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s562781_abmpnn_4_2_1000.0",
+      "k_on": 0.03160898392883503,
+      "k_off": 0.04055746187434189,
+      "Rmax": 14.605799999999995,
+      "eps_full": 25.017870357187793,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 1.4995270966824403,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 616.85,
+          "k_off": 0.04055729142941705,
+          "ci_width": 0.21279778867028654,
+          "censored": false,
+          "n_points": 999
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 462.63750000000005,
+          "k_off": 0.03889702887584161,
+          "ci_width": 0.22772688884288073,
+          "censored": false,
+          "n_points": 824
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 308.425,
+          "k_off": 0.03664448572336007,
+          "ci_width": 0.25393979949876666,
+          "censored": false,
+          "n_points": 652
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 154.2125,
+          "k_off": 0.030000035775036862,
+          "ci_width": 0.31909605022519827,
+          "censored": false,
+          "n_points": 478
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 61.685,
+          "k_off": 0.023875175304449818,
+          "ci_width": 0.29987909086048603,
+          "censored": false,
+          "n_points": 374
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s585557_abmpnn_2_1_1000.0",
+      "k_on": 0.010820249665076663,
+      "k_off": 0.021604129612518497,
+      "Rmax": 9.437999951570331,
+      "eps_full": 14.300637555710495,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 1.2211216908163742,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 661.94,
+          "k_off": 0.021604224563812443,
+          "ci_width": 0.22757964162155986,
+          "censored": false,
+          "n_points": 987
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 496.45500000000004,
+          "k_off": 0.019620711379343975,
+          "ci_width": 0.22408756939694285,
+          "censored": false,
+          "n_points": 804
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 330.97,
+          "k_off": 0.01630527149786141,
+          "ci_width": 0.24113405286334455,
+          "censored": false,
+          "n_points": 617
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 165.485,
+          "k_off": 0.011335163804506857,
+          "ci_width": 0.27363819163292646,
+          "censored": false,
+          "n_points": 434
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 66.194,
+          "k_off": 0.0001399097594034296,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 324
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s585557_abmpnn_2_2_1000.0",
+      "k_on": 0.001185656066384985,
+      "k_off": 1.0000000000000042e-09,
+      "Rmax": 1.9999999999999998,
+      "eps_full": 5.931000000000019e-08,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 59.309999999999945,
+          "k_off": 1.0000000000103783e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 985
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 44.48249999999996,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 968
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 29.654999999999973,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 951
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 14.827499999999986,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 937
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 5.930999999999995,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 927
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s585557_abmpnn_2_3_1000.0",
+      "k_on": 21544.609885038586,
+      "k_off": 1.0000095608226396e-09,
+      "Rmax": 2.411352398590436,
+      "eps_full": 6.100658326754595e-07,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 610.06,
+          "k_off": 1.000009440235329e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 972
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 457.54499999999996,
+          "k_off": 1.0000000291851425e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 805
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 305.03,
+          "k_off": 1.0000000000001392e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 639
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 152.515,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 472
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 61.006,
+          "k_off": 1.000000000028362e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 371
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s60341_abmpnn_3_1_1000.0",
+      "k_on": 36.481964822868825,
+      "k_off": 0.00650622894878186,
+      "Rmax": 4.855733644133729,
+      "eps_full": 4.8499382452904625,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 9.862438138512058,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 745.4300000000001,
+          "k_off": 0.0065061273358063285,
+          "ci_width": 0.18892965652048588,
+          "censored": false,
+          "n_points": 990
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 559.0725,
+          "k_off": 0.004701876229721039,
+          "ci_width": 0.28146858187392354,
+          "censored": false,
+          "n_points": 783
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 372.71500000000003,
+          "k_off": 0.0039004690731978095,
+          "ci_width": 0.20641985442489386,
+          "censored": false,
+          "n_points": 575
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 186.35750000000002,
+          "k_off": 0.002673966124701678,
+          "ci_width": 1.6930829726625234,
+          "censored": false,
+          "n_points": 368
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 74.543,
+          "k_off": 0.002106959564990078,
+          "ci_width": 1.8633070499636233,
+          "censored": false,
+          "n_points": 252
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s60341_abmpnn_3_2_1000.0",
+      "k_on": 0.056915582133519306,
+      "k_off": 0.03727377494822306,
+      "Rmax": 4.205298060703471,
+      "eps_full": 23.841424670131918,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 1.771401969320531,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 639.6300000000001,
+          "k_off": 0.03727079975639048,
+          "ci_width": 0.26132881129160523,
+          "censored": false,
+          "n_points": 985
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 479.7225000000001,
+          "k_off": 0.03533573014274686,
+          "ci_width": 0.26816706731915474,
+          "censored": false,
+          "n_points": 807
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 319.81500000000005,
+          "k_off": 0.032260610641242665,
+          "ci_width": 0.2875883048400283,
+          "censored": false,
+          "n_points": 628
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 159.90750000000003,
+          "k_off": 0.025977899570472144,
+          "ci_width": 0.35070298821665347,
+          "censored": false,
+          "n_points": 452
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 63.963000000000015,
+          "k_off": 0.021279959002654218,
+          "ci_width": 0.46291837096214294,
+          "censored": false,
+          "n_points": 345
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s60341_abmpnn_3_3_1000.0",
+      "k_on": 913919736.7436323,
+      "k_off": 0.012283333089525212,
+      "Rmax": 4.372499965776803,
+      "eps_full": 8.544409330404633,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 1.7840021896140206,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 695.61,
+          "k_off": 0.01228450559239311,
+          "ci_width": 0.19201472122222185,
+          "censored": false,
+          "n_points": 979
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 521.7075,
+          "k_off": 0.012353545095311103,
+          "ci_width": 0.2171277387533337,
+          "censored": false,
+          "n_points": 791
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 347.805,
+          "k_off": 0.012846621348576875,
+          "ci_width": 0.2553919809870422,
+          "censored": false,
+          "n_points": 597
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 173.9025,
+          "k_off": 0.012492299898593871,
+          "ci_width": 0.3425546830985695,
+          "censored": false,
+          "n_points": 405
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 69.561,
+          "k_off": 1.0000655143977017e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 298
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s616965_abmpnn_2_1_1000.0",
+      "k_on": 0.0024750894694609013,
+      "k_off": 1.0942932821249114e-07,
+      "Rmax": 3.5199999999964486,
+      "eps_full": 7.361310908854277e-06,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 67.26999999999998,
+          "k_off": 1.0291102346399402e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 995
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 50.452499999999986,
+          "k_off": 2.855046737575483e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 975
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 33.63499999999999,
+          "k_off": 6.083601844349412e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 959
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 16.817499999999995,
+          "k_off": 6.165123685074019e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 941
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 6.7269999999999985,
+          "k_off": 3.4567122116458825e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 930
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s625865_abmpnn_3_1_1000.0",
+      "k_on": 51.8232181969875,
+      "k_off": 0.011736636706178149,
+      "Rmax": 4.124166267623649,
+      "eps_full": 10.468493110075599,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 4.784697689533839,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 891.9499999999999,
+          "k_off": 0.011736360731554108,
+          "ci_width": 0.1440977358724922,
+          "censored": false,
+          "n_points": 1001
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 668.9625,
+          "k_off": 0.009978808286070662,
+          "ci_width": 0.1564833102747798,
+          "censored": false,
+          "n_points": 749
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 445.97499999999997,
+          "k_off": 0.006907937702001955,
+          "ci_width": 0.25191118847578764,
+          "censored": false,
+          "n_points": 498
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 222.98749999999998,
+          "k_off": 0.016404426180099994,
+          "ci_width": 0.29204658372327685,
+          "censored": false,
+          "n_points": 256
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 89.195,
+          "k_off": 0.013666206087009185,
+          "ci_width": 0.6894641038961709,
+          "censored": false,
+          "n_points": 106
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s625865_abmpnn_3_2_1000.0",
+      "k_on": 361701326.4500443,
+      "k_off": 0.010398043280417412,
+      "Rmax": 3.905298214465786,
+      "eps_full": 9.236685826427593,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 3.782888477002989,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 888.3100000000001,
+          "k_off": 0.010397230881439486,
+          "ci_width": 0.17327252798713744,
+          "censored": false,
+          "n_points": 998
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 666.2325000000001,
+          "k_off": 0.007822898786595341,
+          "ci_width": 0.17142288386821747,
+          "censored": false,
+          "n_points": 747
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 444.15500000000003,
+          "k_off": 0.005679326069711644,
+          "ci_width": 0.23864790960215032,
+          "censored": false,
+          "n_points": 498
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 222.07750000000001,
+          "k_off": 0.01798554434446493,
+          "ci_width": 0.34069796395488083,
+          "censored": false,
+          "n_points": 258
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 88.83100000000002,
+          "k_off": 0.020249769285431155,
+          "ci_width": 0.6484736520797014,
+          "censored": false,
+          "n_points": 108
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s625865_abmpnn_4_1_1000.0",
+      "k_on": 0.002890615897543061,
+      "k_off": 6.677703502121723e-08,
+      "Rmax": 1.999999999999999,
+      "eps_full": 2.6637359269963544e-06,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 39.889999999999986,
+          "k_off": 3.586996435596388e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 999
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 29.91749999999999,
+          "k_off": 2.447409722193122e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 987
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 19.944999999999993,
+          "k_off": 2.325049337935329e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 976
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 9.972499999999997,
+          "k_off": 2.4662152757611537e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 965
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 3.988999999999999,
+          "k_off": 2.528005414603122e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 958
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s625865_abmpnn_4_2_1000.0",
+      "k_on": 2.3082129880280334e-07,
+      "k_off": 3.33541801260594e-06,
+      "Rmax": 1.097704376645285,
+      "eps_full": 0.00298406507915803,
+      "n_censored": 2,
+      "n_usable_levels": 3,
+      "amp_uncensored": 2.557148246319778,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 894.66,
+          "k_off": 1.0265377478187063e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 998
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 670.995,
+          "k_off": 0.04259621601617145,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 745
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 447.33,
+          "k_off": 0.05915190359140847,
+          "ci_width": 0.7291511066723615,
+          "censored": false,
+          "n_points": 499
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 223.665,
+          "k_off": 0.02401671532296774,
+          "ci_width": 0.2851422899402678,
+          "censored": false,
+          "n_points": 257
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 89.46600000000001,
+          "k_off": 0.042945562951550977,
+          "ci_width": 0.44725713320076466,
+          "censored": false,
+          "n_points": 106
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s625865_abmpnn_4_3_1000.0",
+      "k_on": 0.006128606570291595,
+      "k_off": 0.005410955720514216,
+      "Rmax": 6.0181,
+      "eps_full": 3.3106932575966233,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 2.1741739685299386,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 611.85,
+          "k_off": 0.0054102042742717295,
+          "ci_width": 0.8569037225097418,
+          "censored": false,
+          "n_points": 993
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 458.88750000000005,
+          "k_off": 0.002827530981225788,
+          "ci_width": 0.4672591579146683,
+          "censored": false,
+          "n_points": 824
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 305.925,
+          "k_off": 0.0035503591457541417,
+          "ci_width": 0.39412840688601136,
+          "censored": false,
+          "n_points": 653
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 152.9625,
+          "k_off": 0.0040673539015215684,
+          "ci_width": 0.5120698029641062,
+          "censored": false,
+          "n_points": 484
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 61.185,
+          "k_off": 0.00017587933930730725,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 381
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s636720_abmpnn_2_1_1000.0",
+      "k_on": 39141484.66109538,
+      "k_off": 0.005381137455561163,
+      "Rmax": 4.755483892256473,
+      "eps_full": 4.799705553487779,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 5.929559496780547,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 891.9499999999999,
+          "k_off": 0.0053811308819072135,
+          "ci_width": 0.10484389797784388,
+          "censored": false,
+          "n_points": 998
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 668.9625,
+          "k_off": 0.004619519641663324,
+          "ci_width": 0.15084972721524537,
+          "censored": false,
+          "n_points": 746
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 445.97499999999997,
+          "k_off": 0.0031658872281592546,
+          "ci_width": 0.14496132102794945,
+          "censored": false,
+          "n_points": 496
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 222.98749999999998,
+          "k_off": 0.013408121179046096,
+          "ci_width": 0.3871398763731122,
+          "censored": false,
+          "n_points": 256
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 89.195,
+          "k_off": 0.007803030361616691,
+          "ci_width": 0.6216781309340149,
+          "censored": false,
+          "n_points": 106
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s636720_abmpnn_2_2_1000.0",
+      "k_on": 16523.798619094283,
+      "k_off": 0.006321310630351915,
+      "Rmax": 3.9728944746893378,
+      "eps_full": 5.6152834460479095,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 6.195547147470452,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 888.3100000000001,
+          "k_off": 0.006321001955366803,
+          "ci_width": 0.13686532340943813,
+          "censored": false,
+          "n_points": 999
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 666.2325000000001,
+          "k_off": 0.005064335756144877,
+          "ci_width": 0.18756545195356011,
+          "censored": false,
+          "n_points": 748
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 444.15500000000003,
+          "k_off": 0.0036459410201349755,
+          "ci_width": 0.19293770077638328,
+          "censored": false,
+          "n_points": 498
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 222.07750000000001,
+          "k_off": 0.018965556573816444,
+          "ci_width": 0.3756519081071019,
+          "censored": false,
+          "n_points": 258
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 88.83100000000002,
+          "k_off": 0.011396548416543481,
+          "ci_width": 0.8479555640369654,
+          "censored": false,
+          "n_points": 108
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s636720_abmpnn_2_3_1000.0",
+      "k_on": 999999871.0740781,
+      "k_off": 0.021568310482791897,
+      "Rmax": 9.72069999994806,
+      "eps_full": 13.814287181123383,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 2.4561379865550963,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 640.49,
+          "k_off": 0.021568567652434145,
+          "ci_width": 0.11243793461471796,
+          "censored": false,
+          "n_points": 987
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 480.3675,
+          "k_off": 0.02163411407635437,
+          "ci_width": 0.1252009724266827,
+          "censored": false,
+          "n_points": 810
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 320.245,
+          "k_off": 0.021799012509673314,
+          "ci_width": 0.14441300742328167,
+          "censored": false,
+          "n_points": 631
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 160.1225,
+          "k_off": 0.021973707020272473,
+          "ci_width": 0.17427300312556326,
+          "censored": false,
+          "n_points": 453
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 64.049,
+          "k_off": 0.014514799453753098,
+          "ci_width": 0.2761630823370069,
+          "censored": false,
+          "n_points": 346
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s658823_abmpnn_1_1_1000.0",
+      "k_on": 0.00292038017543535,
+      "k_off": 7.435712289732135e-09,
+      "Rmax": 1.9999993828050278,
+      "eps_full": 9.887266631656813e-07,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 132.9699999999999,
+          "k_off": 1.3223957074622841e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 996
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 99.72749999999994,
+          "k_off": 1.0272765560360686e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 958
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 66.48499999999996,
+          "k_off": 1.0000530936744932e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 920
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 33.24249999999998,
+          "k_off": 1.0000331560345782e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 883
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 13.296999999999992,
+          "k_off": 1.000055450053498e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 861
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s658823_abmpnn_1_2_1000.0",
+      "k_on": 0.0027583103193162214,
+      "k_off": 4.489305548119381e-08,
+      "Rmax": 2.7873999999999994,
+      "eps_full": 2.6626071205896024e-06,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 59.309999999999945,
+          "k_off": 1.0002532999263348e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 996
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 44.48249999999996,
+          "k_off": 2.3338425511782214e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 979
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 29.654999999999973,
+          "k_off": 1.6696731831205893e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 962
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 14.827499999999986,
+          "k_off": 1.1837218285091672e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 945
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 5.930999999999995,
+          "k_off": 1.0202199493205402e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 935
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s6909_abmpnn_4_1_1000.0",
+      "k_on": 0.003044332353405453,
+      "k_off": 8.667023818777616e-08,
+      "Rmax": 1.9999999964572905,
+      "eps_full": 2.9866564079507696e-06,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 34.460000000000036,
+          "k_off": 8.417044138138333e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 990
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 25.845000000000027,
+          "k_off": 1.3297143580259382e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 980
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 17.230000000000018,
+          "k_off": 1.4282979867483715e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 970
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 8.615000000000009,
+          "k_off": 1.0971737192874394e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 960
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 3.4460000000000037,
+          "k_off": 1.1077230487120117e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 954
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s6909_abmpnn_4_2_1000.0",
+      "k_on": 799417525.2587802,
+      "k_off": 0.006560678483491926,
+      "Rmax": 2.631199999683486,
+      "eps_full": 5.726947461809772,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 1.8321295772416555,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 872.92,
+          "k_off": 0.0065613185977110335,
+          "ci_width": 0.22420566831715405,
+          "censored": false,
+          "n_points": 982
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 654.6899999999999,
+          "k_off": 0.007258321907502779,
+          "ci_width": 0.26171683659777045,
+          "censored": false,
+          "n_points": 742
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 436.46,
+          "k_off": 0.009333379384626483,
+          "ci_width": 0.314772815676406,
+          "censored": false,
+          "n_points": 501
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 218.23,
+          "k_off": 0.014454693196898781,
+          "ci_width": 0.39999900734983385,
+          "censored": false,
+          "n_points": 265
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 87.292,
+          "k_off": 0.01954313468145907,
+          "ci_width": 0.41077383630909026,
+          "censored": false,
+          "n_points": 119
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s723586_abmpnn_4_1_1000.0",
+      "k_on": 87.59016002284531,
+      "k_off": 0.01467977778734083,
+      "Rmax": 55.04259384061545,
+      "eps_full": 8.716411656789363,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 50.83053961096776,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 593.77,
+          "k_off": 0.014679777059488069,
+          "ci_width": 0.11042530834674835,
+          "censored": false,
+          "n_points": 990
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 445.3275,
+          "k_off": 0.014635296832113133,
+          "ci_width": 0.22269155085086823,
+          "censored": false,
+          "n_points": 827
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 296.885,
+          "k_off": 0.014392600330717424,
+          "ci_width": 1.0062539698556066,
+          "censored": false,
+          "n_points": 661
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 148.4425,
+          "k_off": 0.013154644258457469,
+          "ci_width": 1.14895348274149,
+          "censored": false,
+          "n_points": 497
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 59.377,
+          "k_off": 0.012064692148123276,
+          "ci_width": 5.612978009972721,
+          "censored": false,
+          "n_points": 398
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s723586_abmpnn_4_2_1000.0",
+      "k_on": 558794457.0660738,
+      "k_off": 0.004059132780290814,
+      "Rmax": 327.1290438166661,
+      "eps_full": 3.1904377739807765,
+      "n_censored": 2,
+      "n_usable_levels": 3,
+      "amp_uncensored": 7.56665819893181,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 785.99,
+          "k_off": 0.0040590992733876945,
+          "ci_width": 0.07530754548497498,
+          "censored": false,
+          "n_points": 992
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 589.4925000000001,
+          "k_off": 0.004009434098662743,
+          "ci_width": 0.0903535985853523,
+          "censored": false,
+          "n_points": 773
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 392.995,
+          "k_off": 0.0035203679417903167,
+          "ci_width": 0.5698264564853162,
+          "censored": false,
+          "n_points": 555
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 196.4975,
+          "k_off": 1.0158236544509276e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 336
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 78.599,
+          "k_off": 1.0306087842878789e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 214
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s723586_abmpnn_4_3_1000.0",
+      "k_on": 0.10720300718291698,
+      "k_off": 0.0044455029867609686,
+      "Rmax": 206.32699999985596,
+      "eps_full": 3.402988081335654,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 5.184450160831581,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 765.49,
+          "k_off": 0.004445478882050024,
+          "ci_width": 0.06511666066944599,
+          "censored": false,
+          "n_points": 993
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 574.1175000000001,
+          "k_off": 0.004411980168799044,
+          "ci_width": 0.07726564211770892,
+          "censored": false,
+          "n_points": 780
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 382.745,
+          "k_off": 0.004145634079355663,
+          "ci_width": 0.16027383017353714,
+          "censored": false,
+          "n_points": 566
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 191.3725,
+          "k_off": 0.0009889911425869406,
+          "ci_width": 0.33759408188052475,
+          "censored": false,
+          "n_points": 353
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 76.549,
+          "k_off": 1.0000000000349489e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 235
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s723984_abmpnn_3_1_1000.0",
+      "k_on": 0.0026656168191115845,
+      "k_off": 2.823013783072022e-09,
+      "Rmax": 4.256999911527652,
+      "eps_full": 3.480493693149495e-07,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 123.28999999999996,
+          "k_off": 1.000000008892642e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 987
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 92.46749999999997,
+          "k_off": 1.0000005790550915e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 952
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 61.64499999999998,
+          "k_off": 1.0000008035017205e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 922
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 30.82249999999999,
+          "k_off": 1.0000000057800563e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 887
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 12.328999999999997,
+          "k_off": 1.0000000086928587e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 867
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s723984_abmpnn_3_2_1000.0",
+      "k_on": 23515079.246459153,
+      "k_off": 0.007042482974183167,
+      "Rmax": 2.651461202659047,
+      "eps_full": 5.850613155632408,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 5.9251456414228345,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 830.76,
+          "k_off": 0.007041988748687138,
+          "ci_width": 0.23601960763335228,
+          "censored": false,
+          "n_points": 991
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 623.0699999999999,
+          "k_off": 0.005314262090123642,
+          "ci_width": 0.2876698621548712,
+          "censored": false,
+          "n_points": 761
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 415.38,
+          "k_off": 0.004936997000992331,
+          "ci_width": 0.30827459157444537,
+          "censored": false,
+          "n_points": 530
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 207.69,
+          "k_off": 0.003383009257965519,
+          "ci_width": 1.3984505494590849,
+          "censored": false,
+          "n_points": 308
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 83.07600000000001,
+          "k_off": 1.014422492132202e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 168
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s723984_abmpnn_3_3_1000.0",
+      "k_on": 1.6111645493621293e-08,
+      "k_off": 0.41827322627260516,
+      "Rmax": 0.01124394027405771,
+      "eps_full": 249.0984371743873,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 595.5400000000001,
+          "k_off": 0.41827322627260516,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 994
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 446.6550000000001,
+          "k_off": 0.0002567855215724972,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 829
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 297.77000000000004,
+          "k_off": 4.290113571737903e-05,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 662
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 148.88500000000002,
+          "k_off": 0.41827322627260516,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 498
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 59.55400000000001,
+          "k_off": 0.41827322627260516,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 399
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s727690_abmpnn_1_2_1000.0",
+      "k_on": 7.175571359370178,
+      "k_off": 5.632913388571563e-07,
+      "Rmax": 1.016216742456282e-06,
+      "eps_full": 2.2469691507011955e-05,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 39.889999999999986,
+          "k_off": 5.632913388571563e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 994
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 29.91749999999999,
+          "k_off": 1.719459985959568e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 982
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 19.944999999999993,
+          "k_off": 5.632913388571563e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 971
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 9.972499999999997,
+          "k_off": 5.632913388571563e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 960
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 3.988999999999999,
+          "k_off": 3.111832072740523e-08,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 953
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s727690_abmpnn_1_3_1000.0",
+      "k_on": 0.002826323127065875,
+      "k_off": 7.378264203500821e-08,
+      "Rmax": 1.999999999997263,
+      "eps_full": 4.963358329695e-06,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 67.26999999999998,
+          "k_off": 1.1407074087202301e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1000
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 50.452499999999986,
+          "k_off": 1.052054049031628e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 980
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 33.63499999999999,
+          "k_off": 1.0222211275309024e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 961
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 16.817499999999995,
+          "k_off": 1.0057123122874468e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 942
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 6.7269999999999985,
+          "k_off": 1.0062187613100253e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 931
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s729768_abmpnn_2_1_1000.0",
+      "k_on": 0.002351226988983127,
+      "k_off": 1.1142351733090435e-09,
+      "Rmax": 1.999999750224786,
+      "eps_full": 7.595741176447757e-08,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 68.17000000000007,
+          "k_off": 1.0143933083367825e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 987
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 51.127500000000055,
+          "k_off": 1.0000003195867662e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 967
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 34.085000000000036,
+          "k_off": 1.0000000865881881e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 951
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 17.042500000000018,
+          "k_off": 1.000000210741584e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 932
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 6.817000000000007,
+          "k_off": 1.0000109577179744e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 920
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s729768_abmpnn_2_2_1000.0",
+      "k_on": 0.05401730723463259,
+      "k_off": 1.0000000066168554e-09,
+      "Rmax": 0.49189717719306014,
+      "eps_full": 8.232000054469958e-08,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 82.32000000000005,
+          "k_off": 1.0000000000001074e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 982
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 61.74000000000004,
+          "k_off": 1.0000000000000433e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 958
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 41.160000000000025,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 939
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 20.580000000000013,
+          "k_off": 1.006400815567594e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 916
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 8.232000000000005,
+          "k_off": 2.8146632064640166e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 902
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s729768_abmpnn_2_3_1000.0",
+      "k_on": 59877.486502163054,
+      "k_off": 0.008854845413230927,
+      "Rmax": 1.9999999999998095,
+      "eps_full": 7.70575212395595,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 2.0276891913255075,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 870.23,
+          "k_off": 0.00885536592895355,
+          "ci_width": 0.269138659350574,
+          "censored": false,
+          "n_points": 986
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 652.6725,
+          "k_off": 0.008813238761211623,
+          "ci_width": 0.30649476568214595,
+          "censored": false,
+          "n_points": 744
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 435.115,
+          "k_off": 0.009580747097062373,
+          "ci_width": 0.4260780671611428,
+          "censored": false,
+          "n_points": 502
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 217.5575,
+          "k_off": 0.015482637479990714,
+          "ci_width": 0.5457295505329967,
+          "censored": false,
+          "n_points": 269
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 87.02300000000001,
+          "k_off": 0.03162068998553287,
+          "ci_width": 0.47828123765066266,
+          "censored": false,
+          "n_points": 123
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s758514_abmpnn_1_1_1000.0",
+      "k_on": 0.00297357315615565,
+      "k_off": 1.2488346951463414e-07,
+      "Rmax": 1.9999999999999998,
+      "eps_full": 1.8732520427195122e-06,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 15.0,
+          "k_off": 1.0003177663041212e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 991
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 11.25,
+          "k_off": 6.005985539578108e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 986
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 7.5,
+          "k_off": 5.186879309020695e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 982
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 3.75,
+          "k_off": 3.773317569852216e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 978
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 1.5,
+          "k_off": 4.078241520639993e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 975
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s758514_abmpnn_1_2_1000.0",
+      "k_on": 0.0031906887101585926,
+      "k_off": 1.1817548739212714e-09,
+      "Rmax": 1.9999995633318264,
+      "eps_full": 4.572918660125751e-07,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 386.9599999999999,
+          "k_off": 1.0010086967103675e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 992
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 290.2199999999999,
+          "k_off": 1.0021992700449146e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 886
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 193.47999999999996,
+          "k_off": 1.0038105063555496e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 777
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 96.73999999999998,
+          "k_off": 1.0000000000000077e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 668
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 38.696,
+          "k_off": 1.0000000000068752e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 603
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s758514_abmpnn_4_1_1000.0",
+      "k_on": 939671974.0414531,
+      "k_off": 0.011139709173363158,
+      "Rmax": 3.5232032295158078,
+      "eps_full": 9.987194862287005,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 2.866926036855595,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 896.54,
+          "k_off": 0.01113969344421095,
+          "ci_width": 0.1475921564269811,
+          "censored": false,
+          "n_points": 1007
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 672.405,
+          "k_off": 0.010627571630350122,
+          "ci_width": 0.17094521643593907,
+          "censored": false,
+          "n_points": 754
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 448.27,
+          "k_off": 0.010065979284572214,
+          "ci_width": 0.26385503681376576,
+          "censored": false,
+          "n_points": 501
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 224.135,
+          "k_off": 0.02600528881652084,
+          "ci_width": 0.20124276890419424,
+          "censored": false,
+          "n_points": 258
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 89.654,
+          "k_off": 0.021445835672795514,
+          "ci_width": 0.4231357960961759,
+          "censored": false,
+          "n_points": 107
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s758514_abmpnn_4_2_1000.0",
+      "k_on": 997239723.1719649,
+      "k_off": 0.010953400087638582,
+      "Rmax": 1.999999973462132,
+      "eps_full": 8.795470736372906,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 14.254938047408997,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 802.99,
+          "k_off": 0.010953175601541857,
+          "ci_width": 0.21109465672634542,
+          "censored": false,
+          "n_points": 987
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 602.2425000000001,
+          "k_off": 0.00906079951905841,
+          "ci_width": 0.23351238714531064,
+          "censored": false,
+          "n_points": 764
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 401.495,
+          "k_off": 0.008002351434755065,
+          "ci_width": 0.27202130970545113,
+          "censored": false,
+          "n_points": 539
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 200.7475,
+          "k_off": 0.005058661384428614,
+          "ci_width": 0.7310678905341774,
+          "censored": false,
+          "n_points": 324
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 80.299,
+          "k_off": 0.006293895912972096,
+          "ci_width": 3.009141253773123,
+          "censored": false,
+          "n_points": 189
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s758514_abmpnn_4_3_1000.0",
+      "k_on": 603338849.0394927,
+      "k_off": 1.0000000300512124e-09,
+      "Rmax": 1.22806885811403,
+      "eps_full": 1.1574000347812734e-07,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 115.74000000000001,
+          "k_off": 1.0000000296827713e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 981
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 86.805,
+          "k_off": 1.000000029583075e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 948
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 57.870000000000005,
+          "k_off": 1.0000000297057536e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 917
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 28.935000000000002,
+          "k_off": 1.0000000257803602e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 885
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 11.574000000000002,
+          "k_off": 1.00000001818377e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 866
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s765601_abmpnn_1_1_1000.0",
+      "k_on": 0.0029572009505877584,
+      "k_off": 4.290671968241301e-09,
+      "Rmax": 4.2844992375929305,
+      "eps_full": 1.6725039332204551e-07,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 38.979999999999905,
+          "k_off": 1.006510676857256e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1000
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 29.23499999999993,
+          "k_off": 1.070993707285498e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 988
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 19.489999999999952,
+          "k_off": 1.0323136198434425e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 977
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 9.744999999999976,
+          "k_off": 1.0190683362416295e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 966
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 3.897999999999991,
+          "k_off": 1.0089816045513912e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 960
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s765601_abmpnn_1_2_1000.0",
+      "k_on": 0.0028991436658567893,
+      "k_off": 1.0617864907530534e-09,
+      "Rmax": 4.615599451845918,
+      "eps_full": 7.610885565717881e-08,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 71.67999999999995,
+          "k_off": 1.0313873904185408e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1000
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 53.75999999999996,
+          "k_off": 1.0001463737661532e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 979
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 35.839999999999975,
+          "k_off": 1.0010021444587283e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 959
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 17.919999999999987,
+          "k_off": 1.000358851049102e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 939
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 7.167999999999996,
+          "k_off": 1.0000173470568275e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 927
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s781690_abmpnn_1_1_1000.0",
+      "k_on": 618546300.1260772,
+      "k_off": 1.0002390264690709e-09,
+      "Rmax": 1.3775136980484552,
+      "eps_full": 1.5408682202756032e-07,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 154.04999999999995,
+          "k_off": 1.0000000262406463e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1002
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 115.53749999999997,
+          "k_off": 1.0001393730439828e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 958
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 77.02499999999998,
+          "k_off": 1.0001515323125675e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 914
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 38.51249999999999,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 871
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 15.404999999999996,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 845
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s781690_abmpnn_1_3_1000.0",
+      "k_on": 1435718.5640254605,
+      "k_off": 0.003990075231721066,
+      "Rmax": 4.384599999644322,
+      "eps_full": 3.483215975035539,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 7.2085380948927,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 872.97,
+          "k_off": 0.003990057260213039,
+          "ci_width": 0.19211821490898728,
+          "censored": false,
+          "n_points": 973
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 654.7275,
+          "k_off": 0.0038296130732549194,
+          "ci_width": 0.2233073611278087,
+          "censored": false,
+          "n_points": 735
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 436.485,
+          "k_off": 0.003948757504711322,
+          "ci_width": 0.30438726930879056,
+          "censored": false,
+          "n_points": 495
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 218.2425,
+          "k_off": 0.01016249873677488,
+          "ci_width": 1.3848914708942175,
+          "censored": false,
+          "n_points": 261
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 87.29700000000001,
+          "k_off": 0.9322149200939528,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 116
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s781690_abmpnn_1_4_1000.0",
+      "k_on": 0.003293758560703832,
+      "k_off": 1.0000165315082016e-09,
+      "Rmax": 0.14450459027325685,
+      "eps_full": 3.1040513138014574e-07,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 8.607811832976571,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 310.4,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 2964
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 232.79999999999998,
+          "k_off": 7.329029448884207e-05,
+          "ci_width": 1.290937008569017,
+          "censored": false,
+          "n_points": 2575
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 155.2,
+          "k_off": 0.00027329015564445347,
+          "ci_width": 0.5682036825455725,
+          "censored": false,
+          "n_points": 2188
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 77.6,
+          "k_off": 0.001878917452181676,
+          "ci_width": 0.18493229104205966,
+          "censored": false,
+          "n_points": 1801
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 31.04,
+          "k_off": 0.002440673121081883,
+          "ci_width": 0.14997272635810077,
+          "censored": false,
+          "n_points": 1568
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s803159_abmpnn_4_2_1000.0",
+      "k_on": 324.4805874888501,
+      "k_off": 0.006662028969560439,
+      "Rmax": 3.4907912781849415,
+      "eps_full": 5.2105727179623065,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 27.267931103602542,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 782.13,
+          "k_off": 0.006662342319901855,
+          "ci_width": 0.25418880698271096,
+          "censored": false,
+          "n_points": 1004
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 586.5975,
+          "k_off": 0.005018585738554168,
+          "ci_width": 0.6549984705634415,
+          "censored": false,
+          "n_points": 784
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 391.065,
+          "k_off": 0.004378678042436486,
+          "ci_width": 0.21545218350365758,
+          "censored": false,
+          "n_points": 565
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 195.5325,
+          "k_off": 0.001303591676184185,
+          "ci_width": 5.874935295898467,
+          "censored": false,
+          "n_points": 345
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 78.21300000000001,
+          "k_off": 1.0630692728545395e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 222
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s803159_abmpnn_4_3_1000.0",
+      "k_on": 0.004097211163007353,
+      "k_off": 2.990227238666293e-09,
+      "Rmax": 2.828099931971074,
+      "eps_full": 1.1440609415137234e-07,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 38.25999999999999,
+          "k_off": 1.0038551039164806e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 991
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 28.694999999999993,
+          "k_off": 1.2499835850900798e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 980
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 19.129999999999995,
+          "k_off": 1.2026758170881406e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 970
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 9.564999999999998,
+          "k_off": 1.0006122373062466e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 959
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 3.825999999999999,
+          "k_off": 1.2919006506275063e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 953
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s828221_abmpnn_4_2_1000.0",
+      "k_on": 0.03194822293675886,
+      "k_off": 0.0005761903122280326,
+      "Rmax": 5.732628571763123,
+      "eps_full": 0.3635991346283777,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 2.803281458229912,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 631.04,
+          "k_off": 0.0005761965236084624,
+          "ci_width": 0.2037309177685529,
+          "censored": false,
+          "n_points": 974
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 473.28,
+          "k_off": 0.0008469365103968767,
+          "ci_width": 0.21006027096882463,
+          "censored": false,
+          "n_points": 800
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 315.52,
+          "k_off": 0.00138533712213333,
+          "ci_width": 0.2246684147976339,
+          "censored": false,
+          "n_points": 627
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 157.76,
+          "k_off": 0.0026470684575930973,
+          "ci_width": 0.3003819847945124,
+          "censored": false,
+          "n_points": 454
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 63.104,
+          "k_off": 0.004801853973047252,
+          "ci_width": 0.5711151042487472,
+          "censored": false,
+          "n_points": 349
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s842931_abmpnn_1_1_1000.0",
+      "k_on": 1.6403761866642176e-08,
+      "k_off": 2.1186694064937634e-05,
+      "Rmax": 0.25592388431725493,
+      "eps_full": 0.018801072313225656,
+      "n_censored": 2,
+      "n_usable_levels": 3,
+      "amp_uncensored": 2.9120455177075395,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 887.4,
+          "k_off": 1.0203537176282957e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 994
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 665.55,
+          "k_off": 1.0001908058449588e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 743
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 443.7,
+          "k_off": 0.018144582374743833,
+          "ci_width": 0.30908122286200523,
+          "censored": false,
+          "n_points": 495
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 221.85,
+          "k_off": 0.010798972175007922,
+          "ci_width": 0.4097759781870991,
+          "censored": false,
+          "n_points": 256
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 88.74000000000001,
+          "k_off": 0.028123330938848938,
+          "ci_width": 0.9000585896428674,
+          "censored": false,
+          "n_points": 107
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s842931_abmpnn_1_2_1000.0",
+      "k_on": 355416782.5876837,
+      "k_off": 0.013433262138870417,
+      "Rmax": 3.290099999999981,
+      "eps_full": 11.958289956022444,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 3.5458944295399744,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 890.1999999999999,
+          "k_off": 0.013432782677614642,
+          "ci_width": 0.1497478219680488,
+          "censored": false,
+          "n_points": 1003
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 667.65,
+          "k_off": 0.010671047934177367,
+          "ci_width": 0.15065627568401396,
+          "censored": false,
+          "n_points": 751
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 445.09999999999997,
+          "k_off": 0.00882597837505695,
+          "ci_width": 0.2120116597507149,
+          "censored": false,
+          "n_points": 502
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 222.54999999999998,
+          "k_off": 0.020107208556110822,
+          "ci_width": 0.2613402360584587,
+          "censored": false,
+          "n_points": 258
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 89.02,
+          "k_off": 0.020455820306227116,
+          "ci_width": 0.530989967752248,
+          "censored": false,
+          "n_points": 108
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s842931_abmpnn_1_3_1000.0",
+      "k_on": 192191425.8298402,
+      "k_off": 1.0006910959768126e-09,
+      "Rmax": 4.300629842162012,
+      "eps_full": 6.241610572936174e-07,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 623.73,
+          "k_off": 1.0002147885419834e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 980
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 467.7975,
+          "k_off": 1.0006579305383864e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 808
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 311.865,
+          "k_off": 1.00059088217217e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 638
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 155.9325,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 466
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 62.373000000000005,
+          "k_off": 1.000000608779478e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 362
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s917999_abmpnn_1_1_1000.0",
+      "k_on": 1438.1092356653737,
+      "k_off": 1.0758537489899572e-09,
+      "Rmax": 1.4962765508493722e-05,
+      "eps_full": 5.813913659541724e-08,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 54.039999999999964,
+          "k_off": 1.0758537489899572e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 1003
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 40.52999999999997,
+          "k_off": 1.0758537489899572e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 987
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 27.019999999999982,
+          "k_off": 1.1039657344229313e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 972
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 13.509999999999991,
+          "k_off": 1.0758537489899572e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 957
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 5.403999999999996,
+          "k_off": 1.0758537489899572e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 948
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s936201_abmpnn_4_1_1000.0",
+      "k_on": 0.0030691018195642033,
+      "k_off": 1.3946209449421382e-07,
+      "Rmax": 1.999999999712226,
+      "eps_full": 9.50713098167055e-06,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 68.16999999999996,
+          "k_off": 8.937436341949377e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 991
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 51.12749999999997,
+          "k_off": 1.88493825128174e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 971
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 34.08499999999998,
+          "k_off": 1.1772274762271484e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 955
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 17.04249999999999,
+          "k_off": 1.0067222459197551e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 936
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 6.816999999999997,
+          "k_off": 1.2628381074450784e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 924
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s936201_abmpnn_4_2_1000.0",
+      "k_on": 0.037453331263317624,
+      "k_off": 0.00016547555999803178,
+      "Rmax": 2.6322997010692206,
+      "eps_full": 0.11320844961705345,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 17.420367309960962,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 684.14,
+          "k_off": 0.0001654602751172827,
+          "ci_width": 6.2744387201964855,
+          "censored": false,
+          "n_points": 999
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 513.105,
+          "k_off": 0.0010025364567576563,
+          "ci_width": 3.598525300156325,
+          "censored": false,
+          "n_points": 811
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 342.07,
+          "k_off": 0.004714254076996008,
+          "ci_width": 0.7488782203290612,
+          "censored": false,
+          "n_points": 618
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 171.035,
+          "k_off": 0.0059577866946542955,
+          "ci_width": 0.36017832509242,
+          "censored": false,
+          "n_points": 427
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 68.414,
+          "k_off": 1.0000000000001287e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 322
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s936593_abmpnn_3_1_1000.0",
+      "k_on": 208598374.06705233,
+      "k_off": 0.028877098430321053,
+      "Rmax": 2.9054150021452,
+      "eps_full": 25.731227327321875,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 2.0353024164371836,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 891.06,
+          "k_off": 0.028877112549141278,
+          "ci_width": 0.2793186530470848,
+          "censored": false,
+          "n_points": 1001
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 668.295,
+          "k_off": 0.022917039236690046,
+          "ci_width": 0.24615750857628882,
+          "censored": false,
+          "n_points": 749
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 445.53,
+          "k_off": 0.014742116373562071,
+          "ci_width": 0.2735309498384595,
+          "censored": false,
+          "n_points": 498
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 222.765,
+          "k_off": 0.029976640790931527,
+          "ci_width": 0.25912421802058816,
+          "censored": false,
+          "n_points": 257
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 89.106,
+          "k_off": 0.026918231942109728,
+          "ci_width": 0.5010049720294774,
+          "censored": false,
+          "n_points": 107
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s936593_abmpnn_3_2_1000.0",
+      "k_on": 0.07874685310517278,
+      "k_off": 0.020073405542153994,
+      "Rmax": 4.455672271231075,
+      "eps_full": 13.251057200542116,
+      "n_censored": 1,
+      "n_usable_levels": 4,
+      "amp_uncensored": 1.422676559715567,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 660.13,
+          "k_off": 0.020074087584091446,
+          "ci_width": 0.1691760323010385,
+          "censored": false,
+          "n_points": 1004
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 495.09749999999997,
+          "k_off": 0.0187396615657235,
+          "ci_width": 0.18476795544847846,
+          "censored": false,
+          "n_points": 819
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 330.065,
+          "k_off": 0.01586997762796175,
+          "ci_width": 0.22735633002594113,
+          "censored": false,
+          "n_points": 635
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 165.0325,
+          "k_off": 0.012206874684676116,
+          "ci_width": 0.2406827756203711,
+          "censored": false,
+          "n_points": 450
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 66.013,
+          "k_off": 1.0000000000000042e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 339
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s936593_abmpnn_3_3_1000.0",
+      "k_on": 165936259.0923306,
+      "k_off": 0.013206674265908573,
+      "Rmax": 1.9999999720396426,
+      "eps_full": 11.7207913442512,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 2.19882062795134,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 887.49,
+          "k_off": 0.01320716877544103,
+          "ci_width": 0.2654154961928725,
+          "censored": false,
+          "n_points": 980
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 665.6175000000001,
+          "k_off": 0.013199393397280079,
+          "ci_width": 0.29160296032205224,
+          "censored": false,
+          "n_points": 736
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 443.745,
+          "k_off": 0.013068326030000396,
+          "ci_width": 0.32790684211067855,
+          "censored": false,
+          "n_points": 491
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 221.8725,
+          "k_off": 0.01375824492737625,
+          "ci_width": 0.49075952591374516,
+          "censored": false,
+          "n_points": 251
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 88.74900000000001,
+          "k_off": 0.0353986577349843,
+          "ci_width": 0.5836010680068284,
+          "censored": false,
+          "n_points": 104
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s936799_abmpnn_1_1_1000.0",
+      "k_on": 0.002995557100515994,
+      "k_off": 4.003663277685361e-08,
+      "Rmax": 1.9999999999999982,
+      "eps_full": 1.525395708798119e-06,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 38.09999999999991,
+          "k_off": 1.462273041409059e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 998
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 28.574999999999932,
+          "k_off": 1.0133849472839975e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 987
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 19.049999999999955,
+          "k_off": 1.0018032523913033e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 976
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 9.524999999999977,
+          "k_off": 1.0153963381532073e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 965
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 3.809999999999991,
+          "k_off": 1.0048818663649831e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 959
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s936799_abmpnn_1_2_1000.0",
+      "k_on": 969163.0636929648,
+      "k_off": 1.0000228351707532e-09,
+      "Rmax": 1.0077415121041824e-06,
+      "eps_full": 5.931135435397731e-08,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 59.309999999999945,
+          "k_off": 1.0000228351707532e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 999
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 44.48249999999996,
+          "k_off": 1.0000228351707532e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 982
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 29.654999999999973,
+          "k_off": 1.0000228351707532e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 965
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 14.827499999999986,
+          "k_off": 1.0000228351707532e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 948
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 5.930999999999995,
+          "k_off": 1.0000228351707532e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 938
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s936799_abmpnn_4_1_1000.0",
+      "k_on": 126931.7156282232,
+      "k_off": 6.760567414279472e-07,
+      "Rmax": 1.0003219664332491e-06,
+      "eps_full": 2.6352691780861315e-05,
+      "n_censored": 5,
+      "n_usable_levels": 0,
+      "amp_uncensored": NaN,
+      "usable": false,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 38.979999999999905,
+          "k_off": 6.760567414279472e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 999
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 29.23499999999993,
+          "k_off": 6.760567414279472e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 987
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 19.489999999999952,
+          "k_off": 6.760567414279472e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 976
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 9.744999999999976,
+          "k_off": 1.7061302714703606e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 965
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 3.897999999999991,
+          "k_off": 6.760567414279472e-07,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 959
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s936799_abmpnn_4_3_1000.0",
+      "k_on": 31618.96585482319,
+      "k_off": 0.022346419389603637,
+      "Rmax": 1.5479727162940886,
+      "eps_full": 19.043171675432426,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 2.9351511350825543,
+      "usable": true,
+      "replicated": true,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 852.18,
+          "k_off": 0.02234656248035385,
+          "ci_width": 0.36967532779090106,
+          "censored": false,
+          "n_points": 966
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 639.135,
+          "k_off": 0.018672763622965834,
+          "ci_width": 0.35825800336897373,
+          "censored": false,
+          "n_points": 735
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 426.09,
+          "k_off": 0.014645706073181827,
+          "ci_width": 0.4245608486235142,
+          "censored": false,
+          "n_points": 502
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 213.045,
+          "k_off": 0.017403772184808614,
+          "ci_width": 0.49750529462471604,
+          "censored": false,
+          "n_points": 278
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 85.218,
+          "k_off": 0.029458933274999512,
+          "ci_width": 1.0515413852408528,
+          "censored": false,
+          "n_points": 136
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s982669_abmpnn_2_1_1000.0",
+      "k_on": 16.247322602670558,
+      "k_off": 0.006444500490802652,
+      "Rmax": 6.8656665452503445,
+      "eps_full": 5.737538786961601,
+      "n_censored": 0,
+      "n_usable_levels": 5,
+      "amp_uncensored": 4.797290951956256,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 890.3,
+          "k_off": 0.00644459391393272,
+          "ci_width": 0.14209923869930208,
+          "censored": false,
+          "n_points": 1003
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 667.7249999999999,
+          "k_off": 0.0048110388982550815,
+          "ci_width": 0.20810333802364767,
+          "censored": false,
+          "n_points": 752
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 445.15,
+          "k_off": 0.002224830427505876,
+          "ci_width": 0.33065081969834864,
+          "censored": false,
+          "n_points": 502
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 222.575,
+          "k_off": 0.016818752594372457,
+          "ci_width": 0.17417390132322907,
+          "censored": false,
+          "n_points": 260
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 89.03,
+          "k_off": 0.00944501278465863,
+          "ci_width": 0.6816913920920342,
+          "censored": false,
+          "n_points": 110
+        }
+      ]
+    },
+    {
+      "system": "IL3_SPR_1000nM",
+      "curve": "il3_scfv_s982669_abmpnn_2_2_1000.0",
+      "k_on": 999689271.9370483,
+      "k_off": 0.001996044563697813,
+      "Rmax": 0.49693937412753075,
+      "eps_full": 1.1867882162378087,
+      "n_censored": 2,
+      "n_usable_levels": 3,
+      "amp_uncensored": 1.1513687489356907,
+      "usable": true,
+      "replicated": false,
+      "ladder": [
+        {
+          "frac": 1.0,
+          "T_diss": 594.57,
+          "k_off": 0.0019960439957789075,
+          "ci_width": 2.653185128001496,
+          "censored": false,
+          "n_points": 981
+        },
+        {
+          "frac": 0.75,
+          "T_diss": 445.9275,
+          "k_off": 0.0014509347505471933,
+          "ci_width": 2.6764972135424614,
+          "censored": false,
+          "n_points": 817
+        },
+        {
+          "frac": 0.5,
+          "T_diss": 297.285,
+          "k_off": 0.001476847764936716,
+          "ci_width": 2.3246220778673887,
+          "censored": false,
+          "n_points": 653
+        },
+        {
+          "frac": 0.25,
+          "T_diss": 148.6425,
+          "k_off": 1.3323041986619559e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 490
+        },
+        {
+          "frac": 0.1,
+          "T_diss": 59.45700000000001,
+          "k_off": 1.5192287746136235e-09,
+          "ci_width": 12.0,
+          "censored": true,
+          "n_points": 391
+        }
+      ]
+    }
+  ]
+}

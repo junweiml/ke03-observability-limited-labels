@@ -1,0 +1,433 @@
+{
+ "id": "E7",
+ "verdict": "PASS",
+ "summary": "已如实完成：同体系（同一仪器包、AE.A244/CH31）17 条记录中 100%（17/17）落在盲区 ε_diss<1；跨体系已发表文献 18 条中 67%（12/18）落在盲区。两组不同质，分别报告，不合并成\"全领域比例\"。",
+ "criteria": {
+  "rule": "ε_diss = k_off × T_diss（ke03_lib.eps_diss，与 E2 同一规则）；盲区 = ε_diss < 1",
+  "descriptive_only": "本实验为描述性统计，预注册无判死线；PASS=已如实给出比例数字与具体案例",
+  "provenance_every_record": "PASS —— 每条记录均带文件路径/拟合行 ID/PMCID+PMID+DOI",
+  "real_instrument_data": "PASS —— 同体系 17 条（16 条厂商拟合 + 1 条原始传感图自拟合）；跨体系 18 条来自已发表文献原文",
+  "reproducibility_baseline": "PASS",
+  "cross_system_provenance": "PASS —— 18 条全部带 PMCID + PMID + DOI 与原文摘录；2 条因原文单位自相矛盾而排除并注明原因",
+  "excluded_records": "2 条（PMC13047202 数值印错；PMC13466032 正文与表格差 1000 倍）",
+  "semisynth_reextimate": "标注为半合成外推：用真实 T200 量到的 ε^(-1.753) 标度重估",
+  "figure": "已生成 figs/fig4_lit_audit.png（未随公开仓库发布）",
+  "homogeneity_limit": "同体系（AE.A244/CH31 三种仪器）100% 盲区；跨体系 18 条 66.7%；两组不同质，分别报告，绝不合并成\"全领域比例\"",
+  "baseline_recheck": "k_off=1.32859e-4, k_on=3.02489e-5, Rmax=136.6521, RSS=13033.110, resid_std=0.4456 —— 与 KILL_TEST_REPORT 基线一致（本次会话重新运行复现）",
+  "truncation_recheck": "T_diss 599.6/299.8/149.9/60.0 s 的 CI 宽度 0.00797/0.01269/0.02190/0.06830，放大 8.5686× —— 与报告 8.57× 一致"
+ },
+ "keyNumbers": {
+  "rule": "eps_diss = k_off * T_diss (ke03_lib.eps_diss; blind = eps_diss < 1)",
+  "same_system_n": 17,
+  "same_system_blind": 17,
+  "same_system_frac": 1.0,
+  "vendor_n": 16,
+  "vendor_blind": 16,
+  "cross_system_n": 18,
+  "cross_system_blind": 12,
+  "cross_system_frac": 0.6667,
+  "all_records_n": 35,
+  "all_records_blind": 29,
+  "all_records_frac": 0.8286,
+  "excluded_records": 2,
+  "baseline_k_off": 0.00013285944347928263,
+  "baseline_k_on": 3.024893781828533e-05,
+  "baseline_rss": 13033.110122824486,
+  "baseline_resid_std": 0.44556727123339895,
+  "baseline_reproduced": true,
+  "local_corpus_census": {
+   "n_files": 4836,
+   "n_koff_token": 1073,
+   "n_koff_numeric_near_token": 47,
+   "n_koff_numeric_with_rate_unit": 8,
+   "n_diss_window_sentence": 15,
+   "n_both_value_and_window": 4,
+   "files_numeric_with_unit": [
+    "2608.08294v1.txt",
+    "EPMC_MED_42606072.txt",
+    "EPMC_MED_42630516.txt",
+    "EPMC_MED_42653131.txt",
+    "EPMC_MED_42665535.txt",
+    "EPMC_MED_42676692.txt",
+    "EPMC_MED_42712757.txt",
+    "EPMC_MED_42719415.txt"
+   ],
+   "files_window": [
+    "EPMC_MED_42579611.txt",
+    "EPMC_MED_42608409.txt",
+    "EPMC_MED_42616198.txt",
+    "EPMC_MED_42621736.txt",
+    "EPMC_MED_42624861.txt",
+    "EPMC_MED_42635620.txt",
+    "EPMC_MED_42653742.txt",
+    "EPMC_MED_42658481.txt",
+    "EPMC_MED_42681628.txt",
+    "EPMC_MED_42694611.txt",
+    "EPMC_MED_42712757.txt",
+    "EPMC_MED_42715255.txt",
+    "EPMC_MED_42718489.txt",
+    "EPMC_MED_42733068.txt",
+    "EPMC_MED_42741078.txt"
+   ],
+   "files_both": [
+    "EPMC_MED_42616198.txt",
+    "EPMC_MED_42621736.txt",
+    "EPMC_MED_42653742.txt",
+    "EPMC_MED_42712757.txt"
+   ]
+  },
+  "ci_width_reestimate_rule": "CI_width ∝ eps^(-slope/2), slope=-1.753 from real T200 (R1)",
+  "ci_width_reestimate_blind_median": 10.121760139190714,
+  "semisynth_slope_checks": [
+   {
+    "record": "PMC10770428",
+    "k_off": 0.0005705,
+    "slope": -1.6348768780198595,
+    "eps_range": [
+     0.05,
+     2.0
+    ]
+   },
+   {
+    "record": "PMC11923092",
+    "k_off": 0.00075,
+    "slope": -1.603404658339259,
+    "eps_range": [
+     0.05,
+     2.0
+    ]
+   }
+  ]
+ },
+ "rows_same_system": [
+  {
+   "k_off": 0.00011911969721158095,
+   "T_diss_s": 600.0,
+   "eps_diss": 0.07147181832694857,
+   "blind": true,
+   "instrument": "Biacore T200 (SPR)",
+   "id": "T200 fit#1",
+   "ci_width_reestimate": 10.102720246522622
+  },
+  {
+   "k_off": 0.00011886410669901185,
+   "T_diss_s": 600.0,
+   "eps_diss": 0.07131846401940711,
+   "blind": true,
+   "instrument": "Biacore T200 (SPR)",
+   "id": "T200 fit#2",
+   "ci_width_reestimate": 10.121760139190714
+  },
+  {
+   "k_off": 0.0005154370447381543,
+   "T_diss_s": 300.0,
+   "eps_diss": 0.15463111342144628,
+   "blind": true,
+   "instrument": "ForteBio Octet Red384 (BLI)",
+   "id": "BLI fit#1",
+   "ci_width_reestimate": 5.13621498148033
+  },
+  {
+   "k_off": 0.000293994894543961,
+   "T_diss_s": 600.0,
+   "eps_diss": 0.1763969367263766,
+   "blind": true,
+   "instrument": "ForteBio Octet Red384 (BLI)",
+   "id": "BLI fit#2",
+   "ci_width_reestimate": 4.576233202933134
+  },
+  {
+   "k_off": 7.37342131097028e-05,
+   "T_diss_s": 720.0,
+   "eps_diss": 0.05308863343898602,
+   "blind": true,
+   "instrument": "Carterra LSA (SPRi)",
+   "id": "Carterra block1 wellA1 ROI1",
+   "ci_width_reestimate": 13.11093043164261
+  },
+  {
+   "k_off": 6.841421855533206e-05,
+   "T_diss_s": 720.0,
+   "eps_diss": 0.049258237359839085,
+   "blind": true,
+   "instrument": "Carterra LSA (SPRi)",
+   "id": "Carterra block2 wellA1 ROI2",
+   "ci_width_reestimate": 14.00045419001957
+  },
+  {
+   "k_off": 6.48421575494745e-05,
+   "T_diss_s": 720.0,
+   "eps_diss": 0.046686353435621636,
+   "blind": true,
+   "instrument": "Carterra LSA (SPRi)",
+   "id": "Carterra block3 wellA1 ROI3",
+   "ci_width_reestimate": 14.674274411635778
+  },
+  {
+   "k_off": 6.387632281199633e-05,
+   "T_diss_s": 720.0,
+   "eps_diss": 0.045990952424637355,
+   "blind": true,
+   "instrument": "Carterra LSA (SPRi)",
+   "id": "Carterra block4 wellA1 ROI4",
+   "ci_width_reestimate": 14.86858933450094
+  },
+  {
+   "k_off": 5.1407232468835574e-05,
+   "T_diss_s": 720.0,
+   "eps_diss": 0.03701320737756161,
+   "blind": true,
+   "instrument": "Carterra LSA (SPRi)",
+   "id": "Carterra block1 wellA5 ROI17",
+   "ci_width_reestimate": 17.98641730476776
+  },
+  {
+   "k_off": 7.777227079037736e-05,
+   "T_diss_s": 720.0,
+   "eps_diss": 0.0559960349690717,
+   "blind": true,
+   "instrument": "Carterra LSA (SPRi)",
+   "id": "Carterra block2 wellA5 ROI18",
+   "ci_width_reestimate": 12.51225963002326
+  },
+  {
+   "k_off": 5.5280629710133795e-05,
+   "T_diss_s": 720.0,
+   "eps_diss": 0.03980205339129633,
+   "blind": true,
+   "instrument": "Carterra LSA (SPRi)",
+   "id": "Carterra block3 wellA5 ROI19",
+   "ci_width_reestimate": 16.876787033487584
+  },
+  {
+   "k_off": 5.987400289908048e-05,
+   "T_diss_s": 720.0,
+   "eps_diss": 0.04310928208733795,
+   "blind": true,
+   "instrument": "Carterra LSA (SPRi)",
+   "id": "Carterra block4 wellA5 ROI20",
+   "ci_width_reestimate": 15.736312678684518
+  },
+  {
+   "k_off": 0.00010061051840648172,
+   "T_diss_s": 720.0,
+   "eps_diss": 0.07243957325266684,
+   "blind": true,
+   "instrument": "Carterra LSA (SPRi)",
+   "id": "Carterra block1 wellA9 ROI33",
+   "ci_width_reestimate": 9.984313268814137
+  },
+  {
+   "k_off": 6.0209411581109905e-05,
+   "T_diss_s": 720.0,
+   "eps_diss": 0.04335077633839913,
+   "blind": true,
+   "instrument": "Carterra LSA (SPRi)",
+   "id": "Carterra block2 wellA9 ROI34",
+   "ci_width_reestimate": 15.6594435003363
+  },
+  {
+   "k_off": 0.00010227182707821143,
+   "T_diss_s": 720.0,
+   "eps_diss": 0.07363571549631223,
+   "blind": true,
+   "instrument": "Carterra LSA (SPRi)",
+   "id": "Carterra block3 wellA9 ROI35",
+   "ci_width_reestimate": 9.842001740311757
+  },
+  {
+   "k_off": 6.676611702377422e-05,
+   "T_diss_s": 720.0,
+   "eps_diss": 0.048071604257117435,
+   "blind": true,
+   "instrument": "Carterra LSA (SPRi)",
+   "id": "Carterra block4 wellA9 ROI36",
+   "ci_width_reestimate": 14.302939083704796
+  },
+  {
+   "k_off": 0.00013285927737989342,
+   "T_diss_s": 599.64,
+   "eps_diss": 0.0796677370880793,
+   "blind": true,
+   "instrument": "Biacore T200 (SPR)",
+   "id": "our full-window 1:1 fit (E2 baseline line)",
+   "ci_width_reestimate": 9.185648257726982
+  }
+ ],
+ "rows_cross_system": [
+  {
+   "k_off": 0.0005705,
+   "T_diss_s": 300.0,
+   "eps_diss": 0.17115000000000002,
+   "blind": true,
+   "instrument": "Biacore (SPR)",
+   "id": "published_value (PMC10770428)",
+   "ci_width_reestimate": 4.698981001078483
+  },
+  {
+   "k_off": 0.00075,
+   "T_diss_s": 500.0,
+   "eps_diss": 0.375,
+   "blind": true,
+   "instrument": "Octet (BLI)",
+   "id": "published_value (PMC11923092)",
+   "ci_width_reestimate": 2.3626213487222456
+  },
+  {
+   "k_off": 2e-05,
+   "T_diss_s": 1800.0,
+   "eps_diss": 0.036000000000000004,
+   "blind": true,
+   "instrument": "Biacore (SPR)",
+   "id": "published_value (PMC12407852)",
+   "ci_width_reestimate": 18.429396315733396
+  },
+  {
+   "k_off": 0.00104,
+   "T_diss_s": 1200.0,
+   "eps_diss": 1.248,
+   "blind": false,
+   "instrument": "Biacore (SPR)",
+   "id": "published_value (PMC12432892)",
+   "ci_width_reestimate": 0.8234942447082864
+  },
+  {
+   "k_off": 0.00057,
+   "T_diss_s": 600.0,
+   "eps_diss": 0.34199999999999997,
+   "blind": true,
+   "instrument": "Biacore (SPR)",
+   "id": "published_value (PMC12544700)",
+   "ci_width_reestimate": 2.561307394063521
+  },
+  {
+   "k_off": 0.00103,
+   "T_diss_s": 1800.0,
+   "eps_diss": 1.854,
+   "blind": false,
+   "instrument": "Biacore (SPR)",
+   "id": "published_value (PMC12809509)",
+   "ci_width_reestimate": 0.5820782168923864
+  },
+  {
+   "k_off": 0.000116,
+   "T_diss_s": 120.0,
+   "eps_diss": 0.01392,
+   "blind": true,
+   "instrument": "Biacore (SPR)",
+   "id": "published_value (PMC12915131)",
+   "ci_width_reestimate": 42.387907277124086
+  },
+  {
+   "k_off": 0.00012,
+   "T_diss_s": 400.0,
+   "eps_diss": 0.048,
+   "blind": true,
+   "instrument": "Biacore (SPR)",
+   "id": "published_value (PMC12943374)",
+   "ci_width_reestimate": 14.321640422266526
+  },
+  {
+   "k_off": 4e-05,
+   "T_diss_s": 1200.0,
+   "eps_diss": 0.048,
+   "blind": true,
+   "instrument": "Biacore (SPR)",
+   "id": "published_value (PMC13057155)",
+   "ci_width_reestimate": 14.321640422266526
+  },
+  {
+   "k_off": 0.00104,
+   "T_diss_s": 300.0,
+   "eps_diss": 0.312,
+   "blind": true,
+   "instrument": "Octet (BLI)",
+   "id": "published_value (PMC13113400)",
+   "ci_width_reestimate": 2.7759531257208763
+  },
+  {
+   "k_off": 0.001734,
+   "T_diss_s": 300.0,
+   "eps_diss": 0.5202,
+   "blind": true,
+   "instrument": "Biacore (SPR)",
+   "id": "published_value (PMC13204837)",
+   "ci_width_reestimate": 1.7733659500150747
+  },
+  {
+   "k_off": 0.001311,
+   "T_diss_s": 300.0,
+   "eps_diss": 0.39330000000000004,
+   "blind": true,
+   "instrument": "Octet (BLI)",
+   "id": "published_value (PMC13208323)",
+   "ci_width_reestimate": 2.2659765483494367
+  },
+  {
+   "k_off": 0.000729,
+   "T_diss_s": 300.0,
+   "eps_diss": 0.2187,
+   "blind": true,
+   "instrument": "Biacore (SPR)",
+   "id": "published_value (PMC13238504)",
+   "ci_width_reestimate": 3.7902945033748323
+  },
+  {
+   "k_off": 0.0824,
+   "T_diss_s": 120.0,
+   "eps_diss": 9.888,
+   "blind": false,
+   "instrument": "Biacore (SPR)",
+   "id": "published_value (PMC13356551)",
+   "ci_width_reestimate": 0.13418730880473065
+  },
+  {
+   "k_off": 0.008942,
+   "T_diss_s": 300.0,
+   "eps_diss": 2.6826,
+   "blind": false,
+   "instrument": "Biacore (SPR)",
+   "id": "published_value (PMC13464810)",
+   "ci_width_reestimate": 0.4210542042971136
+  },
+  {
+   "k_off": 0.00032,
+   "T_diss_s": 600.0,
+   "eps_diss": 0.192,
+   "blind": true,
+   "instrument": "Octet (BLI)",
+   "id": "published_value (PMC13610730)",
+   "ci_width_reestimate": 4.248554614716469
+  },
+  {
+   "k_off": 0.5,
+   "T_diss_s": 30.0,
+   "eps_diss": 15.0,
+   "blind": false,
+   "instrument": "SPR",
+   "id": "published_value (PMC13613468)",
+   "ci_width_reestimate": 0.09312498085093958
+  },
+  {
+   "k_off": 0.0134,
+   "T_diss_s": 120.0,
+   "eps_diss": 1.608,
+   "blind": false,
+   "instrument": "Biacore (SPR)",
+   "id": "published_value (PMC13616326)",
+   "ci_width_reestimate": 0.6594388486103585
+  }
+ ],
+ "rows_excluded": [
+  {
+   "pmcid": "PMC13047202",
+   "reason": "原文 k_off 印作 9.60 × 10^6 与 6.93 × 10^7 s^-1，与同段 K_D≈2 nM、k_a≈10^2 M-1s-1 不自洽（应为 10^-6/10^-7 量级），窗口 115 s 明确但不采用该数值"
+  },
+  {
+   "pmcid": "PMC13466032",
+   "reason": "正文写 k_d = 5.605 ± 0.091 s^-1，表 3 表头为 k_d ×10^-3 (s^-1) 同值 5.605；两者差 1000 倍，单位存疑，不采用"
+  }
+ ],
+ "figure": "figs/fig4_lit_audit.png",
+ "csv": "05_results_original/literature_audit.csv"
+}

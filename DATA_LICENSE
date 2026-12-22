@@ -1,0 +1,18 @@
+Data licence: CC-BY-4.0
+=======================
+
+The derived benchmark (`kdd/data/benchmark.csv`), the bundled T200 example
+recording (`rawdata/Example T200 Chip 1 Channel 2.txt`) and the bundled Germinal
+BLI archive (`rawdata/germinal_bli.zip`) are distributed under the Creative
+Commons Attribution 4.0 International licence (CC-BY-4.0), inherited from the
+public sources:
+
+- Zenodo record 7998652 — "TitrationAnalysis tool", Li & Dennison (Duke
+  University), CC-BY-4.0, https://doi.org/10.5281/zenodo.7998652
+- Zenodo record 20221722 — "Raw BLI and SPR data", Stanford University et al.,
+  CC-BY-4.0, https://doi.org/10.5281/zenodo.20221722
+
+Licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The benchmark contains no human-subject data, no patient-derived sequences and
+no personal information.

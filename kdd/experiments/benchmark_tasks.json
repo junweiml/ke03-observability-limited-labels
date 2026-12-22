@@ -1,0 +1,80 @@
+{
+  "definition": {
+    "feature_set": [
+      "log_koff",
+      "log_kon",
+      "log_T",
+      "log_n",
+      "trunc",
+      "log_eps_hat",
+      "log_konT",
+      "at_bound",
+      "log_ci"
+    ],
+    "target_validity": "censored or |log(k_hat/k_true)| > log 1.2",
+    "target_error": "|log(k_hat/k_true)|",
+    "arm_R_target": "full-window reference proxy",
+    "splits": "five folds grouped by curve (Arm S); Arm R transfer held out"
+  },
+  "n": {
+    "arm_S": 2925,
+    "arm_R": 590,
+    "curves_S": 117
+  },
+  "validity": {
+    "logistic": {
+      "arm_S_cv": {
+        "auroc": 0.958030706759836,
+        "ap": 0.8991245087509916,
+        "brier": 0.06736530182817577,
+        "ece10": 0.020409816333685344
+      },
+      "arm_R_transfer": {
+        "auroc": 0.8164098282719356,
+        "ap": 0.8779484834301745,
+        "brier": 0.2253151565849563,
+        "ece10": 0.21481274524020205
+      }
+    },
+    "hgb": {
+      "arm_S_cv": {
+        "auroc": 0.955336499305862,
+        "ap": 0.8865060108407555,
+        "brier": 0.08266810252732316,
+        "ece10": 0.06678057451323116
+      },
+      "arm_R_transfer": {
+        "auroc": 0.8370728539789659,
+        "ap": 0.8942273674637389,
+        "brier": 0.23038289208647136,
+        "ece10": 0.2364965285691638
+      }
+    }
+  },
+  "error": {
+    "ridge": {
+      "arm_S_cv": {
+        "mae": 0.9551742609092103,
+        "spearman": 0.6031305107210326,
+        "r2": 0.3616664327196437
+      },
+      "arm_R_transfer": {
+        "mae": 3.0091223562446716,
+        "spearman": 0.05952954406463853,
+        "r2": -0.1681618505047502
+      }
+    },
+    "hgb": {
+      "arm_S_cv": {
+        "mae": 0.41898890106149755,
+        "spearman": 0.5970412927812919,
+        "r2": 0.5466472565627649
+      },
+      "arm_R_transfer": {
+        "mae": 2.5141375215366324,
+        "spearman": 0.4000897759960063,
+        "r2": 0.034610072410080184
+      }
+    }
+  }
+}

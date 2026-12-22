@@ -1,0 +1,189 @@
+{
+  "kernel": {
+    "form": "eps^2 exp(-2 eps)",
+    "argmax": 1.0,
+    "g_at_1": 0.1353352832366127
+  },
+  "closed_form_checks": [
+    {
+      "eps": 0.02,
+      "G_closed": 3.201662600632823e-05,
+      "G_numeric_rel": 3.212081564846812e-05,
+      "Q_numeric_rel": 2.1915314044251686e-05,
+      "W2_closed": 8.362732849812543e-09,
+      "W2_numeric_rel": 8.361147371073183e-09
+    },
+    {
+      "eps": 0.08,
+      "G_closed": 0.0018735543299254864,
+      "G_numeric_rel": 0.0018792316589915006,
+      "Q_numeric_rel": 0.001320633644542776,
+      "W2_closed": 8.06646483503149e-06,
+      "W2_numeric_rel": 8.064147213703514e-06
+    },
+    {
+      "eps": 0.2,
+      "G_closed": 0.024515167664792465,
+      "G_numeric_rel": 0.024578684574950882,
+      "Q_numeric_rel": 0.018280996444810023,
+      "W2_closed": 0.0006990405608139067,
+      "W2_numeric_rel": 0.0006989143869799056
+    },
+    {
+      "eps": 1.0,
+      "G_closed": 1.0,
+      "G_numeric_rel": 1.0,
+      "Q_numeric_rel": 1.0,
+      "W2_closed": 1.0,
+      "W2_numeric_rel": 1.0
+    },
+    {
+      "eps": 2.0,
+      "G_closed": 2.3564525836687378,
+      "G_numeric_rel": 2.351108951222493,
+      "Q_numeric_rel": 2.864060873984217,
+      "W2_closed": 12.521572475299703,
+      "W2_numeric_rel": 12.52948312907114
+    }
+  ],
+  "tables": {
+    "0.08": [
+      {
+        "frac": 1.0,
+        "eps": 0.08,
+        "var_ratio_G": 1.0,
+        "var_ratio_Q_numeric": 1.0,
+        "var_ratio_W2": 1.0,
+        "var_ratio_W2_numeric": 1.0,
+        "ci_ratio_G": 1.0,
+        "ci_ratio_W2_numeric": 1.0
+      },
+      {
+        "frac": 0.75,
+        "eps": 0.06,
+        "var_ratio_G": 1.7256031018105669,
+        "var_ratio_Q_numeric": 1.742411410692903,
+        "var_ratio_W2": 3.0982594270620853,
+        "var_ratio_W2_numeric": 3.0980787411151547,
+        "ci_ratio_G": 1.3136221305271036,
+        "ci_ratio_W2_numeric": 1.7601360007440205
+      },
+      {
+        "frac": 0.5,
+        "eps": 0.04,
+        "var_ratio_G": 3.7684285989266897,
+        "var_ratio_Q_numeric": 3.8425374667755743,
+        "var_ratio_W2": 15.375397473614095,
+        "var_ratio_W2_numeric": 15.374045793290104,
+        "ci_ratio_G": 1.9412440853552368,
+        "ci_ratio_W2_numeric": 3.9209751074560657
+      },
+      {
+        "frac": 0.25,
+        "eps": 0.02,
+        "var_ratio_G": 14.629542238110679,
+        "var_ratio_Q_numeric": 15.065191877653858,
+        "var_ratio_W2": 241.14320581256837,
+        "var_ratio_W2_numeric": 241.11963513532865,
+        "ci_ratio_G": 3.824858459879356,
+        "ci_ratio_W2_numeric": 15.528027406445696
+      },
+      {
+        "frac": 0.1,
+        "eps": 0.008,
+        "var_ratio_G": 89.80580810457063,
+        "var_ratio_Q_numeric": 93.03325946998224,
+        "var_ratio_W2": 9307.3688162209,
+        "var_ratio_W2_numeric": 9307.06527314441,
+        "ci_ratio_G": 9.476592642114076,
+        "ci_ratio_W2_numeric": 96.4731323900308
+      }
+    ],
+    "2.0": [
+      {
+        "frac": 1.0,
+        "eps": 2.0,
+        "var_ratio_G": 1.0,
+        "var_ratio_Q_numeric": 1.0,
+        "var_ratio_W2": 1.0,
+        "var_ratio_W2_numeric": 1.0,
+        "ci_ratio_G": 1.0,
+        "ci_ratio_W2_numeric": 1.0
+      },
+      {
+        "frac": 0.75,
+        "eps": 1.5,
+        "var_ratio_G": 0.9906600114491106,
+        "var_ratio_Q_numeric": 1.070771026304022,
+        "var_ratio_W2": 1.9884436719973555,
+        "var_ratio_W2_numeric": 1.9891992278150816,
+        "ci_ratio_G": 0.9953190500784714,
+        "ci_ratio_W2_numeric": 1.410389743232374
+      },
+      {
+        "frac": 0.5,
+        "eps": 1.0,
+        "var_ratio_G": 1.1782262918343689,
+        "var_ratio_Q_numeric": 1.4320304369921084,
+        "var_ratio_W2": 6.260786237649851,
+        "var_ratio_W2_numeric": 6.26474156453557,
+        "ci_ratio_G": 1.0854613267336468,
+        "ci_ratio_W2_numeric": 2.502946576444565
+      },
+      {
+        "frac": 0.25,
+        "eps": 0.5,
+        "var_ratio_G": 2.371990781707915,
+        "var_ratio_Q_numeric": 3.406418521802132,
+        "var_ratio_W2": 61.65081638296213,
+        "var_ratio_W2_numeric": 61.69852804209546,
+        "ci_ratio_G": 1.5401268719517607,
+        "ci_ratio_W2_numeric": 7.854841057723285
+      },
+      {
+        "frac": 0.1,
+        "eps": 0.2,
+        "var_ratio_G": 9.612222995533353,
+        "var_ratio_Q_numeric": 15.666875066852958,
+        "var_ratio_W2": 1791.2512058986376,
+        "var_ratio_W2_numeric": 1792.7064262065867,
+        "ci_ratio_G": 3.10035852693416,
+        "ci_ratio_W2_numeric": 42.34036403016142
+      }
+    ]
+  },
+  "t200_consistency": {
+    "eps_full": 0.07966757076,
+    "note": "observed CI-width ratios from the T200 truncation ladder (E2/E8); the T200 chain is a tail truncation (association phase intact), so the pinned-amplitude G prediction is a consistency check, not a confirmation of the pure-dissociation premise",
+    "rows": [
+      {
+        "frac": 1.0,
+        "eps": 0.07966757076,
+        "observed_ci_ratio": 1.0,
+        "predicted_ci_ratio_G": 1.0,
+        "predicted_ci_ratio_W2": 1.0
+      },
+      {
+        "frac": 0.5,
+        "eps": 0.03983378538,
+        "observed_ci_ratio": 1.5922208281053953,
+        "predicted_ci_ratio_G": 1.9414831544724291,
+        "predicted_ci_ratio_W2": 3.9213000320695333
+      },
+      {
+        "frac": 0.25,
+        "eps": 0.01991689269,
+        "observed_ci_ratio": 2.7478042659974906,
+        "predicted_ci_ratio_G": 3.825566504159088,
+        "predicted_ci_ratio_W2": 15.529939433933555
+      },
+      {
+        "frac": 0.1,
+        "eps": 0.007966757076000001,
+        "observed_ci_ratio": 8.569636135508157,
+        "predicted_ci_ratio_G": 9.478700402767627,
+        "predicted_ci_ratio_W2": 96.47848507400995
+      }
+    ]
+  }
+}

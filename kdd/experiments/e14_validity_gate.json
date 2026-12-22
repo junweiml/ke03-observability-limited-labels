@@ -1,0 +1,57 @@
+{
+  "summary_gate": {
+    "target": "invalid at tau=20% (censored or |log error| > log 1.2)",
+    "base_rate_S": 0.23863247863247863,
+    "base_rate_R": 0.5474576271186441,
+    "n_S": 2925,
+    "n_R": 590,
+    "gate_full": {
+      "cv_auc_S": 0.9575861753962505,
+      "transfer_auc_R": 0.814902424600828,
+      "features": [
+        "log_koff",
+        "log_kon",
+        "log_T",
+        "log_n",
+        "trunc",
+        "log_eps_hat",
+        "log_konT",
+        "at_bound",
+        "log_ci"
+      ]
+    },
+    "gate_cheap_no_ci": {
+      "cv_auc_S": 0.8632117165858447,
+      "transfer_auc_R": 0.8788395310815041,
+      "features": [
+        "log_koff",
+        "log_kon",
+        "log_T",
+        "log_n",
+        "trunc",
+        "log_eps_hat",
+        "log_konT",
+        "at_bound"
+      ]
+    },
+    "analytic_ci_rule": {
+      "auc_S": 0.9591642295711784,
+      "auc_R": 0.8191579411184935
+    }
+  },
+  "trace_gate": {
+    "epochs": 20,
+    "seeds": [
+      0,
+      1
+    ],
+    "split": "by replicate (160 train / 40 test)",
+    "n_train": 1600,
+    "n_test": 400,
+    "auc_test": 0.9087786835748792,
+    "auc_test_per_seed": [
+      0.9037338969404187,
+      0.9138234702093397
+    ]
+  }
+}
