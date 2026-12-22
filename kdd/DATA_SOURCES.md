@@ -148,7 +148,7 @@ J 需要的是**新的抗体–抗原体系**的完整传感图 + 长解离窗�
    `data/external/seq486.csv`；486 行中 364 行有 `kdis`，用于 Task S。
 
 新增脚本：`experiments/sequence_tasks.py`、`experiments/external_bli.py`、
-`experiments/verify_external_tasks.py`。当前外部任务合计 **23/23** 断言通过。
+`experiments/verify_external_tasks.py`。当前外部任务合计 **29/29** 断言通过。
 注意：486 的上游记录为 CC BY-NC 4.0（见 `data/external/README.md`）；
 核心 3,515 条 benchmark 仍为 CC-BY-4.0。
 
@@ -156,4 +156,4 @@ J 需要的是**新的抗体–抗原体系**的完整传感图 + 长解离窗�
 由 `experiments/build_external_spr.py` 生成
 `data/external/external_spr.csv`（1,356 条曲线、6,780 条记录）；
 `experiments/external_spr_tasks.py` 跑共同特征 transfer gate。
-当前外部任务合计 **23/23** 断言，曲线覆盖 **5/5**。
+当前外部任务合计 **29/29** 断言，曲线覆盖 **5/5**。

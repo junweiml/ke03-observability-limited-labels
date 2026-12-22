@@ -24,7 +24,15 @@ antigens" (Institute for Protein Innovation).
   reuse. This artifact uses it for non-commercial research and cites the
   record.
 
-## 2. Dryad Mtb mAb BLI kinetics
+## 2. UniProt target sequences
+
+Source: UniProt REST (accessed 2026-12-22), CC BY 4.0. `target_sequences.csv`
+holds the 11 human target antigen sequences used only by the Task S
+target-sequence variant. `source` states the exact FASTA URL. Target identity
+is still unseen in the grouped split; only amino-acid composition and length
+are given to the model.
+
+## 3. Dryad Mtb mAb BLI kinetics
 
 Source: Dryad <https://doi.org/10.5061/dryad.dv41ns200>, from
 Ishida et al., *Communications Biology* 4:1181 (2021),
@@ -45,7 +53,7 @@ Ishida et al., *Communications Biology* 4:1181 (2021),
 - Association starts at 480 s for the L1AM04/T1AM09 exports and at 540 s for
   CS-35. The full dissociation windows are 59.83 s, 119.84 s and 199.81 s.
 
-## 3. Reproduce
+## 4. Reproduce
 
 From `kdd/experiments/`:
 
@@ -54,15 +62,15 @@ python build_external_spr.py       # rebuild external_spr.csv from e23 JSON
 python sequence_tasks.py
 python external_bli.py
 python external_spr_tasks.py
-python verify_external_tasks.py    # expected: 23/23 passed
+python verify_external_tasks.py    # expected: 29/29 passed
 ```
 
-Task S uses `data/splits/seq486_random_5fold.csv` (seen target) and
-`data/splits/seq486_antigen_5fold.csv` (new target). The external BLI audit
-uses the 8 L1AM04/T1AM09 curves; CS-35 is retained in the raw/curve tables but
-is not part of the audit.
+Task S uses `data/splits/seq486_random_5fold.csv` (seen target),
+`data/splits/seq486_antigen_5fold.csv` (new target), and the target-sequence
+variant of the latter. The external BLI audit uses the 8 L1AM04/T1AM09
+curves; CS-35 is retained in the raw/curve tables but is not part of the audit.
 
-## 4. External SPR arm
+## 5. External SPR arm
 
 `external_spr.csv` contains 6,780 records from 1,356 usable curves in the two
 Germinal SPR packages (PDL1_FAB and IL3; source Zenodo 20221722, CC-BY-4.0).

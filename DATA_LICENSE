@@ -28,6 +28,10 @@ External additions (2026-12-22)
   non-commercial research, with attribution.
 - `kdd/data/external/external_spr.csv`: derived from Zenodo record 20221722
   (CC-BY-4.0), with 1,356 usable curves and 6,780 records.
+- `kdd/data/external/target_sequences.csv`: the 11 human target antigen
+  sequences used for the Task S target-sequence variant, retrieved from
+  UniProt (https://www.uniprot.org/, accessed 2026-12-22) under the UniProt
+  data licence (CC BY 4.0). The FASTA download URLs are recorded in the file.
 
 The benchmark contains no human-subject data, no patient-derived sequences and
 no personal information.

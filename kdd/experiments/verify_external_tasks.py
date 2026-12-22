@@ -11,6 +11,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 SEQ = json.load(open(os.path.join(HERE, "sequence_tasks.json"), encoding="utf-8"))
 BLI = json.load(open(os.path.join(HERE, "external_bli.json"), encoding="utf-8"))
 SPR = json.load(open(os.path.join(HERE, "external_spr_tasks.json"), encoding="utf-8"))
+VTRACE = json.load(open(os.path.join(HERE, "task_v_trace.json"), encoding="utf-8"))
 
 CHECKS = [
     ("sequence n", SEQ["definition"]["n"], 364),
@@ -23,6 +24,10 @@ CHECKS = [
     ("seen-target HGB R2", SEQ["seen_target"]["hgb"]["r2"], 0.447),
     ("new-target ridge Spearman", SEQ["new_target"]["ridge"]["spearman"], -0.148),
     ("new-target HGB Spearman", SEQ["new_target"]["hgb"]["spearman"], -0.199),
+    ("new-target-seq ridge MAE", SEQ["new_target_sequence"]["ridge"]["mae"], 0.861),
+    ("new-target-seq ridge Spearman",
+     SEQ["new_target_sequence"]["ridge"]["spearman"], 0.305),
+    ("new-target-seq ridge R2", SEQ["new_target_sequence"]["ridge"]["r2"], -0.402),
     ("external BLI curves", BLI["n_curves"], 8),
     ("external BLI antibodies", BLI["n_antibodies"], 2),
     ("external SPR records", SPR["external"]["logistic"]["n"], 6780),
@@ -32,6 +37,9 @@ CHECKS = [
     ("SPR in-domain HGB AUROC", SPR["in_domain"]["hgb"]["auroc"], 0.891),
     ("SPR external logistic AUROC", SPR["external"]["logistic"]["auroc"], 0.899),
     ("SPR external HGB AUROC", SPR["external"]["hgb"]["auroc"], 0.868),
+    ("Task V-trace records", VTRACE["definition"]["n"], 584),
+    ("Task V-trace AUROC", VTRACE["trace_only_auroc"], 0.822),
+    ("Task V-trace summary gate", VTRACE["summary_gate_auroc"], 0.822),
 ]
 
 

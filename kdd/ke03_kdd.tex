@@ -180,16 +180,18 @@ claim about a stated convenience sample of real recordings.
   unified per-record window annotation; the window label, the truncation ladder,
   the semi-synthetic arm and the gates are created here.
   \item \textbf{C2 (tasks and splits).} Three window tasks---label-validity
-  classification, label-error regression, and budgeted ranking---with grouped
+  classification (summary and raw-trace input modes), label-error regression,
+  and budgeted ranking---with grouped
   curve splits, system-level splits, and a rule that no truncation level or
   noise replicate of a curve crosses a split, plus a sequence-to-$k_{\mathrm{dis}}$
-  task with seen-target and new-target splits (\S\ref{sec:tasks}).
+  task with seen-target, new-target and target-sequence variants
+  (\S\ref{sec:tasks}).
   \item \textbf{C3 (baselines).} Starter baselines for the tasks: a logistic
   validity gate and gradient boosting, a ridge/gradient-boosting error
   regressor, and a reported-$k_{\mathrm{off}}$ ranking rule, including their
   transfer behaviour on the real-curve arm, plus ridge and gradient-boosting
   sequence baselines, a common-feature external transfer gate and a learned
-  ranking recalibration (\S\ref{sec:gate},
+  ranking recalibration (ridge, HGB, Huber) (\S\ref{sec:gate},
   \S\ref{sec:ranking}, \S\ref{sec:tasks}).
   \item \textbf{C4 (artifact and audit).} Raw sensorgrams, per-record window
   labels, data card, unified curve arrays, splits, baseline code, external data and a one-command verifier; the
@@ -424,7 +426,8 @@ published constants.
 \label{sec:tasks}
 The release defines three tasks. \textbf{Task V (label validity)} predicts
 whether a label is invalid at a 20\% precision target (censored, or
-$|\log(\hat k/k)|>\log 1.2$) from the nine fit summaries; we report AUROC, ECE and
+$|\log(\hat k/k)|>\log 1.2$) from the nine fit summaries or, in its
+raw-trace input variant, from the trace alone; we report AUROC, ECE and
 Brier score. \textbf{Task E (label error)} predicts
 $|\log(\hat k/k)|$ from the same summaries; we report MAE and Spearman
 correlation. \textbf{Task R (budgeted ranking)} selects the slowest 20\% of
@@ -432,6 +435,8 @@ curves at a fixed retained window and compares the selection with the
 full-window ordering; we report recall and overlap. The first two supervised
 tasks use Arm~S; Arm~R is a held-out transfer arm whose target is the
 full-window reference proxy, not a generating value.
+The trace-only Task~V variant (\texttt{task\_v\_trace.json}) reaches AUROC
+0.822 on 584 real records, matching the summary gate.
 
 All supervised splits group by physical curve: the five truncation levels and
 five noise replicates of a curve never appear in two folds. We also release a
@@ -453,7 +458,9 @@ Task~S predicts $\log_{10} k_{\mathrm{dis}}$ from CDRH3 composition and length,
 LC germline and, in the seen-target regime, the target antigen. A ridge baseline
 reaches Spearman 0.805 and $R^2=0.578$ under 5-fold cross-validation by
 antibody (gradient boosting 0.735/0.447); with the target unseen the same
-baseline falls to $-0.15$ (Appendix~\ref{app:external}). The external BLI arm
+baseline falls to $-0.15$; if the target sequence is supplied, a scaled ridge
+variant reaches $+0.31$ Spearman on the same unseen-target split, although its
+absolute calibration remains poor (Appendix~\ref{app:external}). The external BLI arm
 reproduces a window error under 1:1 refits, although its source study
 fitted a 2:1 model.
 
@@ -730,9 +737,9 @@ are the flagged ones, whereas re-measuring the 33\% flagged candidates restores
 10\% window the Arm~R overlap is 0.00--0.50 in each of the six systems and the
 Arm~S recall 0.40--1.00; at the 50\% window the per-system overlap is
 0.50--1.00 (\texttt{e17\_ci\_ranking.json}).
-A ridge recalibration trained on Arm~S's 10\% labels raises the Arm~R
-slowest-20\% overlap from 0.18 to 0.41 (gradient boosting 0.14), but not to the
-full-window 1.0; this is the Task~R learned baseline.
+A robust Huber recalibration trained on Arm~S's 10\% labels raises the Arm~R
+slowest-20\% overlap from 0.18 to 0.55 (ridge 0.41, gradient boosting 0.14),
+but not to the full-window 1.0; this is the Task~R learned baseline.
 
 \subsection{How the data were generated}
 \label{sec:gen}
@@ -1528,7 +1535,11 @@ the seen-target split (5-fold by antibody), ridge reaches MAE 0.422, Spearman
 the target is unseen (5-fold grouped by antigen, no target input), both
 baselines collapse: ridge Spearman $-0.15$, gradient boosting $-0.20$. The
 seen-target result answers whether a new antibody against a known target is
-sequence-predictable; the new-target result is the honest stress test.
+sequence-predictable; the new-target result is the honest stress test. If the
+target's UniProt sequence is provided as amino-acid composition and length,
+target identity remains unseen but a scaled ridge reaches Spearman $0.31$,
+MAE $0.861$ and $R^2=-0.402$: sequence helps ranking but not absolute
+calibration.
 
 \paragraph{External BLI.}
 For each human mAb the four concentration curves are fitted jointly with the
@@ -1557,7 +1568,7 @@ into the 3,515-record benchmark.
 Leave-one-system-out on the six Arm~S systems gives validity AUROC 0.956
 (logistic) and 0.948 (gradient boosting), and error MAE 1.103 and 0.468. For
 Task~R, a ridge recalibration trained on Arm~S 10\% labels raises the Arm~R
-slowest-20\% overlap from 0.182 to 0.409 (gradient boosting 0.136), still well
+slowest-20\% overlap from 0.182 to 0.545 (ridge 0.409, gradient boosting 0.136), still well
 below the full-window 1.0. The 118 benchmark curves are also released as
 \texttt{curves.npz} (125 cycles, 391,713 points) with a loader; the T200 curve
 has eight cycles and the Germinal traces one each.
@@ -1565,18 +1576,18 @@ has eight cycles and the Germinal traces one each.
 \begin{sloppypar}
 \paragraph{Availability and terms.}
 \path{data/external/seq486.csv} and \path{data/external/seq486_source.csv}
-hold the cleaned and source sequence tables; \path{data/external/mtb_bli_*}
+hold the cleaned and source sequence tables; \path{data/external/target_sequences.csv}
+holds the 11 UniProt target sequences; \path{data/external/mtb_bli_*}
 hold the Dryad raw table, long curves, the 1:1 ladder and the original readme.
 \path{data/external/external_spr.csv} holds the 1,356-curve external SPR
 table; \path{data/curves.npz} and \path{data/load_curves.py} hold the
 unified raw-curve arrays.
-The Dryad readme states no license restrictions; the 486-antibody study is
-recorded upstream under CC BY-NC 4.0 and is used here for non-commercial
-research. The core benchmark remains CC-BY-4.0. Reproduce with
+Dryad: no restrictions; 486-antibody study: CC BY-NC 4.0; core benchmark:
+CC-BY-4.0. Reproduce with
 \texttt{sequence\_tasks.py}, \texttt{external\_bli.py},
 \texttt{build\_external\_spr.py}, \texttt{external\_spr\_tasks.py} and
 \path{verify_external_tasks.py} from \path{kdd/experiments/}
-(23/23 assertions), plus \path{verify_curves.py} (5/5).
+(29/29 assertions).
 \end{sloppypar}
 
 \end{document}

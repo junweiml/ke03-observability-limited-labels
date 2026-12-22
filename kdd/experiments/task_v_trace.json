@@ -1,0 +1,24 @@
+{
+  "analytic_ci_rule_auroc": 0.8270913131886319,
+  "ci95_cluster": [
+    0.7718346300811102,
+    0.8675395925347948
+  ],
+  "definition": {
+    "input": "raw single-cycle dissociation trace (peak-normalised, 50 time bins)",
+    "model": "1D CNN on single-cycle trace (2 x 50), peak-normalised, no fitted input",
+    "n": 584,
+    "n_records": 590,
+    "target": "invalid at tau=20% (censored or |log error| > log 1.2)"
+  },
+  "per_frac": {
+    "0.10": 0.9003300330033003,
+    "0.25": 0.8571428571428571,
+    "0.50": 0.6371428571428571,
+    "0.75": 0.6195402298850575,
+    "1.00": 0.7434119278779473
+  },
+  "source": "e20_trace_real.json",
+  "summary_gate_auroc": 0.8218896297347141,
+  "trace_only_auroc": 0.8216768335934175
+}

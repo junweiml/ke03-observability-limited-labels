@@ -20,13 +20,13 @@ cd kdd
 python verify_numbers.py        # expected: 254/254 passed
 python check_submission.py      # expected: 9/10 (author block is a placeholder)
 cd experiments
-python benchmark_tasks.py       # D&B starter baselines (validity + error)
-python verify_benchmark_tasks.py  # expected: 15/15 passed
+python benchmark_tasks.py       # D&B starter baselines (validity, error, ranking)
+python verify_benchmark_tasks.py  # expected: 17/17 passed
 python sequence_tasks.py        # Task S: 486-antibody sequence set
 python external_bli.py          # external Dryad BLI window audit
 python build_external_spr.py    # rebuild the 1,356-curve external SPR arm
 python external_spr_tasks.py    # common-feature transfer gate
-python verify_external_tasks.py # expected: 23/23 passed
+python verify_external_tasks.py # expected: 29/29 passed
 python verify_curves.py         # expected: 5/5 passed
 ```
 
@@ -56,7 +56,7 @@ KE03_DNB_2027_draft.pdf   compiled paper (14 pages: 8 content + refs + 5 appendi
   data/benchmark.csv               released benchmark (3515 records, 23 fields)
   data/benchmark.json              same records with metadata (n, truncs, reps, seed)
   data/splits/                     curve-grouped 5-fold and system-LOSO split files
-  data/external/                   external SPR table + 486 sequence set + Dryad BLI
+  data/external/                   external SPR, 486 sequence set, UniProt target sequences + Dryad BLI
   data/curves.npz                 118 real curves as concatenated arrays
   data/load_curves.py             loader for curves.npz
   experiments/                     controlled grid, estimator sweep, controls, ChEMBL census

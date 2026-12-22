@@ -27,6 +27,8 @@ CHECKS = [
     ("ranking rule overlap", ("ranking", "rule_overlap"), 0.182, 2e-3),
     ("ranking ridge overlap", ("ranking", "ridge", "overlap"), 0.409, 2e-3),
     ("ranking hgb overlap", ("ranking", "hgb", "overlap"), 0.136, 2e-3),
+    ("ranking huber overlap", ("ranking", "huber", "overlap"), 0.545, 2e-3),
+    ("ranking huber Spearman", ("ranking", "huber", "spearman"), 0.582, 2e-3),
 ]
 
 

@@ -38,7 +38,7 @@ from sklearn.ensemble import (
     HistGradientBoostingClassifier,
     HistGradientBoostingRegressor,
 )
-from sklearn.linear_model import LogisticRegression, Ridge
+from sklearn.linear_model import HuberRegressor, LogisticRegression, Ridge
 from sklearn.metrics import (
     average_precision_score,
     brier_score_loss,
@@ -115,6 +115,10 @@ def make_reg(name):
         return make_pipeline(StandardScaler(), Ridge(alpha=1.0))
     if name == "hgb":
         return HistGradientBoostingRegressor(max_iter=200, random_state=0)
+    if name == "huber":
+        return make_pipeline(
+            StandardScaler(), HuberRegressor(epsilon=1.1, alpha=0.001, max_iter=5000)
+        )
     raise ValueError(name)
 
 
@@ -254,8 +258,9 @@ def main():
         "rule_overlap": float(rule),
         "ridge": {},
         "hgb": {},
+        "huber": {},
     }
-    for name in ("ridge", "hgb"):
+    for name in ("ridge", "hgb", "huber"):
         m = make_reg(name).fit(features(s10), np.log10(s10.k_off_true))
         pred = m.predict(features(r10))
         out["ranking"][name] = {
@@ -268,10 +273,11 @@ def main():
             ),
             "spearman": float(spearmanr(r10.k_off_ref, pred).statistic),
         }
-    print("[tasks] ranking  n %d  rule %.3f  ridge %.3f  hgb %.3f"
+    print("[tasks] ranking  n %d  rule %.3f  ridge %.3f  hgb %.3f  huber %.3f"
           % (n_curves, out["ranking"]["rule_overlap"],
              out["ranking"]["ridge"]["overlap"],
-             out["ranking"]["hgb"]["overlap"]))
+             out["ranking"]["hgb"]["overlap"],
+             out["ranking"]["huber"]["overlap"]))
 
     path = args.out if os.path.isabs(args.out) else os.path.join(os.path.dirname(__file__), args.out)
     with open(path, "w", encoding="utf-8") as fh:
