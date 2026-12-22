@@ -194,7 +194,7 @@ claim about a stated convenience sample of real recordings.
   \item \textbf{C4 (artifact and audit).} Raw sensorgrams, per-record window
   labels, data card, unified curve arrays, splits, baseline code, external data and a one-command verifier; the
   build is checked by nine deterministic gates, 254 numeric assertions, and a
-  separate benchmark-task and external-task verifier.
+  separate benchmark-task, external-task and curve-coverage verifier.
 \end{itemize}
 
 \paragraph{Availability.}
@@ -1576,7 +1576,7 @@ research. The core benchmark remains CC-BY-4.0. Reproduce with
 \texttt{sequence\_tasks.py}, \texttt{external\_bli.py},
 \texttt{build\_external\_spr.py}, \texttt{external\_spr\_tasks.py} and
 \path{verify_external_tasks.py} from \path{kdd/experiments/}
-(23/23 assertions).
+(23/23 assertions), plus \path{verify_curves.py} (5/5).
 \end{sloppypar}
 
 \end{document}
