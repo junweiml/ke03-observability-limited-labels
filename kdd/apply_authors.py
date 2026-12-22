@@ -54,7 +54,7 @@ def main():
                                                   "ke03_kdd.tex"))
     args = ap.parse_args()
 
-    with open(args.authors_json, encoding="utf-8") as f:
+    with open(args.authors_json, encoding="utf-8-sig") as f:
         data = json.load(f)
     authors = data.get("authors", data) if isinstance(data, dict) else data
     if not isinstance(authors, list) or not authors:
@@ -115,7 +115,7 @@ def main():
         print("[authors] WARNING: no institution matches the compliance regex "
               "(University|Institute|College|Laborator|Ltd|Inc|GmbH); "
               "check_submission.py will still fail.")
-print("[authors] next: recompile ke03_kdd.tex, copy to KE03_DNB_2027_draft.pdf, "
+    print("[authors] next: recompile ke03_kdd.tex, copy to KE03_DNB_2027_draft.pdf, "
           "then run check_submission.py")
 
 
