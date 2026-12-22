@@ -8,3 +8,12 @@ same fold; no curve is shared across folds.
 out fold. Use this for cross-system transfer rather than random record splits.
 
 The Arm R arm is a held-out transfer set, not part of the supervised folds.
+
+`seq486_random_5fold.csv`: Task S seen-target split. Five folds over the 364
+antibodies with numeric k_dis; the target antigen is an input.
+
+`seq486_antigen_5fold.csv`: Task S new-target split. Five folds grouped by
+antigen; the target antigen is not an input.
+
+`seq486_antigen_loso.csv`: an additional leave-one-antigen-out split for
+stress testing.

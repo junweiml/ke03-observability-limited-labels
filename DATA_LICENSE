@@ -1,5 +1,5 @@
-Data licence: CC-BY-4.0
-=======================
+Data licence: CC-BY-4.0, with external exceptions
+==================================================
 
 The derived benchmark (`kdd/data/benchmark.csv`), the bundled T200 example
 recording (`rawdata/Example T200 Chip 1 Channel 2.txt`) and the bundled Germinal
@@ -13,6 +13,19 @@ public sources:
   CC-BY-4.0, https://doi.org/10.5281/zenodo.20221722
 
 Licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+External additions (2026-12-22)
+-------------------------------
+
+- `kdd/data/external/mtb_bli_*`: Dryad doi:10.5061/dryad.dv41ns200, from
+  Ishida et al. (2021), Communications Biology 4:1181. The Dryad readme
+  states "Licenses/restrictions placed on the data: None". The 1:1 re-fit
+  ladder is a derived analysis, not the authors' published 2:1 fit.
+- `kdd/data/external/seq486*`: Zenodo record 15707494, from the study
+  "High-throughput machine learning-aided antibody discovery for cell surface
+  antigens". The FLAb dataset index records this study under CC BY-NC 4.0;
+  verify the Zenodo record before commercial reuse. It is used here for
+  non-commercial research, with attribution.
 
 The benchmark contains no human-subject data, no patient-derived sequences and
 no personal information.

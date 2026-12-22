@@ -77,8 +77,10 @@ width, censoring, truncation fraction, and the window number
 $\eps = k_{\mathrm{off}} T_{\mathrm{diss}}$. At the full recorded window, 59.0\%
 of the 703 full-window records already have $\eps<1$; a balanced five-level
 truncation ladder raises this to 71.5\% of all records. We define three
-tasks---label-validity classification, label-error regression, and budgeted
-ranking---and release grouped curve splits and system-level splits. Baselines
+window tasks---label-validity classification, label-error regression, and
+budgeted ranking---and release grouped curve splits and system-level splits.
+We also add a sequence-to-$k_{\mathrm{dis}}$ task on 364 antibodies and an
+8-curve external BLI arm. Baselines
 include a logistic validity gate (AUROC 0.96 cross-validated; 0.82 on real
 traces; 0.71 zero-shot on new systems), gradient boosting, and a
 reported-$k_{\mathrm{off}}$ ranking rule (recall 0.773 at a 10\% window). The
@@ -173,29 +175,32 @@ claim about a stated convenience sample of real recordings.
   seven antibody-derived systems on two instruments, in a semi-synthetic arm
   with known ground truth and a real-curve arm, together with the construction
   gates that caught three silent defects in our own build
-  (\S\ref{sec:data}). The public packages supply raw sensorgrams but not a
+  (\S\ref{sec:data}), plus 486 antibody records with 364 SPR $k_{\mathrm{dis}}$
+  labels and 8 external BLI curves. The public packages supply raw sensorgrams but not a
   unified per-record window annotation; the window label, the truncation ladder,
   the semi-synthetic arm and the gates are created here.
-  \item \textbf{C2 (tasks and splits).} Three benchmark tasks---label-validity
+  \item \textbf{C2 (tasks and splits).} Three window tasks---label-validity
   classification, label-error regression, and budgeted ranking---with grouped
   curve splits, system-level splits, and a rule that no truncation level or
-  noise replicate of a curve crosses a split (\S\ref{sec:tasks}).
+  noise replicate of a curve crosses a split, plus a sequence-to-$k_{\mathrm{dis}}$
+  task with seen-target and new-target splits (\S\ref{sec:tasks}).
   \item \textbf{C3 (baselines).} Starter baselines for the tasks: a logistic
   validity gate and gradient boosting, a ridge/gradient-boosting error
   regressor, and a reported-$k_{\mathrm{off}}$ ranking rule, including their
-  transfer behaviour on the real-curve arm (\S\ref{sec:gate},
+  transfer behaviour on the real-curve arm, plus ridge and gradient-boosting
+  sequence baselines (\S\ref{sec:gate},
   \S\ref{sec:ranking}, \S\ref{sec:tasks}).
   \item \textbf{C4 (artifact and audit).} Raw sensorgrams, per-record window
-  labels, data card, splits, baseline code, and a one-command verifier; the
+  labels, data card, splits, baseline code, external data and a one-command verifier; the
   build is checked by nine deterministic gates, 254 numeric assertions, and a
-  separate benchmark-task verifier.
+  separate benchmark-task and external-task verifier.
 \end{itemize}
 
 \paragraph{Availability.}
 Code and data are at
 \url{https://github.com/junweiml/ke03-observability-limited-labels};
 code is MIT-licensed and the derived benchmark and bundled recordings are
-CC-BY-4.0. The same structure---labels that are fitted parameters rather than
+CC-BY-4.0; the external additions retain their upstream terms. The same structure---labels that are fitted parameters rather than
 direct observations---arises beyond binding kinetics.
 
 
@@ -439,6 +444,17 @@ falls to 0.06 / 0.40. On Task~R, the reported $k_{\mathrm{off}}$ gives recall
 0.773 at the 10\% window. These are diagnostic baselines, not a leaderboard:
 the benchmark asks when a fitted label is trustworthy, not how to re-fit the
 same curve better.
+
+\paragraph{Sequence and external transfer.}
+The release also includes 486 antibodies with CDRH3, LC germline, target and
+SPR $k_{\mathrm{dis}}$ (364 labelled) and an independent 8-curve BLI arm.
+Task~S predicts $\log_{10} k_{\mathrm{dis}}$ from CDRH3 composition and length,
+LC germline and, in the seen-target regime, the target antigen. A ridge baseline
+reaches Spearman 0.805 and $R^2=0.578$ under 5-fold cross-validation by
+antibody (gradient boosting 0.735/0.447); with the target unseen the same
+baseline falls to $-0.15$ (Appendix~\ref{app:external}). The external BLI arm
+reproduces a window error under 1:1 refits, although its source study
+fitted a 2:1 model.
 
 
 % ---------------------------------------------------------------------
@@ -1457,6 +1473,9 @@ python e30_gate_deployment.py
 python e31_downstream_selection.py
 python e32_full_window_audit.py
 python benchmark_tasks.py
+python sequence_tasks.py
+python external_bli.py
+python verify_external_tasks.py
 \end{verbatim}
 }
 
@@ -1476,5 +1495,52 @@ external checks E23--E24 need the public SPR and Octet example packages under
 \texttt{rawdata/}; E25--E32 need only the released benchmark. Each experiment
 writes a CSV or JSON output; the verifier recomputes each headline statistic
 from those files and compares it with its expected value.
+
+\section{External Data and Sequence Transfer}
+\label{app:external}
+
+\paragraph{Sources and scope.}
+The D\&B release adds two external resources that are kept outside the
+3,515-record window benchmark. The first is the Dryad BLI kinetics package of
+Ishida et al.\ \cite{ishida2021mtb,ishida2021dryad}, containing four
+concentrations of L1AM04 and T1AM09 (eight human-antibody curves) plus a CS-35
+control. The source paper fitted a global 2:1 model; our external audit
+re-fits 1:1 curves, so it is a model-mismatch stress test rather than a
+replication of the published parameters. The second is the 486-antibody
+cell-surface-antigen set of Kothiwal et al.\ \cite{kothiwal2026seq486,ipi2025seq486},
+with CDRH3, HC/LC germline, target and SPR kinetics for 364 antibodies (11
+targets).
+
+\paragraph{Task S.}
+Task S predicts $\log_{10} k_{\mathrm{dis}}$ from CDRH3 amino-acid composition
+and length, LC germline and, in the seen-target regime, target identity. In
+the seen-target split (5-fold by antibody), ridge reaches MAE 0.422, Spearman
+0.805 and $R^2$ 0.578; gradient boosting reaches 0.475, 0.735 and 0.447. When
+the target is unseen (5-fold grouped by antigen, no target input), both
+baselines collapse: ridge Spearman $-0.15$, gradient boosting $-0.20$. The
+seen-target result answers whether a new antibody against a known target is
+sequence-predictable; the new-target result is the honest stress test.
+
+\paragraph{External BLI.}
+For each human mAb the four concentration curves are fitted jointly with the
+same 1:1 model, using the full-window fit as reference. The reference
+$k_{\mathrm{off}}$ is 0.0217~s$^{-1}$ for L1AM04 and 0.0075~s$^{-1}$ for
+T1AM09; the published 2:1 values are 0.019 and 0.0069~s$^{-1}$. Refitting after
+truncation gives log errors of 0.097 and 0.164 at 10\% window, and 0.149 and
+0.251 at 25\%. The effect is smaller than in Arm~S---the source data are not a
+controlled window experiment---but the sign is consistent. The 364-label
+sequence task is likewise not window-annotated: it tests whether the fitted
+label is sequence-determined, not whether a short window is detectable.
+
+\paragraph{Availability and terms.}
+\texttt{data/external/seq486.csv} and \texttt{data/external/seq486\_source.csv}
+hold the cleaned and source sequence tables; \texttt{data/external/mtb\_bli\_*}
+hold the Dryad raw table, long curves, the 1:1 ladder and the original readme.
+The Dryad readme states no license restrictions; the 486-antibody study is
+recorded upstream under CC BY-NC 4.0 and is used here for non-commercial
+research. The core benchmark remains CC-BY-4.0. Reproduce with
+\texttt{sequence\_tasks.py}, \texttt{external\_bli.py} and
+\texttt{verify\_external\_tasks.py} from \texttt{kdd/experiments/}
+(16/16 assertions).
 
 \end{document}

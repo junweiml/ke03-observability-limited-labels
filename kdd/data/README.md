@@ -41,5 +41,19 @@ python benchmark_tasks.py
 python verify_benchmark_tasks.py
 ```
 
-The code, benchmark, and raw data are released under MIT (code) and
-CC-BY-4.0 (derived data and bundled recordings).
+The code and core benchmark are released under MIT (code) and CC-BY-4.0
+(derived benchmark and bundled recordings); external additions follow their
+upstream terms (see below).
+
+## External additions (D&B)
+
+- `external/seq486.csv`: 486 antibodies (CDRH3, LC germline, target); 364 have
+  an SPR k_dis label. Used by `experiments/sequence_tasks.py`.
+- `external/mtb_bli_curves.csv`: 8 raw BLI curves from two human anti-AM mAbs
+  (plus 4 CS-35 control curves), used by `experiments/external_bli.py`.
+- `external/mtb_bli_ladder.csv`: 1:1 re-fit window ladder for the two human
+  mAbs.
+
+These external files are **not** merged into `benchmark.csv`; the 3,515-record
+window benchmark and its 59.0/71.5 numbers are unchanged. See
+`external/README.md` for the source citations and licence notes.

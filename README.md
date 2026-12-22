@@ -22,6 +22,9 @@ python check_submission.py      # expected: 9/10 (author block is a placeholder)
 cd experiments
 python benchmark_tasks.py       # D&B starter baselines (validity + error)
 python verify_benchmark_tasks.py  # expected: 8/8 passed
+python sequence_tasks.py        # Task S: 486-antibody sequence set
+python external_bli.py          # external Dryad BLI window audit
+python verify_external_tasks.py # expected: 16/16 passed
 ```
 
 On Windows, `kdd\run_all.cmd` runs both; `python reproduce_all.py` runs both on any platform and parses the results.
@@ -42,7 +45,7 @@ Expected: point-count ratio `1.6654` vs `sqrt(8206/2987) = 1.6575` (deviation
 
 ```
 kdd/
-  KE03_DNB_2027_draft.pdf   compiled paper (13 pages: 8 content + refs + 3.7 appendix)
+KE03_DNB_2027_draft.pdf   compiled paper (14 pages: 8 content + refs + 5 appendix pages)
   ke03_kdd.tex                     ACM sigconf source
   references.bib                   bibliography
   verify_numbers.py                recomputes 254 headline numbers, PASS/FAIL per claim
@@ -50,8 +53,11 @@ kdd/
   data/benchmark.csv               released benchmark (3515 records, 23 fields)
   data/benchmark.json              same records with metadata (n, truncs, reps, seed)
   data/splits/                     curve-grouped 5-fold and system-LOSO split files
+  data/external/                   486-antibody sequence set + Dryad BLI kinetics
   experiments/                     controlled grid, estimator sweep, controls, ChEMBL census
   experiments/benchmark_tasks.py   D&B starter baselines + task JSON
+  experiments/sequence_tasks.py    Task S: sequence-to-k_dis baselines
+  experiments/external_bli.py      external BLI 1:1 window audit
   figures/                         plotting scripts and PDFs for Figures 1-4
 04_lib/                           ke03_lib + newdata/multisys, the from-scratch rebuild, the gate and its self-test (see 04_lib/README.md)
 rawdata/                           T200 example (1.0 MB) + germinal_bli.zip (10.8 MB) + new_spr/ README
@@ -90,6 +96,8 @@ rawdata/                           T200 example (1.0 MB) + germinal_bli.zip (10.
 | Appendix E downstream selection (E31) | `cd experiments && python e31_downstream_selection.py` | ~3 s |
 | §3.3 weighting audit (E32) | `cd experiments && python e32_full_window_audit.py` | seconds |
 | D&B task baselines (§3.6) | `cd experiments && python benchmark_tasks.py` | seconds |
+| Task S sequence baselines (Appendix G) | `cd experiments && python sequence_tasks.py` | seconds |
+| External BLI audit (Appendix G) | `cd experiments && python external_bli.py` | seconds |
 | Simulator vs real benchmark | `cd experiments && python e9_vs_real.py` | seconds |
 | Point-count control, misfit stats | `cd experiments && python e2_controls.py --which both` | ~40 s |
 | Figures 1-4 | `cd figures && python fig1_eps_distribution.py` (and `fig2_floor.py`, `fig3_protocol.py`, `fig4_audit.py`) | seconds each |
@@ -120,6 +128,9 @@ comparisons are legitimate.
 - Code: MIT (see `LICENSE`).
 - Derived benchmark and bundled T200 recording: CC-BY-4.0 (see `DATA_LICENSE`
   and `rawdata/PROVENANCE.md`), inherited from the public sources.
+- External `kdd/data/external/*`: retain their upstream terms (the Dryad BLI
+  readme states no restrictions; the 486-antibody set is recorded upstream as
+  CC BY-NC 4.0). See `kdd/data/external/README.md`.
 
 ## Citation
 

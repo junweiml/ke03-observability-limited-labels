@@ -1,0 +1,37 @@
+{
+  "definition": {
+    "features": "CDRH3 amino-acid composition + length + LC germline",
+    "n": 364,
+    "n_antigens": 11,
+    "seen_target_extra": "one-hot target antigen",
+    "target": "log10(k_dis / s^-1)"
+  },
+  "new_target": {
+    "hgb": {
+      "mae": 0.8825774275484701,
+      "n_folds": 5,
+      "r2": -0.4697611943323914,
+      "spearman": -0.19948828041396696
+    },
+    "ridge": {
+      "mae": 0.7787347518058368,
+      "n_folds": 5,
+      "r2": -0.2084409076416669,
+      "spearman": -0.14837690887264304
+    }
+  },
+  "seen_target": {
+    "hgb": {
+      "mae": 0.47507611198856825,
+      "n_folds": 5,
+      "r2": 0.4473984451225347,
+      "spearman": 0.735368741170421
+    },
+    "ridge": {
+      "mae": 0.4222568821484823,
+      "n_folds": 5,
+      "r2": 0.5780961321835407,
+      "spearman": 0.805240385794905
+    }
+  }
+}
