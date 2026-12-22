@@ -70,14 +70,14 @@ Antibody--Antigen Binding Kinetics}
 Antibody discovery and protein-language models increasingly consume
 binding-kinetics labels, but each $k_{\mathrm{off}}$ label is a fitted parameter
 of an inverse problem whose precision is limited by the observation window. We
-introduce a window-annotated benchmark of 3515 records from seven
-antibody-derived systems on two label-free instruments: 2925 semi-synthetic
+introduce a window-annotated benchmark of 3,515 records from seven
+antibody-derived systems on two label-free instruments: 2,925 semi-synthetic
 records with known generating parameters and 590 real-curve records built from
 118 real dissociation curves. Each record carries fit summaries, profile-CI
 width, censoring, truncation fraction, and the window number
 $\eps = k_{\mathrm{off}} T_{\mathrm{diss}}$. At the full recorded window, 59.0\%
-of the 703 full-window records already have $\eps<1$; a balanced five-level
-truncation ladder raises this to 71.5\% of all records. We define three
+of the 703 full-window records already have $\eps<1$; across the balanced
+five-level truncation ladder, 71.5\% of all 3,515 records do. We define three
 window tasks---label-validity classification, label-error regression, and
 budgeted ranking---and release grouped curve splits and system-level splits.
 We also add a sequence-to-$k_{\mathrm{dis}}$ task on 364 antibodies, an
@@ -85,7 +85,7 @@ We also add a sequence-to-$k_{\mathrm{dis}}$ task on 364 antibodies, an
 include a logistic validity gate (AUROC 0.96 cross-validated; 0.82 on real
 traces; 0.71 zero-shot on new systems), gradient boosting, and a
 reported-$k_{\mathrm{off}}$ ranking rule (recall 0.773 at a 10\% window). The
-benchmark, raw sensorgrams, splits, baselines and a one-command verifier are
+benchmark, raw-curve arrays, splits, baselines and a one-command verifier are
 publicly released. Absolute-error statements are within the 1:1 model class on
 a stated convenience sample.
 \end{abstract}
@@ -119,7 +119,7 @@ antibody developability; scientific machine learning}
 \section{Introduction}
 \label{sec:intro}
 
-\paragraph{Every model here is trained on a fitted number.}
+\paragraph{Every model in this paper is trained on a fitted number.}
 Predicting how long an antibody stays bound to its target is a routine machine
 learning task: sequence or structure in, a rate constant out. Residence time is
 also a design objective in its own right \cite{kordylewski2025review,
@@ -127,7 +127,7 @@ nussinov2025allosteric}, and candidate triage pairs binding kinetics with
 developability screens \cite{jain2017landscape,raybould2019tap}. Whatever the
 architecture, the training signal is the same---a $k_{\mathrm{off}}$ obtained by
 fitting a sensorgram recorded on a label-free instrument (SPR, BLI, SPRi). The
-label is therefore not a measurement in the ordinary sense; it is the output of
+label is therefore not a direct measurement; it is the output of
 an inverse problem, and its precision is a property of the experiment that
 produced it. That property is rarely recorded in the data products that
 distribute the labels. We treat the missing
@@ -151,17 +151,17 @@ $\log k_{\mathrm{off}}$ widens accordingly. Nothing about this is a defect of
 the instrument; it is what an inverse problem does when the information required
 to fix a parameter never entered the data.
 
-\paragraph{The consequence is a property of the dataset, not of the model.}
-On a benchmark we construct from public instrument recordings---3515 records
+\paragraph{The resulting error is a property of the dataset and fitting procedure, not of model size.}
+On a benchmark we construct from public instrument recordings---3,515 records
 from seven antibody-derived systems, each annotated with its observation
 window---at the full recorded window 59.0\% of the 703 full-window records
 already fall in the regime where the window is shorter than one dissociation time
-constant; across a balanced five-level truncation ladder, 71.5\% of all 3515
+constant; across a balanced five-level truncation ladder, 71.5\% of all 3,515
 records do. These fractions use only fitted values and recorded windows, so they
 need no ground truth. Across the ladder, the median label error is 3.3$\times$ that
 of the well-observed regime, and 12 of 18 published kinetic constants we could
-audit fall in the same regime. A model trained on such labels is not wrong
-because it is too small; it is bounded because the labels are. We make that
+audit fall in the same regime. Model capacity is not the limiting factor here;
+the labels are. We make that
 bound precise within a stated model class and show what it does to training,
 evaluation and model ranking.
 
@@ -172,7 +172,7 @@ on semi-synthetic data with known generating parameters, and a \emph{descriptive
 claim about a stated convenience sample of real recordings.
 
 \begin{itemize}
-  \item \textbf{C1 (dataset).} A window-annotated benchmark of 3515 records from
+  \item \textbf{C1 (dataset).} A window-annotated benchmark of 3,515 records from
   seven antibody-derived systems on two instruments, in a semi-synthetic arm
   with known ground truth and a real-curve arm, together with the construction
   gates that caught three silent defects in our own build
@@ -194,7 +194,7 @@ claim about a stated convenience sample of real recordings.
   sequence baselines, a common-feature external transfer gate and a learned
   ranking recalibration (ridge, HGB, Huber) (\S\ref{sec:gate},
   \S\ref{sec:ranking}, \S\ref{sec:tasks}).
-  \item \textbf{C4 (artifact and audit).} Raw sensorgrams, per-record window
+  \item \textbf{C4 (artefact and audit).} Raw-curve arrays, per-record window
   labels, data card, unified curve arrays, splits, baseline code, external data and a one-command verifier; the
   build is checked by nine deterministic gates, 254 numeric assertions, and a
   separate benchmark-task, external-task and curve-coverage verifier.
@@ -255,14 +255,16 @@ $\log k_{\mathrm{off}}$ widens. We therefore describe the phenomenon as
 \subsection{Operational definition of label validity}
 A statement of the form ``this label is unreliable'' is not falsifiable, so we
 replace it with a decision criterion. Fix a target precision $\tau$ on the
-natural-log scale. A label is \emph{valid at $\tau$} if the profile-likelihood
+natural-log scale. A label is \emph{operationally valid at $\tau$} if the profile-likelihood
 95\% interval for $\log k_{\mathrm{off}}$ has half-width at most $\tau$. The
 quantity $\eps$ in \eqref{eq:eps} is used as a \emph{design rule} and not as a
 theorem boundary: the level at which precision becomes inadequate depends on
 the noise level, the number of cycles, and the model class, and we report those
-alongside every threshold. Throughout, the reader should assume that each
-number carries the design it was obtained under; we state that design where the
-number appears, and never only in an appendix.
+ alongside every threshold. Each number carries the design it was obtained
+under; we state that design where the number appears, not only in an appendix.
+For the supervised tasks, the oracle target uses the realized error: a label is
+invalid when it is censored or $|\log(\hat k/k)|>\log 1.2$. The interval-width
+rule is the observable surrogate used when the generating value is unavailable.
 
 \subsection{Two layers of claims}
 \label{sec:layers}
@@ -279,8 +281,7 @@ extrapolated): within a stated
 convenience sample, a certain fraction of labels falls in the regime where
 precision is inadequate. A Layer~1 bound is never used to assert the numerical
 accuracy of a Layer~2 record, and a Layer~2 frequency is never used to assert
-that the bound is universal. If a reader takes one sentence from this section, it
-should be this one: the two kinds of number are not interchangeable, and wherever
+that the bound is universal. The two kinds of number are not interchangeable, and wherever
 this paper reports both they are labelled.
 
 % ---------------------------------------------------------------------
@@ -296,7 +297,7 @@ one IgG---built from 118 distinct real binding curves. Each curve is truncated
 at five retained-window levels (100\%, 75\%, 50\%, 25\%, 10\% of the recorded
 dissociation window) and refitted at each level, giving 590 real-curve records
 (Arm~R); the semi-synthetic arm (Arm~S) regenerates 117 of those curves at the
-same five levels with five noise replicates each, giving 2925 records, for 3515
+same five levels with five noise replicates each, giving 2,925 records, for 3,515
 in total. The provenance is deliberately conservative: every underlying
 recording is a real instrument trace, and no recording is invented. Arm~S
 curves are regenerated from those recordings rather than newly measured, and
@@ -314,12 +315,11 @@ would support no statement about label precision.
 \subsection{Two arms, two different kinds of ground truth}
 \label{sec:arms}
 Records are split into two arms that are never pooled.
-\textbf{Arm S} (2925 records) is \emph{semi-synthetic}: curves are
+\textbf{Arm S} (2,925 records) is \emph{semi-synthetic}: curves are
 regenerated from parameters fitted to the real data, using the real time grid
 and a noise model matched to the real residuals. Because the generating
 parameters are known, Arm~S is the only place where an \emph{absolute} error can
-be computed. It is also why we can say anything quantitative at all, and it must be
-labelled as such: these are not new experiments.
+be computed. It must be labelled as such: these are not new experiments.
 \textbf{Arm R} (590 records) contains the real curves. It has no ground
 truth, so it supports only reproducibility---whether a reported value is stable
 under the window---and never accuracy.
@@ -338,7 +338,7 @@ $[49.6, 67.8]$, and the Arm~S full-window ratio is $3.97\times$ $[2.45, 5.78]$
 (Figure~\ref{fig:dist} and \texttt{e32\_full\_window\_audit.json}). The first pair
 is a controlled ladder statistic; the second is the full-window benchmark
 prevalence. The intervals are wide because there are 118 physical curves, not
-3515 independent units.
+3,515 independent units.
 
 One artefact must travel with this table. Of the 615 records in the shortest
 bin, 340 are \emph{censored}: the profile interval does not close within the
@@ -385,7 +385,7 @@ $\eps \geq 1$ (pooled) & 835 & 2.03\% & 2.03\% \\
 \centering
 \includegraphics[width=0.90\columnwidth]{fig1_eps_distribution.pdf}
 \caption{The regime is not a corner case. Empirical distribution of the window
-number $\eps$. (a)~All 3515 records, including the balanced five-level
+number $\eps$. (a)~All 3,515 records, including the balanced five-level
 truncation ladder: 71.5\% lie below $\eps=1$. (b)~The 703 full-window records:
 59.0\% already lie below $\eps=1$. Arm~R is grey, Arm~S is black; shading marks
 $\eps<1$, where the profile interval for $\log k_{\mathrm{off}}$ is dominated by
@@ -397,7 +397,7 @@ ladder weighting. Produced by
 
 \subsection{Construction errors, and the gates that now catch them}
 \label{sec:gates}
-A benchmark that certifies the validity of labels must first certify itself.
+A benchmark must also validate its own construction.
 Six construction defects were found after the first build; three were
 \emph{silent}:
 (i) the CSV writer used a hand-written column list and silently dropped the
@@ -426,7 +426,7 @@ published constants.
 \subsection{Benchmark tasks and grouped splits}
 \label{sec:tasks}
 The release defines three tasks. \textbf{Task V (label validity)} predicts
-whether a label is invalid at a 20\% precision target (censored, or
+whether a label is invalid at a 20\% error target (censored, or
 $|\log(\hat k/k)|>\log 1.2$) from the nine fit summaries or, in its
 raw-trace input variant, from the trace alone; we report AUROC, ECE and
 Brier score. \textbf{Task E (label error)} predicts
@@ -444,13 +444,13 @@ five noise replicates of a curve never appear in two folds. We also release a
 system-level leave-one-system-out split, so a model can be tested on a system
 it has never seen. The split definitions are in \texttt{data/splits/}; starter
 baselines are in \texttt{benchmark\_tasks.py}. On Task~V, logistic regression
-reaches AUROC 0.958 under curve-grouped cross-validation and 0.816 after
+reaches AUROC 0.958 under curve-grouped cross-validation and 0.82 after
 transfer to Arm~R; gradient boosting reaches 0.955 / 0.837. On Task~E, ridge
 regression has MAE 0.955 and gradient boosting 0.419, while transfer Spearman
 falls to 0.06 / 0.40. On Task~R, the reported $k_{\mathrm{off}}$ gives recall
-0.773 at the 10\% window. These are diagnostic baselines, not a leaderboard:
-the benchmark asks when a fitted label is trustworthy, not how to re-fit the
-same curve better.
+0.773 at the 10\% window. These are diagnostic baselines rather than
+leaderboard entries; the target is label trustworthiness, not re-fitting
+accuracy.
 
 \paragraph{Sequence and external transfer.}
 The release also includes 486 antibodies with CDRH3, LC germline, target and
@@ -583,7 +583,7 @@ Table~\ref{tab:ladder} and Figure~\ref{fig:ladder} is not an artefact of one
 implementation, because three
 quite different rules sit at or above it, and \S\ref{sec:fisher} shows that it is
 a noise floor of this estimator class rather than the information limit. Second,
-and less comfortably for the field: once the label is already an MLE fit, none of
+once the label is already an MLE fit, none of
 these rules recovers the parameter---only a longer window does, and only up to
 the point where the model's own inadequacy takes over
 (Appendix~\ref{app:calib}).
@@ -625,10 +625,9 @@ within the blind zone the log-linear rule wins in both (0.541 versus 1.000 in
 relative error, 0.279 versus 1.173 in log space). The pooled ranking does
 not survive that change at all---in log space the two swap places (0.538 versus
 0.419, better for the initial-rate rule), because the two metrics weight large and
-small rate constants differently. A pooled number on this data is therefore not a
-summary that happens to be imprecise; it is a statistic whose answer depends on an
-arbitrary choice of scale, which is a sharper indictment than a simple reversal.
-This is the concrete reason for the protocol of \S\ref{sec:anchor}
+small rate constants differently. A pooled number on this data is therefore not
+merely imprecise; its ordering depends on the choice of error scale.
+This motivates the protocol of \S\ref{sec:anchor}
 (Figure~\ref{fig:protocol}): a pooled
 metric on window-limited data does not merely lose precision, it can select the
 worse estimator.
@@ -655,7 +654,7 @@ error unchanged (0.758--0.811 versus 0.769; \texttt{e11\_weighted.csv}).
 
 \subsection{A validity gate learns when a label can be trusted}
 \label{sec:gate}
-This is the Task~V baseline. The protocol of \S\ref{sec:flip} needs a label's window, which a training set may
+We use this gate as the Task~V baseline. The protocol of \S\ref{sec:flip} needs a label's window, which a training set may
 not carry. A gate that reads only observables is the practical complement: it
 answers ``is this label within 20\% of the generating value?'' at training or
 ranking time. We call a label invalid at $\tau=20\%$ if it is censored or if
@@ -703,7 +702,7 @@ with the single split.
 
 \subsection{What the window does to a ranking}
 \label{sec:ranking}
-This is the Task~R baseline. The labels are not an end in themselves: discovery teams rank candidates by
+We use this recalibration as the Task~R learned baseline. The labels are not an end in themselves: discovery teams rank candidates by
 $k_{\mathrm{off}}$ and advance the slowest. We therefore asked what the window
 does to that decision. Nine curves whose full-window reference fit sits on the
 lower parameter bound are excluded from the ranking (a bound hit is not a
@@ -718,14 +717,14 @@ window the selected set is still 40.9\% censored. Arm~S, where the truth is
 known, tells the same story with smaller numbers: recall of the true slowest-20\%
 set falls from 0.927 to 0.773, the mean true $k_{\mathrm{off}}$ of the selected
 set rises to 1.30$\times$ the optimal set's, and 40.9\% of the selected set is
-censored at the 10\% window. The asymmetry is the point: the fast end of the
+censored at the 10\% window. The asymmetry matters: the fast end of the
 ranking (large $k_{\mathrm{off}}$, large $\eps$) is stable across windows, and the
 error concentrates on the slow antibodies---exactly the candidates the ranking
 exists to find. Keeping the nine bound-hit curves makes the collapse worse, not
 better: at the 10\% window the Arm~R selected set is then 100\% censored and
 100\% at the bound. Released: \texttt{e13\_ranking.json} and \texttt{.csv}.
 
-Can the profile interval rescue the ranking? No. Ranking by the upper end of
+The profile interval does not rescue the ranking. Ranking by the upper end of
 the 95\% profile interval ($\hat k e^{w/2}$) leaves the Arm~R overlap at 0.18;
 excluding censored labels removes censored selections entirely (0\%), but
 overlap rises only to 0.23 and Arm~S recall falls from 0.77 to 0.62, because the
@@ -734,7 +733,7 @@ a substitute for a longer window: on the Arm~S selection task
 (\texttt{e31\_downstream\_selection.json}), dropping gate-flagged labels lowers
 precision@20\% at a 10\% window from 0.77 to 0.55, because the slowest candidates
 are the flagged ones, whereas re-measuring the 33\% flagged candidates restores
-0.87. The collapse is also not one system's: at the
+0.87. The collapse is not confined to one system: at the
 10\% window the Arm~R overlap is 0.00--0.50 in each of the six systems and the
 Arm~S recall 0.40--1.00; at the 50\% window the per-system overlap is
 0.50--1.00 (\texttt{e17\_ci\_ranking.json}).
@@ -831,7 +830,7 @@ $\eps \gtrsim 1.61$
 ($[1.56,\text{unresolved}]$; 3\% of resamples never reach 2\%); the 1.5\%
 crossing is 4.84 ($[2.95,\text{unresolved}]$, unreached in 27\% of resamples).
 The intervals are wide because the curve, not the record, is the resampling unit:
-117 curves, not 2925 records, carry independent information. Because $\eps$
+117 curves, not 2,925 records, carry independent information. Because $\eps$
 depends on the very quantity being measured, the rule is applied
 iteratively---fit, compute $\eps$, extend the window if needed---which is what the
 released tool automates. Table~\ref{tab:design} inverts the rule at three
@@ -882,7 +881,7 @@ fail across a re-collection of the same distribution \cite{recht2019imagenet};
 and data-quality failures compound silently in practice
 \cite{sambasivan2021cascades}, motivating documentation standards
 \cite{gebru2021datasheets,wilkinson2016fair} and leakage audits
-\cite{kapoor2023leakage}. Our noise is neither random nor unknown---it is a
+\cite{kapoor2023leakage}. The window-dependent error is neither random nor unknown---it is a
 deterministic function of a recorded design variable---so it can be bounded
 rather than estimated.
 
@@ -961,7 +960,7 @@ curves from a new system cut transfer ECE from 0.219 to 0.134, and the proxy
 labels agree with truth at $\kappa=0.78$ (Appendix~\ref{app:extra}). On
 simulated new systems the gate does not transfer zero-shot (AUROC 0.71) and
 needs about 200 local labels to reach 0.85 (E30), while a training-free $\eps$
-rule reaches 0.78 there. A gate is a filter, not a licence: it says nothing about
+rule reaches 0.78 there. A gate is a filter, not a substitute for unbiased labels: it says nothing about
 whether the remaining labels are unbiased, and on the selection task dropping
 flagged labels loses the slowest candidates (precision 0.77 to 0.55 at a 10\%
 window; re-measuring them is the remedy, E31).
@@ -994,7 +993,7 @@ frame-specific (Appendix~\ref{app:extra}).
 
 \paragraph{What the simulator does not model.}
 The generation stage in \S\ref{sec:gen} reproduces point estimates, not
-censoring: 347 of 2925 Arm~S records (11.9\%) have a profile interval that never
+censoring: 347 of 2,925 Arm~S records (11.9\%) have a profile interval that never
 closes, almost all at $\eps<0.03$. We flag bound hits as the closest analogue
 and compare only on closed intervals (\S\ref{sec:learning}); were the
 short-window behaviour driven mainly by censoring, the two would not be the same
@@ -1019,7 +1018,7 @@ reports both decision rules side by side.
 Generative AI tools were used for three purposes in preparing this work:
 (i) drafting and editing prose; (ii) code assistance on the experiment and
 figure scripts; and (iii) literature lookup, with every cited entry subsequently
-checked by the authors against the source. Generative AI was \emph{not} used to
+checked against its DOI/title record. Generative AI was \emph{not} used to
 generate data, to produce any reported number, or to select which results to
 report: every number is emitted by a deterministic script included with the
 submission, and every claim was verified against the released artefacts. The authors take full responsibility for the content.
@@ -1051,7 +1050,7 @@ rule predicts, and add the same annotation for $k_{\mathrm{on}}$ and affinity.
 \label{app:card}
 
 \paragraph{Contents.}
-3515 records, 23 fields in two files (CSV for analysis, JSON with metadata).
+3,515 records, 23 fields in two files (CSV for analysis, JSON with metadata).
 Table~\ref{tab:fields} lists them by group.
 
 \begin{table}[t]
@@ -1097,7 +1096,7 @@ Total & & 23 \\
   survive (ratio 3.33$\times$ versus 3.21$\times$); single values should not be
   quoted across environments. Pinned versions are given in
   Appendix~\ref{app:repro}.
-  \item \textbf{The benchmark contains no sequence or structure information.}
+  \item \textbf{The window benchmark contains no sequence or structure information.}
   It cannot be used to train a structure-to-$k_{\mathrm{off}}$ predictor. Its
   purpose is to evaluate identifiability, not to supply a design dataset.
 \end{enumerate}
@@ -1356,7 +1355,7 @@ imputing them at the fit bound and 4.32 imputing them at the profile-CI cap;
 Arm~R gives 7.34, 3.10, 7.34 and 18.10. The Arm~R spread is large because its
 censored records are 27.8\% and their median relative error is 1.0, but every
 variant keeps the blind-zone ratio above one. Restricting the gate target to
-error-only on uncensored Arm~S records lowers its CV AUROC from 0.958 ($n=2925$)
+error-only on uncensored Arm~S records lowers its CV AUROC from 0.958 ($n=2,925$)
 to 0.916 ($n=2578$); the standard scores scored against that error-only target
 also give 0.916.
 
@@ -1449,7 +1448,7 @@ dataset shipped in \texttt{04\_lib/dataset/}, so both can be checked without a
 rebuild. The first command rewrites \texttt{04\_lib/dataset/}; the second is the
 deterministic gate; the third is its bidirectional self-test. Two further
 workspace-only tools (cross-machine reconciliation and report-tree validation)
-are not part of the public artifact.
+are not part of the public artefact.
 
 \paragraph{Rerunning the analyses in this paper.}
 Run these from \path{kdd/experiments/}:
@@ -1568,7 +1567,7 @@ into the 3,515-record benchmark.
 \paragraph{System-LOSO, ranking and curve arrays.}
 Leave-one-system-out on the six Arm~S systems gives validity AUROC 0.956
 (logistic) and 0.948 (gradient boosting), and error MAE 1.103 and 0.468. For
-Task~R, a ridge recalibration trained on Arm~S 10\% labels raises the Arm~R
+Task~R, a Huber recalibration trained on Arm~S 10\% labels raises the Arm~R
 slowest-20\% overlap from 0.182 to 0.545 (ridge 0.409, gradient boosting 0.136), still well
 below the full-window 1.0. The 118 benchmark curves are also released as
 \texttt{curves.npz} (125 cycles, 391,713 points) with a loader; the T200 curve
