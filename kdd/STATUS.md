@@ -4,7 +4,7 @@
 
 ## 一句话
 
-论文已按 **KDD 2027 D&B** 改写、编译，通过 **254/254 数字自检**、**9/10 合规检查**与外部任务 **16/16**。
+论文已按 **KDD 2027 D&B** 改写、编译，通过 **254/254 数字自检**、**9/10 合规检查**、**15/15 benchmark tasks**、**23/23 external** 与 **5/5 curves**。
 剩余项：作者姓名与单位（单盲）；至少一位合格审稿人作者
 （3 篇 KDD/相关会议论文）；OpenReview profile；最终 DOI。
 
@@ -330,5 +330,5 @@ OpenReview profile 不完整可 desk reject；每作者每轮 ≤4 篇；摘要�
   - **打包**：`KE03_KDD_delivery_20261222.zip`（323 文件，52.2 MB）= `README_FIRST.md` + handover（209）+ artifact_repo（113，无 `.git`）；MANIFEST 208/208。
    - **2026-12-22 复核已完成**：tex 与 PDF 同步重编译，13 页（正文仍 8 页）、0 Overfull、PDF 标题元数据修复；`check_submission.py` 9/10（唯一 FAIL 仍为作者块）；`CITATION.cff` 的伪仓库 URL 已移除，补全前不再指向不存在的 GitHub 地址。
    - **2026-12-22 口径复核**：新增 E32 权重审计；71.5% 明确为五档截断梯子，补全窗 59.0%；E18 改为按物理 curve 重采样，CI 修正为 [64.7, 78.0]；摘要 gate 改为 0.96 模拟 CV / 0.82 真实 trace / 0.71 zero-shot。
-   - **最终 MANIFEST**：233/233（新增 E32、D&B tasks/splits/verifier、Dryad BLI 与 486 抗体外部数据后重算）。
+   - **最终 MANIFEST**：240/240（新增 external SPR、curves.npz、Task R learned 与 system-LOSO 后重算）。
    - **仍需人工**：填作者块（姓名/单位/邮箱/ORCID）；填 `CITATION.cff` 的作者名并补真实仓库 URL；建远端仓库/带 DOI 的归档；OpenReview 与审稿人提名。公开仓库需在填完后重新提交。

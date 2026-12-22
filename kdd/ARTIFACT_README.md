@@ -37,7 +37,13 @@ The D&B starter baselines and their assertions are run separately:
 ```bash
 cd experiments
 python benchmark_tasks.py
-python verify_benchmark_tasks.py    # expected: 8/8 passed
+python verify_benchmark_tasks.py    # expected: 15/15 passed
+python sequence_tasks.py            # Task S, 364 antibodies
+python external_bli.py              # external Dryad BLI audit
+python build_external_spr.py        # rebuild external SPR arm
+python external_spr_tasks.py        # external SPR transfer gate
+python verify_external_tasks.py     # expected: 23/23 passed
+python verify_curves.py             # expected: 5/5 passed
 ```
 
 ## What is here
@@ -83,6 +89,12 @@ experiments/
   e32_full_window_audit.py     §3.3: full-window vs balanced-truncation-ladder weighting audit
   benchmark_tasks.py           D&B starter baselines (validity + error; grouped by curve)
   verify_benchmark_tasks.py    assertions for the D&B baseline numbers
+  sequence_tasks.py            Task S: sequence-to-k_dis baselines
+  external_bli.py              external Dryad BLI 1:1 window audit
+  build_external_spr.py        rebuild the held-out external SPR arm
+  external_spr_tasks.py        common-feature transfer gate
+  verify_external_tasks.py     assertions for Task S + external BLI + external SPR
+  verify_curves.py             118-curve npz coverage check
   e2_controls.py             point-count control + misfit diagnostics
   chembl_census.py           the Introduction's ChEMBL counts (needs network)
   e9_estimators.csv          output of the estimator sweep
@@ -115,6 +127,12 @@ experiments/
   e31_downstream_selection.json  precision@20%: 0.927 full / 0.773 at 10%; re-measure 0.873
   e32_full_window_audit.json  ladder 71.5% vs full-window 59.0%; full-window ratio 3.97
   benchmark_tasks.json        D&B baseline AUROC / MAE / Spearman
+  sequence_tasks.json         Task S seen-target / new-target metrics
+  external_bli.json           external BLI reference fits + window ladder
+  external_spr_tasks.json     external SPR transfer metrics
+  ../data/external/           external SPR table + sequence + BLI raw/curves
+  ../data/curves.npz          unified 118-curve array file
+  ../data/load_curves.py      loader for curves.npz
   ../data/splits/             five curve-grouped folds and system-LOSO split
   e2_controls.json           point-count control + misfit diagnostics (from rawdata)
   chembl_census.json         timestamped census output
@@ -186,4 +204,7 @@ figures/                     plotting scripts for Figures 1-4
 
 ## Licence
 
-Code: MIT. Derived data: CC-BY-4.0, inherited from the sources.
+Code: MIT. Core derived data: CC-BY-4.0, inherited from the sources. External
+`data/external/` files retain their upstream terms (Dryad readme states no
+restrictions; the 486-antibody set is recorded upstream as CC BY-NC 4.0;
+the external SPR table is derived from Zenodo 20221722, CC-BY-4.0).

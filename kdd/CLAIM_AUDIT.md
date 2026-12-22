@@ -153,6 +153,7 @@ E29 是 in-silico 预演，不替代湿实验，其"通过"只说明方案功效
 | 62 | 丢弃 flagged 标签：10% 窗 precision 0.545、retention 0.672（附录 F） | `experiments/e31_downstream_selection.json` | 最慢候选正是被 flag 的 |
 | 63 | 重测 flagged 候选：10% 窗 precision 0.873、成本 0.328；ε 触发重测 0.927、成本 0.907（附录 F） | `experiments/e31_downstream_selection.json` | 用同曲线全窗标签替换 |
 | 64 | 权重审计（E32）：五档 71.5% / 全窗 59.0%（CI [49.6, 67.8]）；全窗比 3.97（CI [2.45, 5.78]）（§3.3） | `experiments/e32_full_window_audit.json` | curve 聚类 bootstrap 2000 次 |
-| 65 | D&B 任务基线（§3.6）：validity logistic 0.958/0.816、HGB 0.955/0.837；error ridge MAE 0.955、HGB 0.419；transfer Spearman 0.06/0.40 | `experiments/benchmark_tasks.json` | `verify_benchmark_tasks.py` 8/8 |
+| 65 | D&B 任务基线（§3.6/App G）：validity 0.958/0.816、HGB 0.955/0.837；error MAE 0.955/0.419；system-LOSO 0.956/0.948；ranking rule 0.182 → ridge 0.409 | `experiments/benchmark_tasks.json` | `verify_benchmark_tasks.py` 15/15 |
+| 66 | 外部数据（App G）：486 抗体 Task S（364 labels, seen-target Spearman 0.805）；Dryad 8 曲线；外部 SPR 1,356 曲线/6,780 记录，4-feature gate AUROC 0.899 | `experiments/sequence_tasks.json`, `external_bli.json`, `external_spr_tasks.json` | `verify_external_tasks.py` 23/23；`verify_curves.py` 5/5 |
 
 **范围声明**：E30 的标签来自 E29 的 in-silico 预演，"恢复"仅指在模拟新体系上；E31 在 Arm S（半合成，真值已知）上做，k=22/108 为唯一设定；两者均不改主文数字。
