@@ -10,6 +10,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 SEQ = json.load(open(os.path.join(HERE, "sequence_tasks.json"), encoding="utf-8"))
 BLI = json.load(open(os.path.join(HERE, "external_bli.json"), encoding="utf-8"))
+SPR = json.load(open(os.path.join(HERE, "external_spr_tasks.json"), encoding="utf-8"))
 
 CHECKS = [
     ("sequence n", SEQ["definition"]["n"], 364),
@@ -24,6 +25,13 @@ CHECKS = [
     ("new-target HGB Spearman", SEQ["new_target"]["hgb"]["spearman"], -0.199),
     ("external BLI curves", BLI["n_curves"], 8),
     ("external BLI antibodies", BLI["n_antibodies"], 2),
+    ("external SPR records", SPR["external"]["logistic"]["n"], 6780),
+    ("external SPR curves", SPR["external"]["logistic"]["n_curves"], 1356),
+    ("external SPR invalid rate", SPR["external"]["logistic"]["invalid_rate"], 0.708),
+    ("SPR in-domain logistic AUROC", SPR["in_domain"]["logistic"]["auroc"], 0.856),
+    ("SPR in-domain HGB AUROC", SPR["in_domain"]["hgb"]["auroc"], 0.891),
+    ("SPR external logistic AUROC", SPR["external"]["logistic"]["auroc"], 0.899),
+    ("SPR external HGB AUROC", SPR["external"]["hgb"]["auroc"], 0.868),
 ]
 
 

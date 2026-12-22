@@ -46,7 +46,7 @@ Discovery and Data Mining (KDD '27)}
 \acmPrice{15.00}
 
 \title[Observability-Limited Labels for Binding Kinetics]{Observability-Limited
-Labels: A Window-Annotated Benchmark and a Validity-Aware Protocol for Learning
+Labels: A Window-Annotated Benchmark and a Task Suite for Learning
 Antibody--Antigen Binding Kinetics}
 
 % ---- SINGLE-BLIND: real names required. Fill before abstract deadline. ----
@@ -79,8 +79,8 @@ of the 703 full-window records already have $\eps<1$; a balanced five-level
 truncation ladder raises this to 71.5\% of all records. We define three
 window tasks---label-validity classification, label-error regression, and
 budgeted ranking---and release grouped curve splits and system-level splits.
-We also add a sequence-to-$k_{\mathrm{dis}}$ task on 364 antibodies and an
-8-curve external BLI arm. Baselines
+We also add a sequence-to-$k_{\mathrm{dis}}$ task on 364 antibodies, an
+8-curve external BLI arm, and a 1,356-curve/6,780-record external SPR arm. Baselines
 include a logistic validity gate (AUROC 0.96 cross-validated; 0.82 on real
 traces; 0.71 zero-shot on new systems), gradient boosting, and a
 reported-$k_{\mathrm{off}}$ ranking rule (recall 0.773 at a 10\% window). The
@@ -112,7 +112,7 @@ benchmark; evaluation protocol; assay design; validity prediction;
 antibody developability; scientific machine learning}
 
 \maketitle
-\hypersetup{pdftitle={Observability-Limited Labels: A Window-Annotated Benchmark and a Validity-Aware Protocol for Learning Antibody-Antigen Binding Kinetics}}
+\hypersetup{pdftitle={Observability-Limited Labels: A Window-Annotated Benchmark and a Task Suite for Learning Antibody-Antigen Binding Kinetics}}
 
 % ---------------------------------------------------------------------
 \section{Introduction}
@@ -176,7 +176,7 @@ claim about a stated convenience sample of real recordings.
   with known ground truth and a real-curve arm, together with the construction
   gates that caught three silent defects in our own build
   (\S\ref{sec:data}), plus 486 antibody records with 364 SPR $k_{\mathrm{dis}}$
-  labels and 8 external BLI curves. The public packages supply raw sensorgrams but not a
+  labels, 8 external BLI curves and a 1,356-curve external SPR arm. The public packages supply raw sensorgrams but not a
   unified per-record window annotation; the window label, the truncation ladder,
   the semi-synthetic arm and the gates are created here.
   \item \textbf{C2 (tasks and splits).} Three window tasks---label-validity
@@ -188,10 +188,11 @@ claim about a stated convenience sample of real recordings.
   validity gate and gradient boosting, a ridge/gradient-boosting error
   regressor, and a reported-$k_{\mathrm{off}}$ ranking rule, including their
   transfer behaviour on the real-curve arm, plus ridge and gradient-boosting
-  sequence baselines (\S\ref{sec:gate},
+  sequence baselines, a common-feature external transfer gate and a learned
+  ranking recalibration (\S\ref{sec:gate},
   \S\ref{sec:ranking}, \S\ref{sec:tasks}).
   \item \textbf{C4 (artifact and audit).} Raw sensorgrams, per-record window
-  labels, data card, splits, baseline code, external data and a one-command verifier; the
+  labels, data card, unified curve arrays, splits, baseline code, external data and a one-command verifier; the
   build is checked by nine deterministic gates, 254 numeric assertions, and a
   separate benchmark-task and external-task verifier.
 \end{itemize}
@@ -455,6 +456,11 @@ antibody (gradient boosting 0.735/0.447); with the target unseen the same
 baseline falls to $-0.15$ (Appendix~\ref{app:external}). The external BLI arm
 reproduces a window error under 1:1 refits, although its source study
 fitted a 2:1 model.
+
+The external SPR arm has 1,356 curves and 6,780 records; a common-feature gate
+(four inputs) transfers to it at AUROC 0.90. We release the 118 benchmark
+curves as a single \texttt{curves.npz} (125 cycles) and the external SPR table
+separately; the three headline window counts are unchanged.
 
 
 % ---------------------------------------------------------------------
@@ -724,6 +730,9 @@ are the flagged ones, whereas re-measuring the 33\% flagged candidates restores
 10\% window the Arm~R overlap is 0.00--0.50 in each of the six systems and the
 Arm~S recall 0.40--1.00; at the 50\% window the per-system overlap is
 0.50--1.00 (\texttt{e17\_ci\_ranking.json}).
+A ridge recalibration trained on Arm~S's 10\% labels raises the Arm~R
+slowest-20\% overlap from 0.18 to 0.41 (gradient boosting 0.14), but not to the
+full-window 1.0; this is the Task~R learned baseline.
 
 \subsection{How the data were generated}
 \label{sec:gen}
@@ -1532,15 +1541,42 @@ controlled window experiment---but the sign is consistent. The 364-label
 sequence task is likewise not window-annotated: it tests whether the fitted
 label is sequence-determined, not whether a short window is detectable.
 
+\paragraph{External SPR arm.}
+The E23 external SPR packages \cite{zenodo20221722} give 1,356 usable curves
+and 6,780 records from two domains (PDL1\_FAB and IL3). The target is the same
+20\% validity rule, with the full-window 1:1 fit as reference; 70.8\% of
+records are invalid. Because these curves lack the profile-CI width and point
+count used by the nine-feature gate, we train a common four-feature logistic
+model on Arm~S and transfer it unchanged: in-domain AUROC is 0.856 (Arm~S
+5-fold by curve) and external AUROC is 0.899; gradient boosting gives 0.891
+and 0.868. This is a transfer check, not a replacement for the in-domain
+9-feature gate; the external table is released separately and is not merged
+into the 3,515-record benchmark.
+
+\paragraph{System-LOSO, ranking and curve arrays.}
+Leave-one-system-out on the six Arm~S systems gives validity AUROC 0.956
+(logistic) and 0.948 (gradient boosting), and error MAE 1.103 and 0.468. For
+Task~R, a ridge recalibration trained on Arm~S 10\% labels raises the Arm~R
+slowest-20\% overlap from 0.182 to 0.409 (gradient boosting 0.136), still well
+below the full-window 1.0. The 118 benchmark curves are also released as
+\texttt{curves.npz} (125 cycles, 391,713 points) with a loader; the T200 curve
+has eight cycles and the Germinal traces one each.
+
+\begin{sloppypar}
 \paragraph{Availability and terms.}
-\texttt{data/external/seq486.csv} and \texttt{data/external/seq486\_source.csv}
-hold the cleaned and source sequence tables; \texttt{data/external/mtb\_bli\_*}
+\path{data/external/seq486.csv} and \path{data/external/seq486_source.csv}
+hold the cleaned and source sequence tables; \path{data/external/mtb_bli_*}
 hold the Dryad raw table, long curves, the 1:1 ladder and the original readme.
+\path{data/external/external_spr.csv} holds the 1,356-curve external SPR
+table; \path{data/curves.npz} and \path{data/load_curves.py} hold the
+unified raw-curve arrays.
 The Dryad readme states no license restrictions; the 486-antibody study is
 recorded upstream under CC BY-NC 4.0 and is used here for non-commercial
 research. The core benchmark remains CC-BY-4.0. Reproduce with
-\texttt{sequence\_tasks.py}, \texttt{external\_bli.py} and
-\texttt{verify\_external\_tasks.py} from \texttt{kdd/experiments/}
-(16/16 assertions).
+\texttt{sequence\_tasks.py}, \texttt{external\_bli.py},
+\texttt{build\_external\_spr.py}, \texttt{external\_spr\_tasks.py} and
+\path{verify_external_tasks.py} from \path{kdd/experiments/}
+(23/23 assertions).
+\end{sloppypar}
 
 \end{document}

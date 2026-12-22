@@ -5,8 +5,8 @@ Code, data and verification scripts for the paper
 > KDD 2027 Datasets & Benchmarks Track, Cycle 2 submission.
 > Public repository: https://github.com/junweiml/ke03-observability-limited-labels
 
-> **Observability-Limited Labels: A Window-Annotated Benchmark and a Validity-Aware
-> Protocol for Learning Antibody–Antigen Binding Kinetics**
+> **Observability-Limited Labels: A Window-Annotated Benchmark and a Task Suite
+> for Learning Antibody–Antigen Binding Kinetics**
 
 This repository is organised so that a reviewer can check every headline number
 without trusting the prose: one command recomputes 254 numbers from the released
@@ -21,10 +21,13 @@ python verify_numbers.py        # expected: 254/254 passed
 python check_submission.py      # expected: 9/10 (author block is a placeholder)
 cd experiments
 python benchmark_tasks.py       # D&B starter baselines (validity + error)
-python verify_benchmark_tasks.py  # expected: 8/8 passed
+python verify_benchmark_tasks.py  # expected: 15/15 passed
 python sequence_tasks.py        # Task S: 486-antibody sequence set
 python external_bli.py          # external Dryad BLI window audit
-python verify_external_tasks.py # expected: 16/16 passed
+python build_external_spr.py    # rebuild the 1,356-curve external SPR arm
+python external_spr_tasks.py    # common-feature transfer gate
+python verify_external_tasks.py # expected: 23/23 passed
+python verify_curves.py         # expected: 5/5 passed
 ```
 
 On Windows, `kdd\run_all.cmd` runs both; `python reproduce_all.py` runs both on any platform and parses the results.
@@ -54,10 +57,13 @@ KE03_DNB_2027_draft.pdf   compiled paper (14 pages: 8 content + refs + 5 appendi
   data/benchmark.json              same records with metadata (n, truncs, reps, seed)
   data/splits/                     curve-grouped 5-fold and system-LOSO split files
   data/external/                   486-antibody sequence set + Dryad BLI kinetics
+  data/curves.npz                 118 real curves as concatenated arrays
+  data/load_curves.py             loader for curves.npz
   experiments/                     controlled grid, estimator sweep, controls, ChEMBL census
   experiments/benchmark_tasks.py   D&B starter baselines + task JSON
   experiments/sequence_tasks.py    Task S: sequence-to-k_dis baselines
   experiments/external_bli.py      external BLI 1:1 window audit
+  experiments/external_spr_tasks.py  external SPR transfer gate
   figures/                         plotting scripts and PDFs for Figures 1-4
 04_lib/                           ke03_lib + newdata/multisys, the from-scratch rebuild, the gate and its self-test (see 04_lib/README.md)
 rawdata/                           T200 example (1.0 MB) + germinal_bli.zip (10.8 MB) + new_spr/ README
@@ -98,6 +104,8 @@ rawdata/                           T200 example (1.0 MB) + germinal_bli.zip (10.
 | D&B task baselines (§3.6) | `cd experiments && python benchmark_tasks.py` | seconds |
 | Task S sequence baselines (Appendix G) | `cd experiments && python sequence_tasks.py` | seconds |
 | External BLI audit (Appendix G) | `cd experiments && python external_bli.py` | seconds |
+| External SPR transfer (Appendix G) | `cd experiments && python external_spr_tasks.py` | seconds |
+| Unified curve coverage | `cd experiments && python verify_curves.py` | seconds |
 | Simulator vs real benchmark | `cd experiments && python e9_vs_real.py` | seconds |
 | Point-count control, misfit stats | `cd experiments && python e2_controls.py --which both` | ~40 s |
 | Figures 1-4 | `cd figures && python fig1_eps_distribution.py` (and `fig2_floor.py`, `fig3_protocol.py`, `fig4_audit.py`) | seconds each |

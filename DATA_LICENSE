@@ -26,6 +26,8 @@ External additions (2026-12-22)
   antigens". The FLAb dataset index records this study under CC BY-NC 4.0;
   verify the Zenodo record before commercial reuse. It is used here for
   non-commercial research, with attribution.
+- `kdd/data/external/external_spr.csv`: derived from Zenodo record 20221722
+  (CC-BY-4.0), with 1,356 usable curves and 6,780 records.
 
 The benchmark contains no human-subject data, no patient-derived sequences and
 no personal information.

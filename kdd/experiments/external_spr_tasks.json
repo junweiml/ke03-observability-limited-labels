@@ -1,0 +1,39 @@
+{
+  "definition": {
+    "external": "1,356 SPR curves, 6,780 records; full-window 1:1 reference",
+    "features": [
+      "log k_off_hat",
+      "log T_diss",
+      "log eps_hat",
+      "truncation_frac"
+    ],
+    "in_domain": "Arm S, 2,925 records; 5-fold grouped by curve",
+    "target": "censored or |log(k_hat/k_ref)| > log 1.2"
+  },
+  "external": {
+    "hgb": {
+      "ap": 0.9483578485279729,
+      "auroc": 0.8676977622420483,
+      "invalid_rate": 0.7084070796460177,
+      "n": 6780,
+      "n_curves": 1356
+    },
+    "logistic": {
+      "ap": 0.9588809777196137,
+      "auroc": 0.8988356733288534,
+      "invalid_rate": 0.7084070796460177,
+      "n": 6780,
+      "n_curves": 1356
+    }
+  },
+  "in_domain": {
+    "hgb": {
+      "ap": 0.7967699675022366,
+      "auroc": 0.8909688725114929
+    },
+    "logistic": {
+      "ap": 0.7669432502412465,
+      "auroc": 0.8556810593613416
+    }
+  }
+}

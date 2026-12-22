@@ -50,12 +50,24 @@ Ishida et al., *Communications Biology* 4:1181 (2021),
 From `kdd/experiments/`:
 
 ```bash
+python build_external_spr.py       # rebuild external_spr.csv from e23 JSON
 python sequence_tasks.py
 python external_bli.py
-python verify_external_tasks.py    # expected: 16/16 passed
+python external_spr_tasks.py
+python verify_external_tasks.py    # expected: 23/23 passed
 ```
 
 Task S uses `data/splits/seq486_random_5fold.csv` (seen target) and
 `data/splits/seq486_antigen_5fold.csv` (new target). The external BLI audit
 uses the 8 L1AM04/T1AM09 curves; CS-35 is retained in the raw/curve tables but
 is not part of the audit.
+
+## 4. External SPR arm
+
+`external_spr.csv` contains 6,780 records from 1,356 usable curves in the two
+Germinal SPR packages (PDL1_FAB and IL3; source Zenodo 20221722, CC-BY-4.0).
+The reference is the full-window 1:1 fit; 70.8% of records meet the 20%
+validity definition. This arm is kept separate from the 3,515-record
+benchmark. A common four-feature gate trained on Arm S transfers to it at
+AUROC 0.899 (logistic) and 0.868 (gradient boosting); see
+`experiments/external_spr_tasks.json`.

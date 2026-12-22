@@ -53,7 +53,19 @@ upstream terms (see below).
   (plus 4 CS-35 control curves), used by `experiments/external_bli.py`.
 - `external/mtb_bli_ladder.csv`: 1:1 re-fit window ladder for the two human
   mAbs.
+- `external/external_spr.csv`: 6,780 records from 1,356 usable Germinal SPR
+  curves (reference-relative external arm).
 
 These external files are **not** merged into `benchmark.csv`; the 3,515-record
 window benchmark and its 59.0/71.5 numbers are unchanged. See
 `external/README.md` for the source citations and licence notes.
+
+## Unified curve arrays
+
+`curves.npz` stores the 118 benchmark curves as concatenated arrays with
+`curve_offsets` / `cycle_offsets` and `cycle_curve`; the T200 curve has eight
+cycles and the 117 Germinal BLI curves one cycle each. It contains 125 cycles
+and 391,713 points. `load_curves.py` returns one dict per curve with
+`(t, y, concentration)` cycles and `t_a`. The benchmark's per-record `n_points`
+can differ by a few edge points because the ladder truncates to the common
+`T_END`.

@@ -20,6 +20,13 @@ CHECKS = [
     ("error hgb Arm S MAE", ("error", "hgb", "arm_S_cv", "mae"), 0.419, 2e-3),
     ("error ridge Arm R Spearman", ("error", "ridge", "arm_R_transfer", "spearman"), 0.060, 2e-3),
     ("error hgb Arm R Spearman", ("error", "hgb", "arm_R_transfer", "spearman"), 0.400, 2e-3),
+    ("validity logistic system-LOSO AUROC", ("validity", "logistic", "arm_S_system_loso", "auroc"), 0.956, 2e-3),
+    ("validity hgb system-LOSO AUROC", ("validity", "hgb", "arm_S_system_loso", "auroc"), 0.948, 2e-3),
+    ("error ridge system-LOSO MAE", ("error", "ridge", "arm_S_system_loso", "mae"), 1.103, 2e-3),
+    ("error hgb system-LOSO MAE", ("error", "hgb", "arm_S_system_loso", "mae"), 0.468, 2e-3),
+    ("ranking rule overlap", ("ranking", "rule_overlap"), 0.182, 2e-3),
+    ("ranking ridge overlap", ("ranking", "ridge", "overlap"), 0.409, 2e-3),
+    ("ranking hgb overlap", ("ranking", "hgb", "overlap"), 0.136, 2e-3),
 ]
 
 

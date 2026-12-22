@@ -83,6 +83,13 @@ def ece_binary(y, p, nbins=10):
     return float(ece)
 
 
+def slowest_overlap(ref, hat, n_curves, q=0.20):
+    k = int(np.ceil(q * n_curves))
+    true = {x[0] for x in sorted(ref, key=lambda x: x[1])[:k]}
+    pred = {x[0] for x in sorted(hat, key=lambda x: x[1])[:k]}
+    return len(true & pred) / k
+
+
 def curve_folds(s, seed=20261222, n_splits=5):
     curves = np.array(sorted(s.curve.unique()))
     rng = np.random.default_rng(seed)
@@ -149,7 +156,12 @@ def main():
             "arm_R_target": "full-window reference proxy",
             "splits": "five folds grouped by curve (Arm S); Arm R transfer held out",
         },
-        "n": {"arm_S": int(len(s)), "arm_R": int(len(r)), "curves_S": int(s.curve.nunique())},
+        "n": {
+            "arm_S": int(len(s)),
+            "arm_R": int(len(r)),
+            "curves_S": int(s.curve.nunique()),
+            "systems_S": int(s.system.nunique()),
+        },
         "validity": {},
         "error": {},
     }
@@ -176,6 +188,17 @@ def main():
                 "ece10": float(ece_binary(r.invalid, p_r)),
             },
         }
+        # leave-one-system-out
+        oof_sys = np.zeros(len(s))
+        for system in sorted(s.system.unique()):
+            tr = s.system.values != system
+            te = ~tr
+            m = make_clf(name).fit(Xs.loc[s.index[tr]], s.invalid.values[tr])
+            oof_sys[te] = m.predict_proba(Xs.loc[s.index[te]])[:, 1]
+        out["validity"][name]["arm_S_system_loso"] = {
+            "auroc": float(roc_auc_score(s.invalid, oof_sys)),
+            "ap": float(average_precision_score(s.invalid, oof_sys)),
+        }
         print("[tasks] validity %-8s S AUROC %.3f  R AUROC %.3f"
               % (name, out["validity"][name]["arm_S_cv"]["auroc"],
                  out["validity"][name]["arm_R_transfer"]["auroc"]))
@@ -200,9 +223,55 @@ def main():
                 "r2": float(r2_score(r.log_err_abs, p_r)),
             },
         }
+        oof_sys = np.zeros(len(s))
+        for system in sorted(s.system.unique()):
+            tr = s.system.values != system
+            te = ~tr
+            m = make_reg(name).fit(Xs.loc[s.index[tr]], s.log_err_abs.values[tr])
+            oof_sys[te] = m.predict(Xs.loc[s.index[te]])
+        out["error"][name]["arm_S_system_loso"] = {
+            "mae": float(mean_absolute_error(s.log_err_abs, oof_sys)),
+            "spearman": float(spearmanr(s.log_err_abs, oof_sys).statistic),
+        }
         print("[tasks] error    %-8s S MAE %.3f  R Spearman %.3f"
               % (name, out["error"][name]["arm_S_cv"]["mae"],
                  out["error"][name]["arm_R_transfer"]["spearman"]))
+
+    # Task R: does a learned correction recover the slowest-20% set?
+    s10 = s[np.isclose(s.truncation_frac, 0.1)].copy()
+    r10 = r[
+        np.isclose(r.truncation_frac, 0.1) & (r.k_off_ref > 1.01e-9)
+    ].copy()
+    n_curves = int(r10.curve.nunique())
+    rule = slowest_overlap(
+        list(zip(r10.curve, r10.k_off_ref)),
+        list(zip(r10.curve, r10.k_off_hat)),
+        n_curves,
+    )
+    out["ranking"] = {
+        "n_curves": n_curves,
+        "k": int(np.ceil(0.20 * n_curves)),
+        "rule_overlap": float(rule),
+        "ridge": {},
+        "hgb": {},
+    }
+    for name in ("ridge", "hgb"):
+        m = make_reg(name).fit(features(s10), np.log10(s10.k_off_true))
+        pred = m.predict(features(r10))
+        out["ranking"][name] = {
+            "overlap": float(
+                slowest_overlap(
+                    list(zip(r10.curve, r10.k_off_ref)),
+                    list(zip(r10.curve, pred)),
+                    n_curves,
+                )
+            ),
+            "spearman": float(spearmanr(r10.k_off_ref, pred).statistic),
+        }
+    print("[tasks] ranking  n %d  rule %.3f  ridge %.3f  hgb %.3f"
+          % (n_curves, out["ranking"]["rule_overlap"],
+             out["ranking"]["ridge"]["overlap"],
+             out["ranking"]["hgb"]["overlap"]))
 
     path = args.out if os.path.isabs(args.out) else os.path.join(os.path.dirname(__file__), args.out)
     with open(path, "w", encoding="utf-8") as fh:
